@@ -122,3 +122,11 @@ Pure bash + curl + tar.
 - Counts in hero ("N skills · M external").
 - Light/dark via `prefers-color-scheme`, color tokens on `:root`. Responsive, works at 360 px width.
 - All UI strings in one `I18N = {en: {...}, sk: {...}}` object in app.js.
+
+## Languages
+- `catalog/languages.yaml` lists site languages (code + native name). en and sk summaries live in the catalog/meta files;
+  every other language lives in `catalog/i18n/<code>.yaml` = `{categories: {<id>: name}, summaries: {<skill-or-collection id>: text}}`.
+  build.py merges them into `summary[<code>]` and `category[<code>]`, and outputs `languages`.
+- `python3 scripts/i18n_source.py [code]` prints the English source (only items missing for that code).
+- UI strings: `site/assets/i18n/<code>.json`, a flat object with exactly the keys of the English file. Missing keys,
+  summaries and category names fall back to English.

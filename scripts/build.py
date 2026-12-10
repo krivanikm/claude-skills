@@ -25,6 +25,8 @@ def load_external():
 REPO_URL = "https://github.com/krivanikm/claude-skills"
 RAW_INSTALL = "https://raw.githubusercontent.com/krivanikm/claude-skills/main/install.sh"
 
+LANGUAGES = yaml.safe_load((ROOT / "catalog" / "languages.yaml").read_text(encoding="utf-8"))
+I18N_DIR = ROOT / "catalog" / "i18n"
 CATEGORIES = yaml.safe_load((ROOT / "catalog" / "categories.yaml").read_text(encoding="utf-8"))
 CATEGORY_IDS = {c["id"] for c in CATEGORIES}
 
@@ -138,6 +140,24 @@ def unique_collections(items):
     return result
 
 
+def apply_translations(skills, collections, categories):
+    for language in LANGUAGES:
+        code = language["code"]
+        path = I18N_DIR / f"{code}.yaml"
+        if code in ("en", "sk") or not path.is_file():
+            continue
+        data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+        summaries = data.get("summaries") or {}
+        names = data.get("categories") or {}
+        for item in skills + collections:
+            text = summaries.get(item["id"])
+            if text:
+                item["summary"][code] = clean_text(text)
+        for category in categories:
+            if names.get(category["id"]):
+                category[code] = names[category["id"]]
+
+
 def sort_key(skill):
     if skill["source"] == "ours":
         rank = 0 if skill["origin"] == "original" else 1
@@ -156,9 +176,11 @@ def main():
         for c in unique_collections(external_data.get("collections") or [])
     ]
     skills = sorted(ours + external, key=sort_key)
+    apply_translations(skills, collections, CATEGORIES)
     output = {
         "generated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "repo": REPO_URL,
+        "languages": LANGUAGES,
         "categories": CATEGORIES,
         "skills": skills,
         "collections": collections,
