@@ -19,7 +19,9 @@ Public repo: `https://github.com/krivanikm/claude-skills`, site: `https://krivan
 skills/<id>/SKILL.md          frontmatter: name (== <id>), description
 skills/<id>/meta.yaml         catalog metadata (schema below)
 skills/<id>/scripts/*         optional helper scripts
-catalog/external.yaml         external skills + collections
+catalog/external.yaml         external skills + collections (core)
+catalog/external/<group>.yaml more external skills, same schema, merged by build.py
+catalog/categories.yaml       category list
 scripts/build.py              -> site/data/skills.json + copies skills/ into site/skills/
 scripts/lint.py               validates skills/ and catalog (exit 1 on error)
 install.sh                    installer (see below)
@@ -42,18 +44,8 @@ summary:
   sk: Jedna alebo dve vety.
 ```
 
-## Categories (id: en / sk)
-- dev-workflow: Developer workflow / Vývojársky workflow
-- testing: Testing & quality / Testovanie a kvalita
-- linux: Linux & sysadmin / Linux a správa systému
-- productivity: Productivity / Produktivita
-- learning: Learning / Učenie
-- documents: Documents & office / Dokumenty a kancelária
-- design: Design & frontend / Dizajn a frontend
-- writing: Writing / Písanie
-- ai-agents: AI agents & orchestration / AI agenti a orchestrácia
-- security: Security & privacy / Bezpečnosť a súkromie
-- meta: Skills about skills / Skilly o skilloch
+## Categories
+Defined in `catalog/categories.yaml` (id, en, sk). The site must read them from skills.json, never hardcode them.
 
 ## catalog/external.yaml
 ```yaml
@@ -68,6 +60,7 @@ skills:
     category: documents
     tags: []
     lang: en
+    stars: 1234               # optional, repo stars when verified
     summary: {en: ..., sk: ...}
 collections:
   - id: ...
@@ -106,7 +99,7 @@ collections:
 ```
 - For `source: "external"`: `origin` is `"external"`, `url` = `<repo>/tree/<branch>/<path>`,
   `skill_md` = `https://raw.githubusercontent.com/<owner>/<repo>/<branch>/<path>/SKILL.md`,
-  `description` = `summary.en`, `files` = `[]`, `requires` = `[]`,
+  `description` = `summary.en`, `files` = `[]`, `requires` = `[]`, `stars` = number or null,
   `install` = `curl -fsSL https://raw.githubusercontent.com/krivanikm/claude-skills/main/install.sh | bash -s gh:<owner>/<repo>/<path>@<branch>`.
 - `skill_md` for ours is relative to the site root (build.py copies `skills/` to `site/skills/`).
 - Skills sorted: ours first (original, then new), then external; alphabetically within.

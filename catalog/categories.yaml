@@ -1,0 +1,28 @@
+- {id: dev-workflow, en: Developer workflow, sk: Vývojársky workflow}
+- {id: web-dev, en: Web development, sk: Webový vývoj}
+- {id: mobile, en: Mobile apps, sk: Mobilné aplikácie}
+- {id: game-dev, en: Game development, sk: Vývoj hier}
+- {id: testing, en: Testing & quality, sk: Testovanie a kvalita}
+- {id: devops-cloud, en: DevOps & cloud, sk: DevOps a cloud}
+- {id: databases, en: Databases, sk: Databázy}
+- {id: linux, en: Linux & sysadmin, sk: Linux a správa systému}
+- {id: hardware, en: Hardware & embedded, sk: Hardvér a embedded}
+- {id: security, en: Security & privacy, sk: Bezpečnosť a súkromie}
+- {id: ai-agents, en: AI agents & orchestration, sk: AI agenti a orchestrácia}
+- {id: data-analytics, en: Data & analytics, sk: Dáta a analytika}
+- {id: science, en: Science & research, sk: Veda a výskum}
+- {id: trading-finance, en: Trading & finance, sk: Trading a financie}
+- {id: business, en: Business & startups, sk: Biznis a startupy}
+- {id: marketing, en: Marketing & SEO, sk: Marketing a SEO}
+- {id: legal, en: Legal & compliance, sk: Právo a compliance}
+- {id: health, en: Health & fitness, sk: Zdravie a fitness}
+- {id: video, en: Video, sk: Video}
+- {id: audio, en: Audio & music, sk: Audio a hudba}
+- {id: image, en: Images & media, sk: Obrázky a médiá}
+- {id: design, en: Design & frontend, sk: Dizajn a frontend}
+- {id: writing, en: Writing, sk: Písanie}
+- {id: documents, en: Documents & office, sk: Dokumenty a kancelária}
+- {id: productivity, en: Productivity, sk: Produktivita}
+- {id: integrations, en: Apps & integrations, sk: Aplikácie a integrácie}
+- {id: learning, en: Learning & education, sk: Učenie a vzdelávanie}
+- {id: meta, en: Skills about skills, sk: Skilly o skilloch}

@@ -7,22 +7,23 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SKILLS_DIR = ROOT / "skills"
 EXTERNAL_FILE = ROOT / "catalog" / "external.yaml"
+EXTERNAL_DIR = ROOT / "catalog" / "external"
+
+
+def load_external():
+    merged = {"skills": [], "collections": []}
+    files = [EXTERNAL_FILE] + sorted(EXTERNAL_DIR.glob("*.yaml"))
+    for path in files:
+        if not path.is_file():
+            continue
+        data = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+        merged["skills"] += data.get("skills") or []
+        merged["collections"] += data.get("collections") or []
+    return merged
 REPO_URL = "https://github.com/krivanikm/claude-skills"
 RAW_INSTALL = "https://raw.githubusercontent.com/krivanikm/claude-skills/main/install.sh"
 
-CATEGORIES = [
-    {"id": "dev-workflow", "en": "Developer workflow", "sk": "Vývojársky workflow"},
-    {"id": "testing", "en": "Testing & quality", "sk": "Testovanie a kvalita"},
-    {"id": "linux", "en": "Linux & sysadmin", "sk": "Linux a správa systému"},
-    {"id": "productivity", "en": "Productivity", "sk": "Produktivita"},
-    {"id": "learning", "en": "Learning", "sk": "Učenie"},
-    {"id": "documents", "en": "Documents & office", "sk": "Dokumenty a kancelária"},
-    {"id": "design", "en": "Design & frontend", "sk": "Dizajn a frontend"},
-    {"id": "writing", "en": "Writing", "sk": "Písanie"},
-    {"id": "ai-agents", "en": "AI agents & orchestration", "sk": "AI agenti a orchestrácia"},
-    {"id": "security", "en": "Security & privacy", "sk": "Bezpečnosť a súkromie"},
-    {"id": "meta", "en": "Skills about skills", "sk": "Skilly o skilloch"},
-]
+CATEGORIES = yaml.safe_load((ROOT / "catalog" / "categories.yaml").read_text(encoding="utf-8"))
 CATEGORY_IDS = {c["id"] for c in CATEGORIES}
 
 FRONTMATTER = re.compile(r"\A---\s*\n(.*?)\n---\s*(?:\n|\Z)", re.S)
@@ -97,10 +98,7 @@ def check_skills(errors, ids):
 
 
 def check_external(errors, ids):
-    if not EXTERNAL_FILE.is_file():
-        errors.append("catalog/external.yaml missing")
-        return
-    data = read_yaml(EXTERNAL_FILE)
+    data = load_external()
     for entry in data.get("skills") or []:
         entry_id = entry.get("id")
         label = f"external {entry_id}"
