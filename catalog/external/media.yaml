@@ -594,6 +594,40 @@ skills:
   summary:
     en: 'Generates a slide deck from content: builds an outline with style instructions, then creates each slide as an image.'
     sk: 'Z obsahu vytvorí prezentáciu: zostaví osnovu so štýlovými pokynmi a potom vygeneruje každý slajd ako obrázok.'
+- id: blader-humanizer
+  name: humanizer
+  author: blader
+  license: MIT
+  repo: https://github.com/blader/humanizer
+  path: ''
+  branch: main
+  category: writing
+  tags:
+  - editing
+  - prose
+  - style
+  lang: en
+  stars: 79175
+  summary:
+    en: Rewrites AI-sounding text so it reads like a human writer, without changing what it says.
+    sk: Prepíše text, ktorý znie ako od AI, aby pôsobil ľudsky, bez zmeny obsahu.
+- id: rnjn-excalidraw
+  name: excalidraw
+  author: rnjn
+  license: see repo
+  repo: https://github.com/rnjn/cc-excalidraw-skill
+  path: ''
+  branch: main
+  category: image
+  tags:
+  - diagrams
+  - excalidraw
+  - wireframes
+  lang: en
+  stars: 71
+  summary:
+    en: Creates and edits Excalidraw diagrams – flowcharts, architecture diagrams and wireframes – as .excalidraw files.
+    sk: Vytvára a upravuje diagramy v Excalidraw – vývojové diagramy, architektúru a wireframy – ako súbory .excalidraw.
 collections:
 - id: remotion-skills
   name: Remotion skills
@@ -661,31 +695,3 @@ collections:
   summary:
     en: 'Skills for AI media tools and guides: image, video and audio generation, avatars, design and writing.'
     sk: 'Skilly pre AI mediálne nástroje a návody: generovanie obrázkov, videa a zvuku, avatary, dizajn a písanie.'
-- id: blader-humanizer
-  name: humanizer
-  author: blader
-  license: MIT
-  repo: https://github.com/blader/humanizer
-  path: ''
-  branch: main
-  category: writing
-  tags: [editing, prose, style]
-  lang: en
-  stars: 79175
-  summary:
-    en: Rewrites AI-sounding text so it reads like a human writer, without changing what it says.
-    sk: Prepíše text, ktorý znie ako od AI, aby pôsobil ľudsky, bez zmeny obsahu.
-- id: rnjn-excalidraw
-  name: excalidraw
-  author: rnjn
-  license: see repo
-  repo: https://github.com/rnjn/cc-excalidraw-skill
-  path: ''
-  branch: main
-  category: image
-  tags: [diagrams, excalidraw, wireframes]
-  lang: en
-  stars: 71
-  summary:
-    en: Creates and edits Excalidraw diagrams – flowcharts, architecture diagrams and wireframes – as .excalidraw files.
-    sk: Vytvára a upravuje diagramy v Excalidraw – vývojové diagramy, architektúru a wireframy – ako súbory .excalidraw.
