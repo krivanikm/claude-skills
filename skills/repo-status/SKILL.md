@@ -1,33 +1,33 @@
 ---
-name: stav-projektov
-description: Ranný prehľad všetkých git repozitárov naraz (predvolene ~/Projects a ~/GitHub, dajú sa pridať ďalšie priečinky). Ukáže necommitnuté zmeny, nepushnuté commity, zaostávanie za remote, repozitáre bez remote a staré vetvy, pomôže všetko commitnúť a pushnúť s rozumnými commit správami. Použi, keď používateľ napíše „stav projektov“, „čo mám necommitnuté“, „pushni všetko“, „zabudol som niečo pushnúť?“, „commitni to“, „čo som robil naposledy“, „pred odchodom zo školy/z domu“, alebo chce prehľad svojich repozitárov.
+name: repo-status
+description: Get a morning overview of Git repositories (defaults to ~/Projects and ~/GitHub, with optional additional folders). See uncommitted changes, unpushed commits, remote lag, repositories without a remote, and old branches; commit and push selected work with sensible messages. Use when the user asks for a repository status, what is uncommitted, to push everything, whether anything was left unpushed, to commit changes, what they worked on recently, or for an overview of their repositories.
 ---
 
-# Stav projektov
+# Repository status
 
-Cieľ: aby žiadna práca nezostala len na jednom počítači a aby bolo jasné, kde čo rozrobené. Komunikuj po slovensky a stručne.
+Goal: keep work from being stranded on one computer and make unfinished work easy to find. Be concise.
 
-## 1. Prehľad
+## 1. Overview
 
-Spusti `scripts/stav.sh`. Ak používateľ spomenie iné priečinky, pridaj ich ako argumenty. Ak treba aktuálne čísla v stĺpci ZA, najprv spusti `git fetch --all -q` v repozitároch s remote (paralelne, napr. `xargs -P8`). Fetch nič nemení, len stiahne informácie.
+Run `scripts/status.sh`. If the user mentions other folders, pass them as arguments. To get current counts in the BEHIND column, first run `git fetch --all -q` in repositories with a remote, in parallel if useful (for example, with `xargs -P8`). Fetch only updates remote information.
 
-Výsledok zhrň, nevypisuj celú tabuľku. Ukáž len repozitáre, ktoré potrebujú pozornosť, zoradené podľa naliehavosti:
-1. **nepushnuté commity**, ktoré existujú len na tomto disku,
-2. **necommitnuté zmeny** (pri každom 1 riadok: ktoré súbory, `git status -s | head`),
-3. **zaostávanie za remote**, ktoré treba stiahnuť (`pull`) skôr, ako sa začne pracovať,
-4. **bez remote**: navrhni `gh repo create --private --source . --push`, ak ide o vlastný projekt.
+Summarize the results instead of showing the full table. Show only repositories that need attention, in this order:
+1. **Unpushed commits** that exist only on this computer.
+2. **Uncommitted changes** (one line per repository: changed files, using `git status -s | head`).
+3. **Behind remote**: changes to pull before work begins.
+4. **No remote**: if it is the user's own project, suggest `gh repo create --private --source . --push`.
 
-Čisté repozitáre zhrň jedným číslom („ďalších 8 je v poriadku“).
+Summarize clean repositories with one count (for example, “8 more are up to date”).
 
-## 2. Commit a push (len na požiadanie)
+## 2. Commit and push (only when asked)
 
-Pre každý repozitár, ktorý používateľ vyberie:
-- `git diff --stat` a `git diff` (pri veľkom diffe stačia zmenené časti), aby si pochopil, čo sa zmenilo.
-- Nikdy necommituj tajné údaje: `.env`, `*.key`, `*-keys.sh`, tokeny ani heslá v kóde. Ak ich nájdeš, zastav a navrhni `.gitignore`. Necommituj ani `node_modules`, `venv` alebo build výstupy.
-- Commit správu píš v jazyku predchádzajúcich commitov v repozitári (`git log --oneline -5`): krátky popis toho, *čo* sa zmenilo, nie „update“.
-- Pred `push` skontroluj, či vetva nezaostáva. Ak áno, `git pull --rebase` a pri konflikte zastav a ukáž ho.
-- Nikdy nepoužívaj `push --force`, `reset --hard` ani `clean -fd` bez výslovnej žiadosti.
+For each repository the user selects:
+- Run `git diff --stat` and `git diff` (for large diffs, inspect only the changed sections) to understand what changed.
+- Never commit secrets: `.env`, `*.key`, `*-keys.sh`, tokens, or passwords in code. If any are found, stop and suggest `.gitignore`. Do not commit `node_modules`, `venv`, or build output.
+- Match the commit-message language used in the repository's recent commits (`git log --oneline -5`). Keep the message short and describe *what* changed, not “update”.
+- Before pushing, check whether the branch is behind. If so, run `git pull --rebase`; stop and show any conflicts.
+- Never use `push --force`, `reset --hard`, or `clean -fd` without an explicit request.
 
-## 3. „Čo som robil naposledy“
+## 3. “What did I work on recently?”
 
-`git log --since='7 days ago' --author="$(git config user.email)" --format='%cs %s'` cez všetky repozitáre, zoskupené podľa projektu. Hodí sa ako podklad k týždennému reportu alebo do školy.
+Across repositories, run `git log --since='7 days ago' --author="$(git config user.email)" --format='%cs %s'` and group results by repository. This can support a weekly report.

@@ -1,0 +1,7 @@
+category: dev-workflow
+tags: []
+requires: []
+origin: original
+summary:
+  en: Summarize the state of Git repositories, including local changes and remote sync status.
+  sk: Zhrnie stav Git repozitárov vrátane lokálnych zmien a synchronizácie so vzdialeným repozitárom.
