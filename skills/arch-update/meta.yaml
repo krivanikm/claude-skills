@@ -1,0 +1,7 @@
+category: linux
+tags: [arch, pacman, yay, updates, pacnew]
+requires: [arch-linux, pacman-contrib]
+origin: original
+summary:
+  en: Safe Arch Linux updates. Reads the Arch news and pending updates first, hands over the update command, then resolves .pacnew files and tells you whether a reboot is needed.
+  sk: Bezpečná aktualizácia Arch Linuxu. Najprv prečíta novinky a čakajúce aktualizácie, odovzdá príkaz na aktualizáciu, potom vyrieši .pacnew súbory a povie, či treba reštart.

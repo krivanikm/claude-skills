@@ -1,0 +1,7 @@
+category: linux
+tags: [linux, arch, troubleshooting, logs, journalctl]
+requires: [systemd]
+origin: original
+summary:
+  en: Diagnoses Linux problems such as Wi-Fi, sound, Bluetooth, graphics, disk, overheating, USB and crashes. Collects logs read-only, finds the cause and proposes fixes from the least invasive.
+  sk: Diagnostikuje problémy na Linuxe, napríklad Wi-Fi, zvuk, Bluetooth, grafiku, disk, prehrievanie, USB a pády. Zozbiera logy len na čítanie, nájde príčinu a navrhne opravy od najmenej invazívnych.
