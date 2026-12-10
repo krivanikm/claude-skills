@@ -11,7 +11,7 @@ usage() {
   cat <<USAGE
 Usage:
   install.sh [--force] <skill-id>
-  install.sh [--force] gh:<owner>/<repo>/<path>[@branch]
+  install.sh [--force] gh:<owner>/<repo>[/<path>][@branch]
   install.sh --list
   install.sh --help
 
@@ -75,7 +75,7 @@ if [[ "$spec" == gh:* ]]; then
   [ "$rest" != "$ref" ] || fail "invalid spec, expected gh:<owner>/<repo>/<path>[@branch]"
   repo="${rest%%/*}"
   path="${rest#*/}"
-  [ "$path" != "$rest" ] || fail "invalid spec, expected gh:<owner>/<repo>/<path>[@branch]"
+  [ "$path" != "$rest" ] || path="."
   path="${path%/}"
   [ -n "$owner" ] && [ -n "$repo" ] && [ -n "$path" ] && [ -n "$branch" ] || fail "invalid spec, expected gh:<owner>/<repo>/<path>[@branch]"
 else
@@ -87,6 +87,7 @@ else
 fi
 
 name="$(basename "$path")"
+[ "$path" != "." ] || name="$repo"
 destination="$TARGET_ROOT/$name"
 
 if [ -e "$destination" ] && [ "$force" -ne 1 ]; then
@@ -103,7 +104,11 @@ curl -fsSL "$url" -o "$workdir/archive.tar.gz" || fail "download failed: $url"
 top="$(tar -tzf "$workdir/archive.tar.gz" | awk -F/ 'NR==1{print $1}')"
 [ -n "$top" ] || fail "empty archive"
 
-tar -xzf "$workdir/archive.tar.gz" -C "$workdir" --wildcards "$top/$path/*" 2>/dev/null || fail "folder not found in repository: $path"
+if [ "$path" = "." ]; then
+  tar -xzf "$workdir/archive.tar.gz" -C "$workdir" || fail "could not extract archive"
+else
+  tar -xzf "$workdir/archive.tar.gz" -C "$workdir" --wildcards "$top/$path/*" 2>/dev/null || fail "folder not found in repository: $path"
+fi
 
 source_dir="$workdir/$top/$path"
 [ -d "$source_dir" ] || fail "folder not found in repository: $path"

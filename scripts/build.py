@@ -102,7 +102,10 @@ def build_external(entry):
     repo = entry["repo"].rstrip("/")
     owner_repo = "/".join(repo.split("/")[-2:])
     branch = entry.get("branch", "main")
-    path = entry["path"].strip("/")
+    path = (entry.get("path") or "").strip("/")
+    tree = f"{repo}/tree/{branch}" + (f"/{path}" if path else "")
+    raw = f"https://raw.githubusercontent.com/{owner_repo}/{branch}" + (f"/{path}" if path else "")
+    spec = f"gh:{owner_repo}" + (f"/{path}" if path else "") + f"@{branch}"
     summary = entry.get("summary") or {}
     return {
         "id": entry["id"],
@@ -116,11 +119,11 @@ def build_external(entry):
         "description": clean_text(summary.get("en")),
         "author": entry.get("author", ""),
         "license": entry.get("license", ""),
-        "url": f"{repo}/tree/{branch}/{path}",
-        "skill_md": f"https://raw.githubusercontent.com/{owner_repo}/{branch}/{path}/SKILL.md",
+        "url": tree,
+        "skill_md": f"{raw}/SKILL.md",
         "files": [],
         "stars": entry.get("stars"),
-        "install": f"curl -fsSL {RAW_INSTALL} | bash -s gh:{owner_repo}/{path}@{branch}",
+        "install": f"curl -fsSL {RAW_INSTALL} | bash -s {spec}",
     }
 
 

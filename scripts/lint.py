@@ -107,7 +107,7 @@ def check_external(errors, ids):
         ids.append(entry_id)
         if entry.get("category") not in CATEGORY_IDS:
             errors.append(f"{label}: invalid category {entry.get('category')!r}")
-        for field in ("repo", "path", "name"):
+        for field in ("repo", "name"):
             if not entry.get(field):
                 errors.append(f"{label}: {field} missing")
         if not str(entry.get("repo", "")).startswith("https://"):
