@@ -1,0 +1,404 @@
+skills:
+- id: aklofas-kicad
+  name: kicad
+  author: aklofas
+  license: MIT
+  repo: https://github.com/aklofas/kicad-happy
+  path: skills/kicad
+  branch: main
+  category: hardware
+  tags:
+  - kicad
+  - pcb
+  - schematic
+  - review
+  lang: en
+  stars: 1980
+  summary:
+    en: 'Analyzes KiCad schematics and PCB layouts: traces nets, checks DRC/ERC and DFM, reviews regulators and power trees, and extracts BOM data with confidence-labelled findings.'
+    sk: 'Analyzuje schémy a dosky v KiCade: sleduje siete, kontroluje DRC/ERC a DFM, posudzuje regulátory a napájacie stromy a získava BOM s ohodnotenou istotou nálezov.'
+- id: aklofas-spice
+  name: spice
+  author: aklofas
+  license: MIT
+  repo: https://github.com/aklofas/kicad-happy
+  path: skills/spice
+  branch: main
+  category: hardware
+  tags:
+  - spice
+  - simulation
+  - kicad
+  - ngspice
+  lang: en
+  stars: 1980
+  summary:
+    en: Runs automatic SPICE simulations (ngspice, LTspice, Xyce) on subcircuits found in KiCad schematics to verify filters, dividers, opamp gains and crystal loading.
+    sk: Spúšťa automatické SPICE simulácie (ngspice, LTspice, Xyce) podobvodov z KiCad schém a overuje filtre, deliče, zosilnenie opampov a zaťaženie kryštálu.
+- id: aklofas-emc
+  name: emc
+  author: aklofas
+  license: MIT
+  repo: https://github.com/aklofas/kicad-happy
+  path: skills/emc
+  branch: main
+  category: hardware
+  tags:
+  - emc
+  - pcb
+  - kicad
+  - compliance
+  lang: en
+  stars: 1980
+  summary:
+    en: EMC pre-compliance risk analysis of KiCad PCBs covering ground planes, decoupling, clock routing, differential pairs, return paths, ESD and shielding.
+    sk: 'Predbežná analýza EMC rizík dosiek v KiCade: zemné plochy, blokovanie, vedenie hodín, diferenciálne páry, spätné cesty, ESD a tienenie.'
+- id: aklofas-jlcpcb
+  name: jlcpcb
+  author: aklofas
+  license: MIT
+  repo: https://github.com/aklofas/kicad-happy
+  path: skills/jlcpcb
+  branch: main
+  category: hardware
+  tags:
+  - jlcpcb
+  - pcb
+  - manufacturing
+  - bom
+  lang: en
+  stars: 1980
+  summary:
+    en: 'Guides PCB fabrication and assembly at JLCPCB: BOM and CPL generation, basic vs extended parts, design rules and the ordering workflow for KiCad boards.'
+    sk: 'Sprevádza výrobou a osadením dosiek v JLCPCB: generovanie BOM a CPL, základné vs rozšírené súčiastky, návrhové pravidlá a objednávka dosky z KiCadu.'
+- id: hdl-tools-fpga-emulation
+  name: fpga-emulation
+  author: hdl-tools
+  license: MIT
+  repo: https://github.com/hdl-tools/digital-chip-design-agents
+  path: plugins/fpga/skills/fpga-emulation
+  branch: master
+  category: hardware
+  tags:
+  - fpga
+  - prototyping
+  - xilinx
+  - intel
+  lang: en
+  stars: 251
+  summary:
+    en: 'FPGA prototyping: adapting ASIC RTL, multi-FPGA partitioning, synthesis and timing closure, hardware bring-up and software validation on the prototype.'
+    sk: 'FPGA prototypovanie: úprava ASIC RTL, rozdelenie na viac FPGA, syntéza a splnenie časovania, oživenie hardvéru a validácia softvéru na prototype.'
+- id: hdl-tools-rtl-design
+  name: rtl-design
+  author: hdl-tools
+  license: MIT
+  repo: https://github.com/hdl-tools/digital-chip-design-agents
+  path: plugins/rtl-design/skills/rtl-design
+  branch: master
+  category: hardware
+  tags:
+  - systemverilog
+  - rtl
+  - lint
+  - cdc
+  lang: en
+  stars: 251
+  summary:
+    en: 'SystemVerilog RTL design: module planning, coding standards, lint, CDC/RDC analysis and synthesis-readiness checks for ASIC or FPGA targets.'
+    sk: 'Návrh RTL v SystemVerilogu: plánovanie modulov, štandardy kódovania, lint, analýza CDC/RDC a kontrola pripravenosti na syntézu pre ASIC aj FPGA.'
+- id: hdl-tools-functional-verification
+  name: functional-verification
+  author: hdl-tools
+  license: MIT
+  repo: https://github.com/hdl-tools/digital-chip-design-agents
+  path: plugins/verification/skills/functional-verification
+  branch: master
+  category: hardware
+  tags:
+  - uvm
+  - verification
+  - systemverilog
+  - coverage
+  lang: en
+  stars: 251
+  summary:
+    en: 'UVM-based functional verification: testbench architecture, test planning, constrained-random stimulus, coverage closure and regression sign-off.'
+    sk: 'Funkčná verifikácia pomocou UVM: architektúra testbenchu, plánovanie testov, náhodné podnety s obmedzeniami, uzavretie pokrytia a schválenie regresie.'
+- id: hdl-tools-logic-synthesis
+  name: logic-synthesis
+  author: hdl-tools
+  license: MIT
+  repo: https://github.com/hdl-tools/digital-chip-design-agents
+  path: plugins/synthesis/skills/logic-synthesis
+  branch: master
+  category: hardware
+  tags:
+  - synthesis
+  - sdc
+  - timing
+  - netlist
+  lang: en
+  stars: 251
+  summary:
+    en: 'Logic synthesis from RTL to gate-level netlist: SDC constraints, compile strategy for timing/area/power, netlist quality checks and LEC.'
+    sk: 'Logická syntéza z RTL do netlistu hradiel: obmedzenia SDC, stratégia kompilácie pre čas/plochu/spotrebu, kontrola kvality netlistu a LEC.'
+- id: leokemp223-build-idf
+  name: build-idf
+  author: LeoKemp223
+  license: see repo
+  repo: https://github.com/LeoKemp223/embed-ai-tool
+  path: skills/build-idf
+  branch: master
+  category: hardware
+  tags:
+  - esp-idf
+  - esp32
+  - build
+  - firmware
+  lang: zh
+  stars: 1113
+  summary:
+    en: Configures and builds ESP-IDF firmware projects with idf.py build via bundled scripts and locates the resulting firmware artifacts.
+    sk: Konfiguruje a zostavuje firmvérové projekty ESP-IDF cez idf.py build pomocou priložených skriptov a nájde výsledné artefakty firmvéru.
+- id: leokemp223-debug-gdb-openocd
+  name: debug-gdb-openocd
+  author: LeoKemp223
+  license: see repo
+  repo: https://github.com/LeoKemp223/embed-ai-tool
+  path: skills/debug-gdb-openocd
+  branch: master
+  category: hardware
+  tags:
+  - openocd
+  - gdb
+  - debugging
+  - embedded
+  lang: zh
+  stars: 1113
+  summary:
+    en: Starts or attaches a GDB session through OpenOCD for firmware download, live debugging and crash-state inspection using bundled scripts.
+    sk: Spustí alebo pripojí GDB reláciu cez OpenOCD na nahratie firmvéru, ladenie za behu a skúmanie stavu po páde pomocou priložených skriptov.
+- id: esphome-embedded-memory
+  name: embedded-memory
+  author: ESPHome
+  license: see repo
+  repo: https://github.com/esphome/esphome
+  path: .agents/skills/embedded-memory
+  branch: dev
+  category: hardware
+  tags:
+  - esphome
+  - memory
+  - cpp
+  - microcontroller
+  lang: en
+  stars: 12264
+  summary:
+    en: Official ESPHome guidance on choosing C++ containers and storage that avoid heap fragmentation on microcontrollers (std::array, StaticVector, FixedVector, RAMAllocator).
+    sk: Oficiálne pravidlá ESPHome pre výber C++ kontajnerov a úložiska, ktoré na mikrokontroléroch zabraňujú fragmentácii haldy (std::array, StaticVector, FixedVector, RAMAllocator).
+- id: esphome-component-codegen
+  name: component-codegen
+  author: ESPHome
+  license: see repo
+  repo: https://github.com/esphome/esphome
+  path: .agents/skills/component-codegen
+  branch: dev
+  category: hardware
+  tags:
+  - esphome
+  - python
+  - esp32
+  - components
+  lang: en
+  stars: 12264
+  summary:
+    en: 'Official ESPHome guide to the Python side of a component: __init__.py, platform files, to_code, hub child entities, pins and uart/i2c/spi helpers.'
+    sk: 'Oficiálny sprievodca ESPHome pre Python časť komponentu: __init__.py, súbory platforiem, to_code, podriadené entity huba, piny a pomocníci uart/i2c/spi.'
+- id: kukucaicndy-esp32-dev-idf
+  name: esp32-dev-idf
+  author: kukucaiCndy
+  license: see repo
+  repo: https://github.com/kukucaiCndy/embedded_ai_skills
+  path: esp32/esp32-dev-idf
+  branch: master
+  category: hardware
+  tags:
+  - esp32
+  - esp-idf
+  - jtag
+  - firmware
+  lang: en
+  stars: 63
+  summary:
+    en: 'ESP-IDF development workflow for ESP32: environment setup, project creation, compile, flash, monitor and JTAG debugging on Windows, Linux and macOS.'
+    sk: 'Pracovný postup vývoja pre ESP32 v ESP-IDF: príprava prostredia, vytvorenie projektu, kompilácia, flashovanie, monitor a ladenie cez JTAG na Windows, Linuxe aj macOS.'
+- id: jl-codes-pio-manager
+  name: pio-manager
+  author: jl-codes
+  license: MIT
+  repo: https://github.com/jl-codes/platformio-mcp
+  path: plugins/platformio-mcp/skills/pio-manager
+  branch: main
+  category: hardware
+  tags:
+  - platformio
+  - esp32
+  - flashing
+  - serial
+  lang: en
+  stars: 58
+  summary:
+    en: Runs PlatformIO builds, uploads, library management, tests and serial logs through one CLI and fixes PORT_BUSY and ESP32 port-drift errors.
+    sk: Spúšťa zostavenie, nahrávanie, správu knižníc, testy a sériové logy PlatformIO cez jedno CLI a rieši chyby PORT_BUSY a posun portov ESP32.
+- id: jl-codes-platformio-debug
+  name: platformio-debug
+  author: jl-codes
+  license: MIT
+  repo: https://github.com/jl-codes/platformio-mcp
+  path: plugins/platformio-mcp/skills/platformio-debug
+  branch: main
+  category: hardware
+  tags:
+  - platformio
+  - debugging
+  - build
+  - firmware
+  lang: en
+  stars: 58
+  summary:
+    en: 'Diagnoses PlatformIO build, upload and configuration failures: compiler errors, missing libraries, platformio.ini issues, memory overflows and crash backtraces.'
+    sk: 'Diagnostikuje chyby zostavenia, nahrávania a konfigurácie v PlatformIO: chyby kompilátora, chýbajúce knižnice, problémy s platformio.ini, pretečenie pamäte a backtrace pádov.'
+- id: lilithsemi-fpga-bringup
+  name: fpga-bringup
+  author: LilithSemi
+  license: Apache-2.0
+  repo: https://github.com/LilithSemi/claude-for-hardware
+  path: skills/fpga-bringup
+  branch: master
+  category: hardware
+  tags:
+  - fpga
+  - jtag
+  - bitstream
+  - raspberry-pi
+  lang: en
+  stars: 28
+  summary:
+    en: Loads a bitstream onto a physical FPGA and drives or observes it over JTAG or GPIO, including bit-banged JTAG from a Raspberry Pi and silent configuration failures.
+    sk: Nahráva bitstream do fyzického FPGA a ovláda alebo sleduje ho cez JTAG či GPIO vrátane JTAG z Raspberry Pi a tichých zlyhaní konfigurácie.
+- id: lilithsemi-fpga-synthesis-fit
+  name: fpga-synthesis-fit
+  author: LilithSemi
+  license: Apache-2.0
+  repo: https://github.com/LilithSemi/claude-for-hardware
+  path: skills/fpga-synthesis-fit
+  branch: master
+  category: hardware
+  tags:
+  - fpga
+  - yosys
+  - nextpnr
+  - ecp5
+  lang: en
+  stars: 28
+  summary:
+    en: 'Synthesizes RTL with yosys and nextpnr for ECP5 and similar FPGAs: fixes area and routing congestion, measures Fmax and instantiates block RAM.'
+    sk: 'Syntetizuje RTL pomocou yosys a nextpnr pre ECP5 a podobné FPGA: rieši zaplnenie plochy a smerovanie, meria Fmax a inštancuje blokovú RAM.'
+- id: luyanfcp-kicad-drc-triage
+  name: kicad-drc-triage
+  author: LuYanFCP
+  license: MIT
+  repo: https://github.com/LuYanFCP/dsh-kicad
+  path: packages/kicad-skills/skills/kicad-drc-triage
+  branch: main
+  category: hardware
+  tags:
+  - kicad
+  - drc
+  - pcb
+  - layout
+  lang: en
+  stars: 26
+  summary:
+    en: Explains how to read KiCad DRC results (clearance, courtyards, unconnected items, track width) and the board edits that fix each violation.
+    sk: Vysvetľuje, ako čítať výsledky DRC v KiCade (odstupy, courtyardy, nepripojené prvky, šírka ciest) a aké úpravy dosky opravia jednotlivé porušenia.
+- id: luyanfcp-kicad-mcu-check
+  name: kicad-mcu-check
+  author: LuYanFCP
+  license: MIT
+  repo: https://github.com/LuYanFCP/dsh-kicad
+  path: packages/kicad-skills/skills/kicad-mcu-check
+  branch: main
+  category: hardware
+  tags:
+  - kicad
+  - mcu
+  - esp32
+  - gpio
+  lang: en
+  stars: 26
+  summary:
+    en: Checks microcontroller wiring in a KiCad design (strapping pins, reserved flash pins, input-only GPIOs, decoupling) and simulates firmware on ATtiny and classic ESP32.
+    sk: Kontroluje zapojenie mikrokontroléra v návrhu KiCad (strapping piny, rezervované piny flash, GPIO len na vstup, blokovanie) a simuluje firmvér na ATtiny a klasickom ESP32.
+- id: avatarsd-kicad-schematic
+  name: kicad-schematic
+  author: AvatarSD
+  license: MIT
+  repo: https://github.com/AvatarSD/KiSkill
+  path: skills/kicad-schematic
+  branch: main
+  category: hardware
+  tags:
+  - kicad
+  - schematic
+  - erc
+  - pcb
+  lang: en
+  stars: 22
+  summary:
+    en: Generates and modifies KiCad schematics and PCBs programmatically with geometric verification, headless ERC and rendered visual inspection.
+    sk: Programovo generuje a upravuje schémy a dosky v KiCade s geometrickým overením, ERC bez GUI a vizuálnou kontrolou vykreslenia.
+collections:
+- id: aklofas-kicad-happy
+  name: kicad-happy
+  url: https://github.com/aklofas/kicad-happy
+  summary:
+    en: 'KiCad skill suite: design analysis, SPICE, EMC, and BOM/ordering helpers for DigiKey, Mouser, LCSC, JLCPCB and PCBWay.'
+    sk: 'Súbor skillov pre KiCad: analýza návrhu, SPICE, EMC a pomocníci pre BOM a objednávky v DigiKey, Mouser, LCSC, JLCPCB a PCBWay.'
+- id: hdl-tools-digital-chip-design-agents
+  name: digital-chip-design-agents
+  url: https://github.com/hdl-tools/digital-chip-design-agents
+  summary:
+    en: 'Skills for the full digital chip flow: RTL, verification, synthesis, STA, DFT, physical design, FPGA emulation and firmware.'
+    sk: 'Skilly pre celý tok návrhu digitálnych čipov: RTL, verifikácia, syntéza, STA, DFT, fyzický návrh, FPGA emulácia a firmvér.'
+- id: leokemp223-embed-ai-tool
+  name: embed-ai-tool
+  url: https://github.com/LeoKemp223/embed-ai-tool
+  summary:
+    en: 'Embedded toolchain skills: build, flash and debug for Keil, IAR, CMake, ESP-IDF, PlatformIO, J-Link and OpenOCD, plus serial and logic-analyzer tools.'
+    sk: 'Skilly pre embedded nástroje: zostavenie, flashovanie a ladenie pre Keil, IAR, CMake, ESP-IDF, PlatformIO, J-Link a OpenOCD, plus sériové a logické analyzátory.'
+- id: esphome-esphome-skills
+  name: esphome (agent skills)
+  url: https://github.com/esphome/esphome/tree/dev/.agents/skills
+  summary:
+    en: 'Official ESPHome contributor skills: component code generation, config validation, automations, memory use and code review.'
+    sk: 'Oficiálne skilly ESPHome pre prispievateľov: generovanie kódu komponentov, validácia konfigurácie, automatizácie, pamäť a code review.'
+- id: jl-codes-platformio-mcp
+  name: platformio-mcp
+  url: https://github.com/jl-codes/platformio-mcp
+  summary:
+    en: PlatformIO agent plugin with skills for build, flash, serial diagnostics, hardware-in-the-loop tests and firmware bring-up.
+    sk: Plugin pre agentov k PlatformIO so skillmi na zostavenie, flashovanie, sériovú diagnostiku, testy hardware-in-the-loop a oživenie firmvéru.
+- id: lilithsemi-claude-for-hardware
+  name: claude-for-hardware
+  url: https://github.com/LilithSemi/claude-for-hardware
+  summary:
+    en: Hardware skills for FPGA bring-up, synthesis and fit, RTL area/timing, SoC integration and tapeout pre-checks.
+    sk: Hardvérové skilly pre oživenie FPGA, syntézu a fit, plochu a časovanie RTL, integráciu SoC a predbežné kontroly pred tapeoutom.
+- id: luyanfcp-dsh-kicad
+  name: dsh-kicad
+  url: https://github.com/LuYanFCP/dsh-kicad
+  summary:
+    en: 'KiCad agent skills: design brief, schematic design, PCB layout, ERC/DRC triage, datasheet checks and simulation.'
+    sk: 'Skilly pre agentov v KiCade: zadanie návrhu, návrh schémy, rozloženie dosky, triedenie ERC/DRC, kontrola datasheetov a simulácia.'
