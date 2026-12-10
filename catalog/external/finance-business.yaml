@@ -594,23 +594,6 @@ skills:
   summary:
     en: 'Audits and diagnoses SEO: technical issues, indexing, on-page and titles, Core Web Vitals and why traffic dropped or a page won''t rank.'
     sk: 'Auditovanie a diagnostika SEO: technické problémy, indexácia, on-page a titulky, Core Web Vitals a dôvody poklesu návštevnosti alebo zlého umiestnenia stránky.'
-- id: coreyhaines31-copywriting
-  name: copywriting
-  author: Corey Haines
-  license: MIT
-  repo: https://github.com/coreyhaines31/marketingskills
-  path: skills/copywriting
-  branch: main
-  category: marketing
-  tags:
-  - copywriting
-  - landing-pages
-  - messaging
-  lang: en
-  stars: 65622
-  summary:
-    en: Writes or rewrites page copy for homepage, landing, pricing and feature pages, diagnosing the input first and changing only what is needed.
-    sk: Píše alebo prepisuje texty stránok pre domovskú, vstupnú, cenovú a funkčnú stránku, najprv vyhodnotí vstup a mení iba to, čo je potrebné.
 - id: coreyhaines31-cold-email
   name: cold-email
   author: Corey Haines
