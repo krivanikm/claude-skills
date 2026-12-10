@@ -1,0 +1,36 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0}
+body{width:1280px;height:640px;background:#faf9f6;font-family:"Noto Sans",system-ui,sans-serif;color:#1f1d1a;overflow:hidden;position:relative}
+.wrap{position:absolute;inset:0;padding:64px 80px 96px;display:flex;flex-direction:column}
+.brand{display:flex;align-items:center;gap:16px;font-weight:700;font-size:28px}
+.logo{width:48px;height:48px;border-radius:11px;background:#c8553d;display:grid;place-items:center}
+h1{font-size:88px;line-height:1.02;letter-spacing:-2.5px;margin-top:40px;font-weight:800}
+h1 span{color:#c8553d}
+p{font-size:30px;color:#6b665c;margin-top:22px;max-width:700px;line-height:1.35}
+.stats{display:flex;gap:14px;margin-top:auto}
+.pill{border:1.5px solid #e5e1d8;background:#fff;border-radius:999px;padding:12px 24px;font-size:24px;color:#6b665c}
+.pill b{color:#1f1d1a}
+.cards{position:absolute;right:36px;top:58px;width:400px;display:flex;flex-direction:column;gap:18px;transform:rotate(-4deg)}
+.card{background:#fff;border:1.5px solid #e5e1d8;border-radius:16px;padding:22px 26px;box-shadow:0 10px 30px rgba(31,29,26,.08)}
+.card .top{display:flex;justify-content:space-between;align-items:center}
+.card code{font-family:"JetBrains Mono",ui-monospace,monospace;font-size:24px;font-weight:700}
+.b{font-size:15px;font-weight:700;letter-spacing:.8px;padding:5px 11px;border-radius:7px}
+.ours{background:#def3ea;color:#1f7a5a}.new{background:#fcefd2;color:#b7791f}.ext{background:#e3e9fd;color:#3b5bdb}
+.card .d{font-size:19px;color:#6b665c;margin-top:10px;line-height:1.35}
+.url{position:absolute;left:80px;bottom:40px;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:22px;color:#a63f29}
+</style></head><body>
+<div class="cards">
+  <div class="card"><div class="top"><code>fpga-dev</code><span class="b new">NEW</span></div><div class="d">Lint, simulate, synthesize and flash HDL with open tools.</div></div>
+  <div class="card"><div class="top"><code>trader-scanner</code><span class="b ext">EXTERNAL</span></div><div class="d">Scans thousands of charts for breakout setups.</div></div>
+  <div class="card"><div class="top"><code>arch-update</code><span class="b ours">OURS</span></div><div class="d">Safe Arch Linux updates that read the news first.</div></div>
+  <div class="card"><div class="top"><code>humanizer</code><span class="b ext">EXTERNAL</span></div><div class="d">Rewrites AI-sounding text to read human.</div></div>
+</div>
+<div class="wrap">
+  <div class="brand"><div class="logo"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>Claude Skills Encyclopedia</div>
+  <h1>Teach Claude<br><span>new tricks.</span></h1>
+  <p>A searchable catalog of verified Agent Skills.<br>Install any of them with one line.</p>
+  <div class="stats"><div class="pill"><b>297</b> skills</div><div class="pill"><b>28</b> categories</div><div class="pill"><b>EN</b> · SK</div></div>
+</div>
+<div class="url">krivanikm.github.io/claude-skills</div>
+</body></html>
