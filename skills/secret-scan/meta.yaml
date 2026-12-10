@@ -1,0 +1,7 @@
+category: security
+tags: [security, secrets, git, gitleaks]
+requires: []
+origin: new
+summary:
+  en: Scan working trees and Git history for exposed credentials before publishing or pushing.
+  sk: Naskenuje pracovný strom a históriu Git na uniknuté prihlasovacie údaje pred zverejnením alebo odoslaním zmien.

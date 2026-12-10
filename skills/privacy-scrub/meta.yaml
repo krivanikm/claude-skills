@@ -1,0 +1,7 @@
+category: security
+tags: [privacy, redaction, exif, metadata]
+requires: []
+origin: new
+summary:
+  en: Detect personal data and sensitive metadata before publishing files, repositories, or documents.
+  sk: Zistí osobné údaje a citlivé metadáta pred publikovaním súborov, repozitárov alebo dokumentov.
