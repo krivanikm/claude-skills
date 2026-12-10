@@ -1,0 +1,7 @@
+category: hardware
+tags: [arduino, arduino-cli, platformio, microcontroller, serial]
+requires: [arduino-cli]
+origin: new
+summary:
+  en: Headless Arduino development with arduino-cli. Detects the board, installs cores and libraries, compiles and uploads with the right FQBN, reads the serial port with a timeout and explains common errors. PlatformIO as an alternative.
+  sk: Arduino vývoj bez grafického rozhrania cez arduino-cli. Rozpozná dosku, nainštaluje jadrá a knižnice, skompiluje a nahrá s správnym FQBN, prečíta sériový port s časovým limitom a vysvetlí časté chyby. PlatformIO ako alternatíva.
