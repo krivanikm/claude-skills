@@ -100,7 +100,7 @@ url="https://codeload.github.com/$owner/$repo/tar.gz/$branch"
 echo "Downloading $owner/$repo@$branch"
 curl -fsSL "$url" -o "$workdir/archive.tar.gz" || fail "download failed: $url"
 
-top="$(tar -tzf "$workdir/archive.tar.gz" | head -n 1 | cut -d/ -f1)"
+top="$(tar -tzf "$workdir/archive.tar.gz" | awk -F/ 'NR==1{print $1}')"
 [ -n "$top" ] || fail "empty archive"
 
 tar -xzf "$workdir/archive.tar.gz" -C "$workdir" --wildcards "$top/$path/*" 2>/dev/null || fail "folder not found in repository: $path"
