@@ -157,10 +157,9 @@ function storeLang(lang) {
 }
 
 function detectLang() {
-  const stored = readStoredLang();
-  if (stored) return stored;
-  const nav = (navigator.language || "en").toLowerCase();
-  return nav.startsWith("sk") || nav.startsWith("cs") ? "sk" : "en";
+  const param = new URLSearchParams(location.search).get("lang");
+  if (param === "en" || param === "sk") return param;
+  return readStoredLang() || "en";
 }
 
 function summaryOf(skill) {

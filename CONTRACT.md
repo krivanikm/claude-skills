@@ -112,7 +112,7 @@ folder unless `--force`, checks that `SKILL.md` exists, prints where it was inst
 Pure bash + curl + tar.
 
 ## Website behaviour (site/)
-- Header: title "Claude Skills Encyclopedia", search box, EN/SK toggle (default from `navigator.language`,
+- Header: title "Claude Skills Encyclopedia", search box, EN/SK toggle (default English, `?lang=sk` forces Slovak,
   remembered in localStorage wrapped in try/catch).
 - Filters: category chips, source (All / Ours / External), live text search over name, summary, tags, description.
 - Grid of cards: name, source badge (Ours / New / External + author), category, summary in current language, tags.
