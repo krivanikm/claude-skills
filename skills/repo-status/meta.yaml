@@ -1,6 +1,6 @@
 category: dev-workflow
-tags: []
-requires: []
+tags: [git, status, push]
+requires: [git]
 origin: original
 summary:
   en: Summarize the state of Git repositories, including local changes and remote sync status.

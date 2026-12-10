@@ -1,5 +1,5 @@
 category: ai-agents
-tags: []
+tags: [subagents, routing, orchestration]
 requires: [ai-run, ai-orch]
 origin: original
 summary:
