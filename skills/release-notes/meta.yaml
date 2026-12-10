@@ -1,0 +1,7 @@
+category: dev-workflow
+tags: [git, changelog, semver, release]
+requires: [git]
+origin: new
+summary:
+  en: Builds a Keep a Changelog entry and the next semantic version from commits since the last tag, and proposes the tag command without pushing.
+  sk: Zostaví záznam do changelogu vo formáte Keep a Changelog a ďalšiu sémantickú verziu z commitov od posledného tagu a navrhne príkaz na tag bez pushovania.

@@ -1,0 +1,7 @@
+category: dev-workflow
+tags: [git, commits, conventional-commits, staging]
+requires: [git]
+origin: new
+summary:
+  en: Turns a messy working tree into clean, atomic commits that match the repository's message style, without committing secrets or build output.
+  sk: Premení neprehľadný pracovný strom na čisté atomické commity v štýle správ daného repozitára a nikdy nezaradí tajomstvá ani build výstupy.
