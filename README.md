@@ -39,6 +39,9 @@ Skills are installed into `${CLAUDE_SKILLS_DIR:-$HOME/.claude/skills}`. Use `--f
 | secret-scan | Security & privacy | Looks for leaked secrets in files and git history. |
 | privacy-scrub | Security & privacy | Removes personal data from a repository before publishing. |
 | skill-auditor | Skills about skills | Reviews a skill for quality, safety and trigger accuracy. |
+| arduino-dev | Hardware & embedded | Headless Arduino builds, uploads and serial debugging with arduino-cli. |
+| esp32-dev | Hardware & embedded | ESP32 development with ESP-IDF, Arduino, PlatformIO or MicroPython. |
+| fpga-dev | Hardware & embedded | Open-source FPGA flow: lint, simulate, synthesize, place and route, program. |
 
 ## External skills
 

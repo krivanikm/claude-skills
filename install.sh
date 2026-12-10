@@ -5,7 +5,7 @@ REPO_OWNER="krivanikm"
 REPO_NAME="claude-skills"
 REPO_BRANCH="main"
 TARGET_ROOT="${CLAUDE_SKILLS_DIR:-$HOME/.claude/skills}"
-OUR_SKILLS="arch-update linux-diagnose system-cleanup repo-status daily-plan study-buddy folder-tidy worker-router commit-craft release-notes readme-refresh dependency-audit secret-scan privacy-scrub skill-auditor"
+OUR_SKILLS="arch-update linux-diagnose system-cleanup repo-status daily-plan study-buddy folder-tidy worker-router commit-craft release-notes readme-refresh dependency-audit secret-scan privacy-scrub skill-auditor arduino-dev esp32-dev fpga-dev"
 
 usage() {
   cat <<USAGE
