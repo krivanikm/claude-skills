@@ -127,6 +127,17 @@ def build_external(entry):
     }
 
 
+def unique_collections(items):
+    seen = set()
+    result = []
+    for item in items:
+        key = item["url"].rstrip("/").lower()
+        if key not in seen:
+            seen.add(key)
+            result.append(item)
+    return result
+
+
 def sort_key(skill):
     if skill["source"] == "ours":
         rank = 0 if skill["origin"] == "original" else 1
@@ -142,7 +153,7 @@ def main():
     collections = [
         {"id": c["id"], "name": c["name"], "url": c["url"],
          "summary": {"en": clean_text(c["summary"]["en"]), "sk": clean_text(c["summary"]["sk"])}}
-        for c in external_data.get("collections") or []
+        for c in unique_collections(external_data.get("collections") or [])
     ]
     skills = sorted(ours + external, key=sort_key)
     output = {
