@@ -1,0 +1,7 @@
+category: ai-agents
+tags: [subagents, routing, orchestration]
+requires: [ai-run, ai-orch]
+origin: original
+summary:
+  en: Route coding tasks to external CLI agents or Claude subagents, then verify the results.
+  sk: Smeruje programátorské úlohy na externých CLI agentov alebo Claude subagentov a následne overuje výsledky.

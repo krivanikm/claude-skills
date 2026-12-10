@@ -1,0 +1,7 @@
+category: security
+tags: [dependencies, vulnerabilities, npm, pip, cargo, go]
+requires: [git]
+origin: new
+summary:
+  en: Runs each ecosystem's native outdated and vulnerability tools, ranks the findings by risk and proposes minimal safe upgrades without touching major versions.
+  sk: Spustí natívne nástroje pre zastarané a zraniteľné závislosti v každom ekosystéme, zoradí nálezy podľa rizika a navrhne minimálne bezpečné aktualizácie bez zásahu do hlavných verzií.

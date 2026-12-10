@@ -1,0 +1,1079 @@
+skills:
+- id: anthropics-analyze
+  name: analyze
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/knowledge-work-plugins
+  path: data/skills/analyze
+  branch: main
+  category: data-analytics
+  tags:
+  - analysis
+  - metrics
+  - reports
+  lang: en
+  stars: 37841
+  summary:
+    en: Answers data questions from quick metric lookups to full stakeholder-ready analyses of trends, drops and segment comparisons.
+    sk: Odpovedá na dátové otázky od rýchleho zistenia metriky až po úplné analýzy trendov, poklesov a porovnaní segmentov pripravené pre vedenie.
+- id: anthropics-build-dashboard
+  name: build-dashboard
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/knowledge-work-plugins
+  path: data/skills/build-dashboard
+  branch: main
+  category: data-analytics
+  tags:
+  - dashboard
+  - html
+  - charts
+  lang: en
+  stars: 37841
+  summary:
+    en: Builds a self-contained interactive HTML dashboard with KPI cards, charts, filters and tables from query results.
+    sk: Vytvorí samostatný interaktívny HTML dashboard s KPI kartami, grafmi, filtrami a tabuľkami z výsledkov dotazov.
+- id: anthropics-sql-queries
+  name: sql-queries
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/knowledge-work-plugins
+  path: data/skills/sql-queries
+  branch: main
+  category: data-analytics
+  tags:
+  - sql
+  - warehouse
+  - optimization
+  lang: en
+  stars: 37841
+  summary:
+    en: Writes correct, performant SQL across warehouse dialects (Snowflake, BigQuery, PostgreSQL), including CTEs and window functions, and translates between dialects.
+    sk: Píše správne a výkonné SQL pre rôzne dátové sklady (Snowflake, BigQuery, PostgreSQL) vrátane CTE a okenných funkcií a prekladá medzi dialektmi.
+- id: anthropics-statistical-analysis
+  name: statistical-analysis
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/knowledge-work-plugins
+  path: data/skills/statistical-analysis
+  branch: main
+  category: data-analytics
+  tags:
+  - statistics
+  - hypothesis-testing
+  - outliers
+  lang: en
+  stars: 37841
+  summary:
+    en: Applies descriptive statistics, trend analysis, outlier detection and hypothesis testing, and helps interpret the results.
+    sk: Aplikuje deskriptívnu štatistiku, analýzu trendov, detekciu odľahlých hodnôt a testovanie hypotéz a pomáha s interpretáciou výsledkov.
+- id: anthropics-explore-data
+  name: explore-data
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/knowledge-work-plugins
+  path: data/skills/explore-data
+  branch: main
+  category: data-analytics
+  tags:
+  - profiling
+  - data-quality
+  - eda
+  lang: en
+  stars: 37841
+  summary:
+    en: 'Profiles a new table or file: shape, null rates, distributions, duplicates and suspicious values, and suggests what to analyze.'
+    sk: 'Zmapuje novú tabuľku alebo súbor: rozmery, podiel null hodnôt, rozdelenia, duplicity a podozrivé hodnoty, a navrhne, čo analyzovať.'
+- id: anthropics-validate-data
+  name: validate-data
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/knowledge-work-plugins
+  path: data/skills/validate-data
+  branch: main
+  category: data-analytics
+  tags:
+  - qa
+  - validation
+  - review
+  lang: en
+  stars: 37841
+  summary:
+    en: 'QA-checks an analysis before sharing: methodology, calculation accuracy, aggregation logic and whether conclusions are supported by the data.'
+    sk: 'Skontroluje analýzu pred zdieľaním: metodiku, presnosť výpočtov, logiku agregácií a či závery podporujú dáta.'
+- id: jeffallan-pandas-pro
+  name: pandas-pro
+  author: jeffallan
+  license: MIT
+  repo: https://github.com/jeffallan/claude-skills
+  path: plugin/skills/pandas-pro
+  branch: main
+  category: data-analytics
+  tags:
+  - pandas
+  - python
+  - dataframes
+  lang: en
+  stars: 12655
+  summary:
+    en: 'Performs pandas DataFrame work: cleaning, merging, pivoting, groupby aggregations, time series resampling and handling of missing values.'
+    sk: 'Rieši prácu s pandas DataFrame: čistenie, spájanie, pivotovanie, agregácie cez groupby, resampling časových radov a chýbajúce hodnoty.'
+- id: duckdb-query
+  name: query
+  author: DuckDB
+  license: MIT
+  repo: https://github.com/duckdb/duckdb-skills
+  path: skills/query
+  branch: main
+  category: data-analytics
+  tags:
+  - duckdb
+  - sql
+  - files
+  lang: en
+  stars: 630
+  summary:
+    en: Runs SQL or natural-language questions against an attached DuckDB database or directly against data files, using DuckDB Friendly SQL.
+    sk: Spúšťa SQL alebo otázky v prirodzenom jazyku nad pripojenou databázou DuckDB alebo priamo nad dátovými súbormi pomocou DuckDB Friendly SQL.
+- id: duckdb-read-file
+  name: read-file
+  author: DuckDB
+  license: MIT
+  repo: https://github.com/duckdb/duckdb-skills
+  path: skills/read-file
+  branch: main
+  category: data-analytics
+  tags:
+  - duckdb
+  - csv
+  - parquet
+  lang: en
+  stars: 630
+  summary:
+    en: Reads and previews any data file (CSV, JSON, Parquet, Excel, SQLite, remote S3 or HTTPS) and profiles the dataset.
+    sk: Číta a zobrazí náhľad ľubovoľného dátového súboru (CSV, JSON, Parquet, Excel, SQLite, vzdialené S3 alebo HTTPS) a vytvorí profil datasetu.
+- id: dbt-labs-using-dbt-for-analytics-engineering
+  name: using-dbt-for-analytics-engineering
+  author: dbt Labs
+  license: Apache-2.0
+  repo: https://github.com/dbt-labs/dbt-agent-skills
+  path: skills/dbt/skills/using-dbt-for-analytics-engineering
+  branch: main
+  category: data-analytics
+  tags:
+  - dbt
+  - analytics-engineering
+  - sql
+  lang: en
+  stars: 783
+  summary:
+    en: Builds and modifies dbt models with ref() and source(), writes tests and validates results with dbt show.
+    sk: Vytvára a upravuje dbt modely cez ref() a source(), píše testy a overuje výsledky pomocou dbt show.
+- id: posit-dev-ggsql
+  name: ggsql
+  author: Posit
+  license: MIT
+  repo: https://github.com/posit-dev/skills
+  path: ggsql/ggsql
+  branch: main
+  category: data-analytics
+  tags:
+  - visualization
+  - ggsql
+  - sql
+  lang: en
+  stars: 587
+  summary:
+    en: Writes ggsql queries, a grammar of graphics for SQL, to create and modify visualizations.
+    sk: Píše dotazy ggsql, teda gramatiku grafiky pre SQL, na tvorbu a úpravu vizualizácií.
+- id: phuryn-ab-test-analysis
+  name: ab-test-analysis
+  author: phuryn
+  license: MIT
+  repo: https://github.com/phuryn/pm-skills
+  path: pm-data-analytics/skills/ab-test-analysis
+  branch: main
+  category: data-analytics
+  tags:
+  - ab-testing
+  - statistics
+  - experiments
+  lang: en
+  stars: 28683
+  summary:
+    en: Analyzes A/B test results with significance, sample size checks and confidence intervals, ending in a ship, extend or stop recommendation.
+    sk: Analyzuje výsledky A/B testov so signifikanciou, kontrolou veľkosti vzorky a intervalmi spoľahlivosti a končí odporúčaním nasadiť, predĺžiť alebo zastaviť.
+- id: phuryn-cohort-analysis
+  name: cohort-analysis
+  author: phuryn
+  license: MIT
+  repo: https://github.com/phuryn/pm-skills
+  path: pm-data-analytics/skills/cohort-analysis
+  branch: main
+  category: data-analytics
+  tags:
+  - cohorts
+  - retention
+  - churn
+  lang: en
+  stars: 28683
+  summary:
+    en: 'Performs cohort analysis on engagement data: retention curves, feature adoption trends and churn patterns.'
+    sk: 'Robí kohortovú analýzu dát o angažovanosti: krivky retencie, trendy využívania funkcií a vzorce odchodov používateľov.'
+- id: wshobson-data-storytelling
+  name: data-storytelling
+  author: wshobson
+  license: MIT
+  repo: https://github.com/wshobson/agents
+  path: plugins/business-analytics/skills/data-storytelling
+  branch: main
+  category: data-analytics
+  tags:
+  - storytelling
+  - reporting
+  - presentation
+  lang: en
+  stars: 43423
+  summary:
+    en: Turns data into narratives with visualization, context and persuasive structure for stakeholder reports and executive decks.
+    sk: Mení dáta na príbehy pomocou vizualizácie, kontextu a presvedčivej štruktúry pre správy a prezentácie pre vedenie.
+- id: k-dense-ai-literature-review
+  name: literature-review
+  author: K-Dense
+  license: MIT
+  repo: https://github.com/K-Dense-AI/scientific-agent-skills
+  path: skills/literature-review
+  branch: main
+  category: science
+  tags:
+  - literature
+  - pubmed
+  - review
+  lang: en
+  stars: 60179
+  summary:
+    en: Conducts systematic, scoping and narrative literature reviews across PubMed, arXiv, bioRxiv and Semantic Scholar with tracked search coverage.
+    sk: Vedie systematické, rozsahové a naratívne literárne prehľady v PubMed, arXiv, bioRxiv a Semantic Scholar so sledovaním pokrytia vyhľadávania.
+- id: k-dense-ai-paper-lookup
+  name: paper-lookup
+  author: K-Dense
+  license: MIT
+  repo: https://github.com/K-Dense-AI/scientific-agent-skills
+  path: skills/paper-lookup
+  branch: main
+  category: science
+  tags:
+  - papers
+  - citations
+  - open-access
+  lang: en
+  stars: 60179
+  summary:
+    en: Searches 18 scholarly APIs (PubMed, arXiv, OpenAlex, Crossref, Unpaywall and more) for papers, citations and open-access full text.
+    sk: Prehľadáva 18 akademických API (PubMed, arXiv, OpenAlex, Crossref, Unpaywall a ďalšie) kvôli článkom, citáciám a voľne dostupným plným textom.
+- id: k-dense-ai-scientific-writing
+  name: scientific-writing
+  author: K-Dense
+  license: MIT
+  repo: https://github.com/K-Dense-AI/scientific-agent-skills
+  path: skills/scientific-writing
+  branch: main
+  category: science
+  tags:
+  - manuscripts
+  - writing
+  - reporting
+  lang: en
+  stars: 60179
+  summary:
+    en: Drafts, revises and audits scientific manuscripts with evidence provenance, reporting-guideline coverage and consistency checks.
+    sk: Pripravuje, upravuje a kontroluje vedecké rukopisy s pôvodom dôkazov, pokrytím reportovacích smerníc a kontrolou konzistencie.
+- id: k-dense-ai-peer-review
+  name: peer-review
+  author: K-Dense
+  license: MIT
+  repo: https://github.com/K-Dense-AI/scientific-agent-skills
+  path: skills/peer-review
+  branch: main
+  category: science
+  tags:
+  - peer-review
+  - manuscripts
+  - methods
+  lang: en
+  stars: 60179
+  summary:
+    en: Prepares constructive, evidence-bounded peer-review drafts with claim-evidence, statistics, reproducibility and citation checks.
+    sk: Pripravuje konštruktívne recenzné posudky založené na dôkazoch s kontrolou tvrdení, štatistiky, reprodukovateľnosti a citácií.
+- id: k-dense-ai-statistical-analysis
+  name: statistical-analysis
+  author: K-Dense
+  license: MIT
+  repo: https://github.com/K-Dense-AI/scientific-agent-skills
+  path: skills/statistical-analysis
+  branch: main
+  category: science
+  tags:
+  - statistics
+  - power-analysis
+  - bayesian
+  lang: en
+  stars: 60179
+  summary:
+    en: 'Guides statistical analysis of research data: test selection, assumption checks, effect sizes, power analysis and APA-style reporting.'
+    sk: 'Sprevádza štatistickou analýzou výskumných dát: výber testu, kontrola predpokladov, veľkosti efektu, analýza sily testu a reportovanie v štýle APA.'
+- id: k-dense-ai-hypothesis-generation
+  name: hypothesis-generation
+  author: K-Dense
+  license: MIT
+  repo: https://github.com/K-Dense-AI/scientific-agent-skills
+  path: skills/hypothesis-generation
+  branch: main
+  category: science
+  tags:
+  - hypotheses
+  - experiment-design
+  - preregistration
+  lang: en
+  stars: 60179
+  summary:
+    en: Turns observations into testable hypotheses, rival explanations, discriminating predictions and preregistration-ready analysis plans.
+    sk: Mení pozorovania na testovateľné hypotézy, konkurenčné vysvetlenia, rozlišujúce predpovede a plány analýzy pripravené na preregistráciu.
+- id: imbad0202-deep-research
+  name: deep-research
+  author: Imbad0202
+  license: see repo
+  repo: https://github.com/Imbad0202/academic-research-skills
+  path: deep-research
+  branch: main
+  category: science
+  tags:
+  - research
+  - literature
+  - systematic-review
+  lang: en
+  stars: 60373
+  summary:
+    en: 'Multi-agent research pipeline for academic work: question formulation, methodology, literature scans, fact-checking and systematic review.'
+    sk: 'Viacagentový výskumný postup pre akademickú prácu: formulácia otázky, metodika, prehľady literatúry, overovanie faktov a systematický prehľad.'
+- id: orchestra-research-ml-paper-writing
+  name: ml-paper-writing
+  author: Orchestra Research
+  license: MIT
+  repo: https://github.com/Orchestra-Research/AI-research-SKILLs
+  path: 20-ml-paper-writing/ml-paper-writing
+  branch: main
+  category: science
+  tags:
+  - papers
+  - ml
+  - writing
+  lang: en
+  stars: 15161
+  summary:
+    en: Writes publication-ready ML/AI papers for NeurIPS, ICML, ICLR, ACL and AAAI, with argument structure and citation verification.
+    sk: Píše publikovateľné články o ML/AI pre NeurIPS, ICML, ICLR, ACL a AAAI so štruktúrou argumentácie a overovaním citácií.
+- id: huggingface-huggingface-papers
+  name: huggingface-papers
+  author: Hugging Face
+  license: Apache-2.0
+  repo: https://github.com/huggingface/skills
+  path: skills/huggingface-papers
+  branch: main
+  category: science
+  tags:
+  - papers
+  - arxiv
+  - huggingface
+  lang: en
+  stars: 11495
+  summary:
+    en: Reads Hugging Face paper pages and arXiv papers as markdown and fetches metadata, linked models, datasets and repos to summarize research.
+    sk: Číta stránky článkov na Hugging Face a arXiv ako markdown, načíta metadáta, prepojené modely, datasety a repozitáre a zhrnie výskum.
+- id: anthropics-scientific-problem-selection
+  name: scientific-problem-selection
+  author: Anthropic
+  license: see repo
+  repo: https://github.com/anthropics/life-sciences
+  path: scientific-problem-selection
+  branch: main
+  category: science
+  tags:
+  - research-strategy
+  - ideation
+  - life-sciences
+  lang: en
+  stars: 677
+  summary:
+    en: Helps scientists pick research problems, pitch ideas, assess project risks and get unstuck on strategic decisions.
+    sk: Pomáha vedcom vybrať výskumný problém, prezentovať nápady, posúdiť riziká projektu a pohnúť sa pri strategických rozhodnutiach.
+- id: dreambigou-eli5
+  name: eli5
+  author: DreambigOu
+  license: MIT
+  repo: https://github.com/DreambigOu/ELI5
+  path: skills/eli5
+  branch: main
+  category: learning
+  tags:
+  - explanations
+  - teaching
+  - audience
+  lang: en
+  stars: 2294
+  summary:
+    en: Explains any topic, code or error at the level of a chosen audience, from a five-year-old to a manager.
+    sk: Vysvetlí ľubovoľnú tému, kód alebo chybu na úrovni zvoleného publika, od päťročného dieťaťa až po manažéra.
+- id: obsidianmd-obsidian-markdown
+  name: obsidian-markdown
+  author: Obsidian
+  license: MIT
+  repo: https://github.com/obsidianmd/obsidian-skills
+  path: plugins/obsidian/skills/obsidian-markdown
+  branch: main
+  category: integrations
+  tags:
+  - obsidian
+  - markdown
+  - notes
+  lang: en
+  stars: 57882
+  summary:
+    en: 'Creates and edits Obsidian Flavored Markdown: wikilinks, embeds, callouts and properties.'
+    sk: 'Vytvára a upravuje Obsidian Flavored Markdown: wikiodkazy, vložené objekty, upozornenia a vlastnosti.'
+- id: obsidianmd-obsidian-bases
+  name: obsidian-bases
+  author: Obsidian
+  license: MIT
+  repo: https://github.com/obsidianmd/obsidian-skills
+  path: plugins/obsidian/skills/obsidian-bases
+  branch: main
+  category: integrations
+  tags:
+  - obsidian
+  - bases
+  - database
+  lang: en
+  stars: 57882
+  summary:
+    en: Creates and edits Obsidian Bases (.base files) with views, filters, formulas and summaries.
+    sk: Vytvára a upravuje Obsidian Bases (súbory .base) s pohľadmi, filtrami, vzorcami a súhrnmi.
+- id: obsidianmd-obsidian-cli
+  name: obsidian-cli
+  author: Obsidian
+  license: MIT
+  repo: https://github.com/obsidianmd/obsidian-skills
+  path: plugins/obsidian/skills/obsidian-cli
+  branch: main
+  category: integrations
+  tags:
+  - obsidian
+  - cli
+  - vault
+  lang: en
+  stars: 57882
+  summary:
+    en: Reads, creates, searches and manages notes and tasks in an Obsidian vault through the Obsidian CLI, and supports plugin development.
+    sk: Číta, vytvára, vyhľadáva a spravuje poznámky a úlohy v Obsidian vaulte cez Obsidian CLI a podporuje aj vývoj pluginov.
+- id: obsidianmd-json-canvas
+  name: json-canvas
+  author: Obsidian
+  license: MIT
+  repo: https://github.com/obsidianmd/obsidian-skills
+  path: plugins/obsidian/skills/json-canvas
+  branch: main
+  category: integrations
+  tags:
+  - obsidian
+  - canvas
+  - mind-map
+  lang: en
+  stars: 57882
+  summary:
+    en: Creates and edits JSON Canvas (.canvas) files with nodes, edges and groups for mind maps and flowcharts.
+    sk: Vytvára a upravuje súbory JSON Canvas (.canvas) s uzlami, hranami a skupinami pre myšlienkové mapy a vývojové diagramy.
+- id: makenotion-notion-cli
+  name: notion-cli
+  author: Notion
+  license: MIT
+  repo: https://github.com/makenotion/skills
+  path: skills/notion-cli
+  branch: main
+  category: integrations
+  tags:
+  - notion
+  - cli
+  - api
+  lang: en
+  stars: 190
+  summary:
+    en: Uses the official Notion CLI (ntn) to call the Notion API, create pages, query databases, upload files and deploy workers.
+    sk: Používa oficiálne Notion CLI (ntn) na volanie Notion API, tvorbu stránok, dotazy na databázy, nahrávanie súborov a nasadzovanie workerov.
+- id: makenotion-notion-knowledge-capture
+  name: notion-knowledge-capture
+  author: Notion
+  license: see repo
+  repo: https://github.com/makenotion/claude-code-notion-plugin
+  path: skills/notion/knowledge-capture
+  branch: main
+  category: integrations
+  tags:
+  - notion
+  - wiki
+  - documentation
+  lang: en
+  stars: 520
+  summary:
+    en: Captures conversations and notes as Notion wiki pages, how-to guides, FAQs and decision records.
+    sk: Ukladá konverzácie a poznámky ako wiki stránky v Notione, návody, FAQ a záznamy o rozhodnutiach.
+- id: makenotion-notion-meeting-prep
+  name: notion-meeting-prep
+  author: Notion
+  license: see repo
+  repo: https://github.com/makenotion/claude-code-notion-plugin
+  path: skills/notion/meeting-prep
+  branch: main
+  category: integrations
+  tags:
+  - notion
+  - meetings
+  - agenda
+  lang: en
+  stars: 520
+  summary:
+    en: Prepares meeting agendas, pre-reads and decision briefs using Notion context and research.
+    sk: Pripravuje agendy stretnutí, podklady a rozhodovacie správy s využitím kontextu z Notionu a výskumu.
+- id: googleworkspace-gws-gmail
+  name: gws-gmail
+  author: Google Workspace
+  license: Apache-2.0
+  repo: https://github.com/googleworkspace/cli
+  path: skills/gws-gmail
+  branch: main
+  category: integrations
+  tags:
+  - gmail
+  - google-workspace
+  - email
+  lang: en
+  stars: 32720
+  summary:
+    en: Official Google Workspace CLI skill to send, read and manage Gmail.
+    sk: Oficiálny skill Google Workspace CLI na odosielanie, čítanie a správu Gmailu.
+- id: googleworkspace-gws-drive
+  name: gws-drive
+  author: Google Workspace
+  license: Apache-2.0
+  repo: https://github.com/googleworkspace/cli
+  path: skills/gws-drive
+  branch: main
+  category: integrations
+  tags:
+  - google-drive
+  - google-workspace
+  - files
+  lang: en
+  stars: 32720
+  summary:
+    en: Official Google Workspace CLI skill to manage Drive files, folders and shared drives.
+    sk: Oficiálny skill Google Workspace CLI na správu súborov, priečinkov a zdieľaných diskov v Google Drive.
+- id: googleworkspace-gws-calendar
+  name: gws-calendar
+  author: Google Workspace
+  license: Apache-2.0
+  repo: https://github.com/googleworkspace/cli
+  path: skills/gws-calendar
+  branch: main
+  category: integrations
+  tags:
+  - google-calendar
+  - google-workspace
+  - events
+  lang: en
+  stars: 32720
+  summary:
+    en: Official Google Workspace CLI skill to manage Google Calendar calendars and events.
+    sk: Oficiálny skill Google Workspace CLI na správu kalendárov a udalostí v Google Kalendári.
+- id: googleworkspace-gws-sheets
+  name: gws-sheets
+  author: Google Workspace
+  license: Apache-2.0
+  repo: https://github.com/googleworkspace/cli
+  path: skills/gws-sheets
+  branch: main
+  category: integrations
+  tags:
+  - google-sheets
+  - google-workspace
+  - spreadsheets
+  lang: en
+  stars: 32720
+  summary:
+    en: Official Google Workspace CLI skill to read and write Google Sheets spreadsheets.
+    sk: Oficiálny skill Google Workspace CLI na čítanie a zápis tabuliek v Google Sheets.
+- id: jeffallan-atlassian-mcp
+  name: atlassian-mcp
+  author: jeffallan
+  license: MIT
+  repo: https://github.com/jeffallan/claude-skills
+  path: plugin/skills/atlassian-mcp
+  branch: main
+  category: integrations
+  tags:
+  - jira
+  - confluence
+  - mcp
+  lang: en
+  stars: 12655
+  summary:
+    en: 'Integrates with Jira and Confluence via MCP: JQL queries, ticket updates, CQL page search, sprints and backlogs.'
+    sk: 'Integruje Jiru a Confluence cez MCP: dotazy JQL, úpravy tiketov, vyhľadávanie stránok cez CQL, šprinty a backlogy.'
+- id: browserbase-browser
+  name: browser
+  author: Browserbase
+  license: see repo
+  repo: https://github.com/browserbase/skills
+  path: skills/browser
+  branch: main
+  category: integrations
+  tags:
+  - browser
+  - automation
+  - scraping
+  lang: en
+  stars: 3764
+  summary:
+    en: Automates web browsing from the CLI in natural language, with remote Browserbase sessions, CAPTCHA solving and proxies.
+    sk: Automatizuje prehliadanie webu z príkazového riadka v prirodzenom jazyku, so vzdialenými reláciami Browserbase, riešením CAPTCHA a proxy.
+- id: lackeyjb-playwright-skill
+  name: playwright-skill
+  author: lackeyjb
+  license: MIT
+  repo: https://github.com/lackeyjb/playwright-skill
+  path: skills/playwright-skill
+  branch: main
+  category: integrations
+  tags:
+  - playwright
+  - browser
+  - testing
+  lang: en
+  stars: 3360
+  summary:
+    en: 'Browser automation with Playwright: auto-detects dev servers, writes test scripts, takes screenshots and checks responsive layouts and login flows.'
+    sk: 'Automatizácia prehliadača cez Playwright: sám nájde vývojové servery, píše testovacie skripty, robí snímky obrazovky a kontroluje responzívne rozloženie a prihlásenie.'
+- id: sanjay3290-outline
+  name: outline
+  author: sanjay3290
+  license: Apache-2.0
+  repo: https://github.com/sanjay3290/ai-skills
+  path: skills/outline
+  branch: main
+  category: integrations
+  tags:
+  - outline
+  - wiki
+  - documentation
+  lang: en
+  stars: 466
+  summary:
+    en: Searches, reads and manages documents in an Outline wiki (self-hosted or cloud), including export to markdown.
+    sk: Vyhľadáva, číta a spravuje dokumenty vo wiki Outline (vlastný hosting alebo cloud) vrátane exportu do markdownu.
+- id: muratcankoylan-multi-agent-patterns
+  name: multi-agent-patterns
+  author: muratcankoylan
+  license: MIT
+  repo: https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering
+  path: skills/multi-agent-patterns
+  branch: main
+  category: ai-agents
+  tags:
+  - multi-agent
+  - coordination
+  - handoffs
+  lang: en
+  stars: 18510
+  summary:
+    en: 'Guides design of multi-agent systems: context isolation, supervisor or swarm coordination, handoffs and when multiple agents are justified.'
+    sk: 'Vedie návrh multiagentových systémov: izolácia kontextu, koordinácia supervisorom alebo rojom, odovzdávanie práce a kedy sú viaceré agenty opodstatnené.'
+- id: muratcankoylan-context-fundamentals
+  name: context-fundamentals
+  author: muratcankoylan
+  license: MIT
+  repo: https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering
+  path: skills/context-fundamentals
+  branch: main
+  category: ai-agents
+  tags:
+  - context-engineering
+  - attention
+  - fundamentals
+  lang: en
+  stars: 18510
+  summary:
+    en: 'Explains the foundations of context engineering: the anatomy of a context window, attention mechanics and why context quality beats quantity.'
+    sk: 'Vysvetľuje základy kontextového inžinierstva: stavbu kontextového okna, mechaniku pozornosti a prečo je kvalita kontextu dôležitejšia než množstvo.'
+- id: muratcankoylan-memory-systems
+  name: memory-systems
+  author: muratcankoylan
+  license: MIT
+  repo: https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering
+  path: skills/memory-systems
+  branch: main
+  category: ai-agents
+  tags:
+  - memory
+  - agents
+  - retrieval
+  lang: en
+  stars: 18510
+  summary:
+    en: 'Designs persistent memory for agents: cross-session retention, entity tracking, graph or vector retrieval and consolidation.'
+    sk: 'Navrhuje trvalú pamäť pre agentov: uchovávanie medzi reláciami, sledovanie entít, grafové alebo vektorové vyhľadávanie a konsolidáciu.'
+- id: muratcankoylan-tool-design
+  name: tool-design
+  author: muratcankoylan
+  license: MIT
+  repo: https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering
+  path: skills/tool-design
+  branch: main
+  category: ai-agents
+  tags:
+  - tools
+  - mcp
+  - schemas
+  lang: en
+  stars: 18510
+  summary:
+    en: 'Designs agent tools: routable descriptions, schemas, response formats, error messages and MCP server design.'
+    sk: 'Navrhuje nástroje pre agentov: zrozumiteľné popisy, schémy, formáty odpovedí, chybové hlásenia a návrh MCP serverov.'
+- id: muratcankoylan-context-compression
+  name: context-compression
+  author: muratcankoylan
+  license: MIT
+  repo: https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering
+  path: skills/context-compression
+  branch: main
+  category: ai-agents
+  tags:
+  - compaction
+  - summarization
+  - long-running
+  lang: en
+  stars: 18510
+  summary:
+    en: Compresses long agent sessions with structured summaries and handoffs that preserve decisions, files, risks and next steps.
+    sk: Komprimuje dlhé relácie agentov štruktúrovanými súhrnmi a odovzdaniami, ktoré zachovajú rozhodnutia, súbory, riziká a ďalšie kroky.
+- id: jeffallan-mcp-developer
+  name: mcp-developer
+  author: jeffallan
+  license: MIT
+  repo: https://github.com/jeffallan/claude-skills
+  path: plugin/skills/mcp-developer
+  branch: main
+  category: ai-agents
+  tags:
+  - mcp
+  - servers
+  - typescript
+  lang: en
+  stars: 12655
+  summary:
+    en: Builds, debugs and extends MCP servers and clients with TypeScript or Python SDKs, covering tool handlers, transports and schema validation.
+    sk: Vytvára, ladí a rozširuje MCP servery a klientov v TypeScripte alebo Pythone, vrátane obsluhy nástrojov, transportov a validácie schém.
+- id: jeffallan-prompt-engineer
+  name: prompt-engineer
+  author: jeffallan
+  license: MIT
+  repo: https://github.com/jeffallan/claude-skills
+  path: plugin/skills/prompt-engineer
+  branch: main
+  category: ai-agents
+  tags:
+  - prompts
+  - evaluation
+  - llm
+  lang: en
+  stars: 12655
+  summary:
+    en: 'Writes, refactors and evaluates LLM prompts: templates, structured outputs, rubrics and test suites.'
+    sk: 'Píše, prepracúva a vyhodnocuje prompty pre LLM: šablóny, štruktúrované výstupy, hodnotiace kritériá a testovacie sady.'
+- id: wshobson-prompt-engineering-patterns
+  name: prompt-engineering-patterns
+  author: wshobson
+  license: MIT
+  repo: https://github.com/wshobson/agents
+  path: plugins/llm-application-dev/skills/prompt-engineering-patterns
+  branch: main
+  category: ai-agents
+  tags:
+  - prompts
+  - few-shot
+  - chain-of-thought
+  lang: en
+  stars: 43423
+  summary:
+    en: Applies advanced prompting patterns such as chain-of-thought, few-shot and structured prompting to production prompt templates.
+    sk: Aplikuje pokročilé vzory promptovania ako chain-of-thought, few-shot a štruktúrované prompty pri tvorbe produkčných šablón.
+- id: wshobson-team-composition-patterns
+  name: team-composition-patterns
+  author: wshobson
+  license: MIT
+  repo: https://github.com/wshobson/agents
+  path: plugins/agent-teams/skills/team-composition-patterns
+  branch: main
+  category: ai-agents
+  tags:
+  - agent-teams
+  - subagents
+  - orchestration
+  lang: en
+  stars: 43423
+  summary:
+    en: 'Designs agent team compositions: how many agents to spawn, review vs feature vs debug teams and the right subagent types.'
+    sk: 'Navrhuje zloženie tímov agentov: koľko agentov spustiť, tímy na review, vývoj alebo ladenie a správne typy subagentov.'
+- id: langchain-ai-langchain-build-agent
+  name: langchain-build-agent
+  author: LangChain
+  license: MIT
+  repo: https://github.com/langchain-ai/langchain-skills
+  path: skills/langchain-build-agent
+  branch: main
+  category: ai-agents
+  tags:
+  - langchain
+  - langgraph
+  - agents
+  lang: en
+  stars: 1383
+  summary:
+    en: Official LangChain guidance for building LLM apps and agents with Deep Agents, LangGraph and LangChain.
+    sk: Oficiálne návody LangChain na tvorbu LLM aplikácií a agentov s Deep Agents, LangGraph a LangChain.
+- id: anthropics-launch-your-agent
+  name: launch-your-agent
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/launch-your-agent
+  path: .claude/skills/launch-your-agent
+  branch: main
+  category: ai-agents
+  tags:
+  - managed-agents
+  - scoping
+  - deployment
+  lang: en
+  stars: 1643
+  summary:
+    en: Helps a founder build, launch, grade and iterate an agent on Claude Managed Agents, including scheduled deployments.
+    sk: Pomáha zakladateľovi vytvoriť, spustiť, ohodnotiť a vylepšovať agenta na Claude Managed Agents vrátane plánovaných nasadení.
+- id: getsentry-skill-writer
+  name: skill-writer
+  author: Sentry
+  license: Apache-2.0
+  repo: https://github.com/getsentry/skills
+  path: skills/skill-writer
+  branch: main
+  category: meta
+  tags:
+  - skill-authoring
+  - spec
+  - validation
+  lang: en
+  stars: 1243
+  summary:
+    en: Creates, synthesizes and improves agent skills following the Agent Skills specification, with source capture and validation.
+    sk: Vytvára, syntetizuje a vylepšuje agentské skilly podľa špecifikácie Agent Skills so zberom zdrojov a validáciou.
+- id: getsentry-skill-scanner
+  name: skill-scanner
+  author: Sentry
+  license: Apache-2.0
+  repo: https://github.com/getsentry/skills
+  path: skills/skill-scanner
+  branch: main
+  category: meta
+  tags:
+  - security
+  - audit
+  - skills
+  lang: en
+  stars: 1243
+  summary:
+    en: Scans agent skills for prompt injection, malicious scripts, excessive permissions and secret exposure before install.
+    sk: Skenuje agentské skilly na prompt injection, škodlivé skripty, nadmerné oprávnenia a únik tajomstiev pred inštaláciou.
+- id: vercel-labs-find-skills
+  name: find-skills
+  author: Vercel Labs
+  license: MIT
+  repo: https://github.com/vercel-labs/skills
+  path: skills/find-skills
+  branch: main
+  category: meta
+  tags:
+  - discovery
+  - install
+  - skills-cli
+  lang: en
+  stars: 43117
+  summary:
+    en: Helps discover and install agent skills when you ask how to do something that an installable skill might cover.
+    sk: Pomáha nájsť a nainštalovať agentské skilly, keď sa pýtate, ako niečo urobiť, a môže to pokryť inštalovateľný skill.
+- id: anthropics-create-cowork-plugin
+  name: create-cowork-plugin
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/knowledge-work-plugins
+  path: cowork-plugin-management/skills/create-cowork-plugin
+  branch: main
+  category: meta
+  tags:
+  - plugins
+  - scaffolding
+  - cowork
+  lang: en
+  stars: 37841
+  summary:
+    en: Guides creating a new plugin from scratch in a Cowork session and delivers the finished .plugin file.
+    sk: Sprevádza tvorbou nového pluginu od základov v relácii Cowork a odovzdá hotový súbor .plugin.
+- id: kulaxyz-self-learning
+  name: self-learning
+  author: Kulaxyz
+  license: MIT
+  repo: https://github.com/Kulaxyz/self-learning-skills
+  path: skills/self-learning
+  branch: main
+  category: meta
+  tags:
+  - automation
+  - knowledge-capture
+  - skills
+  lang: en
+  stars: 923
+  summary:
+    en: Captures a hard-won workflow from the current session as a reusable skill so future sessions start already knowing it.
+    sk: Uloží náročne získaný postup z aktuálnej relácie ako opakovane použiteľný skill, aby ďalšie relácie začínali už so znalosťou.
+- id: zarazhangrui-codebase-to-course
+  name: codebase-to-course
+  author: zarazhangrui
+  license: see repo
+  repo: https://github.com/zarazhangrui/codebase-to-course
+  path: ''
+  branch: main
+  category: learning
+  tags:
+  - courses
+  - teaching
+  - html
+  lang: en
+  stars: 5878
+  summary:
+    en: Turns any codebase into an interactive single-page HTML course that explains how the code works to non-technical people.
+    sk: Premení ľubovoľný kód na interaktívny HTML kurz na jednej stránke, ktorý vysvetlí fungovanie kódu aj netechnickým ľuďom.
+collections:
+- id: posit-dev-skills
+  name: Posit skills
+  url: https://github.com/posit-dev/skills
+  summary:
+    en: R, Shiny, Quarto, tidyverse and Posit tooling skills from the Posit team.
+    sk: Skilly pre R, Shiny, Quarto, tidyverse a nástroje Posit od tímu Posit.
+- id: dbt-labs-dbt-agent-skills
+  name: dbt agent skills
+  url: https://github.com/dbt-labs/dbt-agent-skills
+  summary:
+    en: Official dbt Labs skills for analytics engineering, migrations, semantic layer and troubleshooting.
+    sk: Oficiálne skilly dbt Labs pre analytické inžinierstvo, migrácie, sémantickú vrstvu a riešenie problémov.
+- id: duckdb-duckdb-skills
+  name: DuckDB skills
+  url: https://github.com/duckdb/duckdb-skills
+  summary:
+    en: Official DuckDB skills for querying databases and files, attaching DBs and exploring S3 data.
+    sk: Oficiálne skilly DuckDB na dotazovanie databáz a súborov, pripájanie databáz a prieskum dát na S3.
+- id: phuryn-pm-skills
+  name: PM skills
+  url: https://github.com/phuryn/pm-skills
+  summary:
+    en: 'Product management skills: analytics, discovery, execution and go-to-market.'
+    sk: 'Skilly pre produktový manažment: analytika, discovery, realizácia a go-to-market.'
+- id: k-dense-ai-scientific-agent-skills
+  name: Scientific agent skills
+  url: https://github.com/K-Dense-AI/scientific-agent-skills
+  summary:
+    en: 'Large collection of scientific skills: bioinformatics, chemistry, statistics, literature and writing.'
+    sk: 'Rozsiahla zbierka vedeckých skillov: bioinformatika, chémia, štatistika, literatúra a písanie.'
+- id: orchestra-research-ai-research-skills
+  name: AI research skills
+  url: https://github.com/Orchestra-Research/AI-research-SKILLs
+  summary:
+    en: 'AI research engineering skills: fine-tuning, training, inference, evaluation, MLOps and paper writing.'
+    sk: 'Skilly pre výskum AI: fine-tuning, trénovanie, inferencia, evaluácia, MLOps a písanie článkov.'
+- id: imbad0202-academic-research-skills
+  name: Academic research skills
+  url: https://github.com/Imbad0202/academic-research-skills
+  summary:
+    en: 'Academic research pipeline: deep research, paper drafting, peer review and systematic review screening.'
+    sk: 'Pipeline pre akademický výskum: hĺbkový výskum, písanie článkov, recenzie a screening systematických prehľadov.'
+- id: huggingface-skills
+  name: Hugging Face skills
+  url: https://github.com/huggingface/skills
+  summary:
+    en: Official Hugging Face skills for datasets, Spaces, papers, training and CLI.
+    sk: Oficiálne skilly Hugging Face pre datasety, Spaces, články, trénovanie a CLI.
+- id: obsidianmd-obsidian-skills
+  name: Obsidian skills
+  url: https://github.com/obsidianmd/obsidian-skills
+  summary:
+    en: Official Obsidian skills for Markdown, Bases, Canvas, CLI and web clipping.
+    sk: Oficiálne skilly Obsidianu pre Markdown, Bases, Canvas, CLI a ukladanie webu.
+- id: makenotion-claude-code-notion-plugin
+  name: Notion plugin
+  url: https://github.com/makenotion/claude-code-notion-plugin
+  summary:
+    en: Official Notion plugin with skills for wikis, planning, meeting prep and project setup.
+    sk: Oficiálny plugin Notion so skillmi pre wiki, plánovanie, prípravu stretnutí a zakladanie projektov.
+- id: googleworkspace-cli
+  name: Google Workspace CLI skills
+  url: https://github.com/googleworkspace/cli
+  summary:
+    en: Skills for Gmail, Drive, Calendar, Docs, Sheets and workflow recipes via the gws CLI.
+    sk: Skilly pre Gmail, Drive, Kalendár, Docs, Sheets a pracovné postupy cez CLI gws.
+- id: browserbase-skills
+  name: Browserbase skills
+  url: https://github.com/browserbase/skills
+  summary:
+    en: Browser automation, web fetch and search skills from Browserbase.
+    sk: Skilly Browserbase pre automatizáciu prehliadača, sťahovanie webu a vyhľadávanie.
+- id: muratcankoylan-agent-skills-for-context-engineering
+  name: Agent skills for context engineering
+  url: https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering
+  summary:
+    en: Context engineering, memory, multi-agent and evaluation skills for agent builders.
+    sk: Skilly pre kontextové inžinierstvo, pamäť, multiagentové systémy a evaluáciu pre tvorcov agentov.
+- id: wshobson-agents
+  name: wshobson agents
+  url: https://github.com/wshobson/agents
+  summary:
+    en: Large plugin marketplace with agent, LLM, data engineering and DevOps skills.
+    sk: Veľký marketplace pluginov so skillmi pre agentov, LLM, dátové inžinierstvo a DevOps.
+- id: jeffallan-claude-skills
+  name: Full-stack dev skills
+  url: https://github.com/jeffallan/claude-skills
+  summary:
+    en: Many role-based developer skills covering languages, frameworks, data and MCP.
+    sk: Množstvo vývojárskych skillov podľa rolí pokrývajúcich jazyky, frameworky, dáta a MCP.
+- id: getsentry-skills
+  name: Sentry skills
+  url: https://github.com/getsentry/skills
+  summary:
+    en: Sentry engineering team skills including skill authoring and security scanning.
+    sk: Skilly inžinierskeho tímu Sentry vrátane tvorby skillov a bezpečnostného skenovania.
+- id: vercel-labs-skills
+  name: Vercel skills CLI
+  url: https://github.com/vercel-labs/skills
+  summary:
+    en: The skills CLI for installing agent skills, with a find-skills discovery skill.
+    sk: CLI skills na inštaláciu agentských skillov s objavovacím skillom find-skills.
+- id: yusufkaraaslan-skill-seekers
+  name: Skill Seekers
+  url: https://github.com/yusufkaraaslan/Skill_Seekers
+  summary:
+    en: Tool that converts documentation sites, repos and PDFs into Claude skills.
+    sk: Nástroj, ktorý premieňa dokumentačné weby, repozitáre a PDF na skilly pre Claude.

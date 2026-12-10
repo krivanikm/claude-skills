@@ -7,12 +7,14 @@ skills:
   path: skills/academy-guide
   branch: main
   category: meta
-  tags: []
+  tags:
+  - learning
+  - claude
+  - courses
   lang: en
   summary:
-    en: 'Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product — it recommends matching courses, tutorials, and use cases from Claude Academy (academy.claude.com),
-      Anthropic''s learning hub. Trigger on: "how do I", "how can I", "getting started with", "'
-    sk: ''
+    en: Recommends matching courses, tutorials and use cases from Claude Academy when a question is about how to use Claude or a Claude product.
+    sk: Odporúča vhodné kurzy, návody a príklady použitia z Claude Academy, keď sa otázka týka toho, ako používať Claude alebo produkt Claude.
 - id: anthropics-algorithmic-art
   name: algorithmic-art
   author: Anthropic
@@ -21,12 +23,14 @@ skills:
   path: skills/algorithmic-art
   branch: main
   category: design
-  tags: []
+  tags:
+  - art
+  - p5js
+  - generative
   lang: en
   summary:
-    en: Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields,
-      or particle systems. Create original algorithmic art rather than copying existing artists' work to avo
-    sk: ''
+    en: Creates generative art with p5.js using seeded randomness and interactive parameter exploration, such as flow fields and particle systems.
+    sk: Vytvára generatívne umenie v p5.js so seedovanou náhodnosťou a interaktívnym ladením parametrov, napríklad prúdové polia a časticové systémy.
 - id: anthropics-brand-guidelines
   name: brand-guidelines
   author: Anthropic
@@ -35,12 +39,14 @@ skills:
   path: skills/brand-guidelines
   branch: main
   category: design
-  tags: []
+  tags:
+  - branding
+  - colors
+  - typography
   lang: en
   summary:
-    en: Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting,
-      or company design standards apply.
-    sk: ''
+    en: Applies Anthropic's official brand colors and typography to artifacts that should match its look and feel.
+    sk: Aplikuje oficiálne farby a typografiu značky Anthropic na výstupy, ktoré majú zodpovedať jej vizuálnemu štýlu.
 - id: anthropics-canvas-design
   name: canvas-design
   author: Anthropic
@@ -49,12 +55,15 @@ skills:
   path: skills/canvas-design
   branch: main
   category: design
-  tags: []
+  tags:
+  - poster
+  - art
+  - pdf
+  - png
   lang: en
   summary:
-    en: Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create
-      original visual designs, never copying existing artists' work to avoid copyright violations.
-    sk: ''
+    en: Creates original visual art and posters as .png and .pdf files using a design philosophy.
+    sk: Vytvára originálne vizuálne umenie a plagáty vo formáte .png a .pdf na základe dizajnovej filozofie.
 - id: anthropics-claude-api
   name: claude-api
   author: Anthropic
@@ -63,12 +72,15 @@ skills:
   path: skills/claude-api
   branch: main
   category: ai-agents
-  tags: []
+  tags:
+  - claude
+  - api
+  - sdk
+  - anthropic
   lang: en
   summary:
-    en: 'Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER — read BEFORE opening the target file;
-      don''t skip because it "looks like a one-liner" — whenever: the prompt names Claude/Anthropic in any fo'
-    sk: ''
+    en: 'Reference for the Claude API and Anthropic SDK: model ids, pricing, parameters, streaming, tool use, MCP, agents, caching and model migration.'
+    sk: 'Referenčná príručka k Claude API a Anthropic SDK: ID modelov, ceny, parametre, streaming, tool use, MCP, agenti, caching a migrácia modelov.'
 - id: anthropics-discernment-nudge
   name: discernment-nudge
   author: Anthropic
@@ -77,12 +89,14 @@ skills:
   path: skills/discernment-nudge
   branch: main
   category: meta
-  tags: []
+  tags:
+  - critical-thinking
+  - review
+  - verification
   lang: en
   summary:
-    en: After you give a substantive answer or draft that the user may act on — advice or recommendations, drafted artifacts such as goals, plans, pitches, proposals, or emails, estimates or projections,
-      analysis or interpretation of data, factual claims they may rely on, or a multi-step argument — invoke t
-    sk: ''
+    en: After a substantive answer or draft, nudges the user to critically check advice, plans, estimates and factual claims before relying on them.
+    sk: Po vecnej odpovedi alebo návrhu vedie používateľa ku kritickému overeniu rád, plánov, odhadov a faktických tvrdení skôr, než sa na ne spoľahne.
 - id: anthropics-doc-coauthoring
   name: doc-coauthoring
   author: Anthropic
@@ -91,12 +105,14 @@ skills:
   path: skills/doc-coauthoring
   branch: main
   category: writing
-  tags: []
+  tags:
+  - documentation
+  - specs
+  - collaboration
   lang: en
   summary:
-    en: Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This
-      workflow helps users efficiently transfer context, refine content through iteration, and verify the doc
-    sk: ''
+    en: 'Guides a structured workflow for co-authoring documentation, proposals and technical specs: gather context, refine through iteration, verify the result.'
+    sk: 'Vedie štruktúrovaným postupom pri spoločnom písaní dokumentácie, návrhov a technických špecifikácií: zber kontextu, iteratívne dopracovanie a overenie výsledku.'
 - id: anthropics-docx
   name: docx
   author: Anthropic
@@ -105,12 +121,14 @@ skills:
   path: skills/docx
   branch: main
   category: documents
-  tags: []
+  tags:
+  - word
+  - docx
+  - documents
   lang: en
   summary:
-    en: 'Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of ''Word doc'', ''word document'',
-      ''.docx'', ''.dotx'', or requests to produce professional documents with formatting like tables of conte'
-    sk: ''
+    en: Creates, reads and edits Word documents (.docx) and templates (.dotx), including formatting, tables of contents and tracked changes.
+    sk: Vytvára, číta a upravuje dokumenty Word (.docx) a šablóny (.dotx), vrátane formátovania, obsahov a sledovaných zmien.
 - id: anthropics-frontend-design
   name: frontend-design
   author: Anthropic
@@ -119,12 +137,14 @@ skills:
   path: skills/frontend-design
   branch: main
   category: design
-  tags: []
+  tags:
+  - frontend
+  - ui
+  - typography
   lang: en
   summary:
-    en: Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated
-      defaults.
-    sk: ''
+    en: 'Guidance for distinctive, intentional visual design when building or reshaping a UI: aesthetic direction, typography and avoiding templated defaults.'
+    sk: 'Usmernenie pre výrazný a premyslený vizuálny dizajn pri tvorbe alebo prerábaní UI: estetický smer, typografia a vyhýbanie sa šablónovitým predvoľbám.'
 - id: anthropics-internal-comms
   name: internal-comms
   author: Anthropic
@@ -133,12 +153,14 @@ skills:
   path: skills/internal-comms
   branch: main
   category: writing
-  tags: []
+  tags:
+  - communication
+  - reports
+  - business
   lang: en
   summary:
-    en: A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal
-      communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident rep
-    sk: ''
+    en: Helps write internal communications such as status reports, leadership updates, newsletters, FAQs and incident reports in common company formats.
+    sk: Pomáha písať internú komunikáciu, napríklad stavové správy, aktualizácie pre vedenie, newslettre, FAQ a správy o incidentoch, v bežných firemných formátoch.
 - id: anthropics-mcp-builder
   name: mcp-builder
   author: Anthropic
@@ -147,12 +169,15 @@ skills:
   path: skills/mcp-builder
   branch: main
   category: ai-agents
-  tags: []
+  tags:
+  - mcp
+  - python
+  - typescript
+  - tools
   lang: en
   summary:
-    en: Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external
-      APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).
-    sk: ''
+    en: Guide for building high-quality MCP servers that let LLMs use external services through well-designed tools, in Python (FastMCP) or TypeScript.
+    sk: Príručka na tvorbu kvalitných MCP serverov, ktoré umožňujú LLM používať externé služby cez dobre navrhnuté nástroje, v Pythone (FastMCP) alebo TypeScripte.
 - id: anthropics-pdf
   name: pdf
   author: Anthropic
@@ -161,12 +186,14 @@ skills:
   path: skills/pdf
   branch: main
   category: documents
-  tags: []
+  tags:
+  - pdf
+  - ocr
+  - documents
   lang: en
   summary:
-    en: Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart,
-      rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, ext
-    sk: ''
+    en: Reads, extracts, merges, splits, rotates, watermarks, fills, encrypts and creates PDF files, including OCR of scanned documents.
+    sk: Číta, extrahuje, spája, rozdeľuje, otáča, vodoznačí, vypĺňa, šifruje a vytvára súbory PDF, vrátane OCR skenovaných dokumentov.
 - id: anthropics-pptx
   name: pptx
   author: Anthropic
@@ -175,12 +202,14 @@ skills:
   path: skills/pptx
   branch: main
   category: documents
-  tags: []
+  tags:
+  - powerpoint
+  - pptx
+  - slides
   lang: en
   summary:
-    en: 'Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting
-      text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an em'
-    sk: ''
+    en: Creates, reads, edits and extracts text from PowerPoint presentations (.pptx and .potx), including slide decks and pitch decks.
+    sk: Vytvára, číta, upravuje a extrahuje text z prezentácií PowerPoint (.pptx a .potx), vrátane slajdov a pitch deckov.
 - id: anthropics-skill-creator
   name: skill-creator
   author: Anthropic
@@ -189,12 +218,14 @@ skills:
   path: skills/skill-creator
   branch: main
   category: meta
-  tags: []
+  tags:
+  - skills
+  - evals
+  - authoring
   lang: en
   summary:
-    en: Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a
-      skill, benchmark skill performance with variance analysis, or optimize a skill's description for better t
-    sk: ''
+    en: 'Creates, improves and evaluates skills: run evals, benchmark performance and optimize skill descriptions for better triggering.'
+    sk: 'Vytvára, vylepšuje a vyhodnocuje skilly: spúšťa evaluácie, meria výkon a optimalizuje popisy skillov pre lepšie spúšťanie.'
 - id: anthropics-slack-gif-creator
   name: slack-gif-creator
   author: Anthropic
@@ -203,12 +234,14 @@ skills:
   path: skills/slack-gif-creator
   branch: main
   category: design
-  tags: []
+  tags:
+  - gif
+  - slack
+  - animation
   lang: en
   summary:
-    en: Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated GIFs for Slack like "make
-      me a GIF of X doing Y for Slack.
-    sk: ''
+    en: Provides constraints, validation tools and animation concepts for creating animated GIFs optimized for Slack.
+    sk: Poskytuje obmedzenia, validačné nástroje a animačné princípy na tvorbu animovaných GIFov optimalizovaných pre Slack.
 - id: anthropics-theme-factory
   name: theme-factory
   author: Anthropic
@@ -217,12 +250,14 @@ skills:
   path: skills/theme-factory
   branch: main
   category: design
-  tags: []
+  tags:
+  - themes
+  - styling
+  - design
   lang: en
   summary:
-    en: Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact
-      that has been creating, or can generate a new theme on-the-fly.
-    sk: ''
+    en: Styles slides, docs and HTML pages with one of 10 preset themes of colors and fonts, or generates a new theme on the fly.
+    sk: Štýluje prezentácie, dokumenty a HTML stránky jednou z 10 predvolených tém farieb a písiem alebo vygeneruje novú tému za behu.
 - id: anthropics-web-artifacts-builder
   name: web-artifacts-builder
   author: Anthropic
@@ -231,12 +266,15 @@ skills:
   path: skills/web-artifacts-builder
   branch: main
   category: design
-  tags: []
+  tags:
+  - react
+  - tailwind
+  - artifacts
+  - frontend
   lang: en
   summary:
-    en: Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state
-      management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.
-    sk: ''
+    en: Tools for building elaborate multi-component HTML artifacts with React, Tailwind CSS and shadcn/ui, for cases needing state, routing or shared components.
+    sk: Nástroje na tvorbu rozsiahlych viackomponentových HTML artefaktov s Reactom, Tailwind CSS a shadcn/ui pre prípady, ktoré potrebujú stav, routing alebo zdieľané komponenty.
 - id: anthropics-webapp-testing
   name: webapp-testing
   author: Anthropic
@@ -245,12 +283,14 @@ skills:
   path: skills/webapp-testing
   branch: main
   category: testing
-  tags: []
+  tags:
+  - playwright
+  - testing
+  - browser
   lang: en
   summary:
-    en: Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser
-      logs.
-    sk: ''
+    en: 'Tests local web apps with Playwright: verifies frontend behavior, debugs the UI, captures screenshots and reads browser logs.'
+    sk: 'Testuje lokálne webové aplikácie pomocou Playwright: overuje správanie frontendu, ladí UI, robí snímky obrazovky a číta logy prehliadača.'
 - id: anthropics-xlsx
   name: xlsx
   author: Anthropic
@@ -259,12 +299,14 @@ skills:
   path: skills/xlsx
   branch: main
   category: documents
-  tags: []
+  tags:
+  - excel
+  - spreadsheet
+  - csv
   lang: en
   summary:
-    en: 'Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file
-      (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spr'
-    sk: ''
+    en: Creates, reads, edits and cleans spreadsheet files (.xlsx, .csv, .tsv), including formulas, formatting and charts.
+    sk: Vytvára, číta, upravuje a čistí tabuľky (.xlsx, .csv, .tsv), vrátane vzorcov, formátovania a grafov.
 - id: obra-brainstorming
   name: brainstorming
   author: Jesse Vincent (obra)
@@ -273,12 +315,14 @@ skills:
   path: skills/brainstorming
   branch: main
   category: dev-workflow
-  tags: []
+  tags:
+  - brainstorming
+  - design
+  - planning
   lang: en
   summary:
-    en: You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business,
-      a renovation).
-    sk: ''
+    en: Explores intent and design before any creative work such as new features, components or behavior changes, in software or beyond.
+    sk: Skúma zámer a návrh pred akoukoľvek tvorivou prácou, napríklad novými funkciami, komponentmi či zmenami správania, v softvéri aj mimo neho.
 - id: obra-diagnosing-superpowers
   name: diagnosing-superpowers
   author: Jesse Vincent (obra)
@@ -287,12 +331,14 @@ skills:
   path: skills/diagnosing-superpowers
   branch: main
   category: meta
-  tags: []
+  tags:
+  - debugging
+  - superpowers
+  - diagnostics
   lang: en
   summary:
-    en: 'Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill that didn''t fire, "it took too long", "why is
-      it so expensive", "what is it doing" — or wants to build a bug report for the superpowers maintainers, for '
-    sk: ''
+    en: Diagnoses a Superpowers session that went wrong, such as repeated work, ignored plans or skills that did not fire, and helps prepare a bug report.
+    sk: Diagnostikuje session so Superpowers, ktorá sa pokazila, napríklad opakovaná práca, ignorované plány alebo nespustené skilly, a pomáha pripraviť hlásenie chyby.
 - id: obra-dispatching-parallel-agents
   name: dispatching-parallel-agents
   author: Jesse Vincent (obra)
@@ -301,11 +347,14 @@ skills:
   path: skills/dispatching-parallel-agents
   branch: main
   category: ai-agents
-  tags: []
+  tags:
+  - agents
+  - parallel
+  - subagents
   lang: en
   summary:
-    en: Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies
-    sk: ''
+    en: Splits two or more independent tasks that share no state across parallel agents.
+    sk: Rozdeľuje dve a viac nezávislých úloh bez zdieľaného stavu medzi paralelných agentov.
 - id: obra-executing-plans
   name: executing-plans
   author: Jesse Vincent (obra)
@@ -314,11 +363,14 @@ skills:
   path: skills/executing-plans
   branch: main
   category: dev-workflow
-  tags: []
+  tags:
+  - planning
+  - execution
+  - workflow
   lang: en
   summary:
-    en: Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available
-    sk: ''
+    en: Executes an implementation plan inline in the current session when no subagents are used.
+    sk: Vykonáva implementačný plán priamo v aktuálnej session, keď sa nepoužívajú subagenti.
 - id: obra-finishing-a-development-branch
   name: finishing-a-development-branch
   author: Jesse Vincent (obra)
@@ -327,11 +379,14 @@ skills:
   path: skills/finishing-a-development-branch
   branch: main
   category: dev-workflow
-  tags: []
+  tags:
+  - git
+  - branches
+  - merge
   lang: en
   summary:
-    en: Use when implementation is complete, all tests pass, and you need to decide how to integrate the work
-    sk: ''
+    en: Decides how to integrate finished work, such as merge, pull request or cleanup, once implementation is complete and tests pass.
+    sk: Rozhoduje, ako začleniť hotovú prácu, napríklad merge, pull request alebo upratanie, keď je implementácia dokončená a testy prechádzajú.
 - id: obra-receiving-code-review
   name: receiving-code-review
   author: Jesse Vincent (obra)
@@ -340,12 +395,14 @@ skills:
   path: skills/receiving-code-review
   branch: main
   category: dev-workflow
-  tags: []
+  tags:
+  - code-review
+  - feedback
+  - quality
   lang: en
   summary:
-    en: Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative
-      agreement or blind implementation
-    sk: ''
+    en: 'Handles code review feedback with technical rigor: verifies suggestions before implementing them instead of agreeing blindly.'
+    sk: 'Spracúva spätnú väzbu z code review s technickou dôslednosťou: návrhy si pred implementáciou overí a nesúhlasí slepo.'
 - id: obra-requesting-code-review
   name: requesting-code-review
   author: Jesse Vincent (obra)
@@ -354,11 +411,14 @@ skills:
   path: skills/requesting-code-review
   branch: main
   category: dev-workflow
-  tags: []
+  tags:
+  - code-review
+  - quality
+  - workflow
   lang: en
   summary:
-    en: Use when completing tasks, implementing major features, or before merging to verify work meets requirements
-    sk: ''
+    en: Requests a code review after completing tasks or major features, before merging, to verify the work meets requirements.
+    sk: Vyžiada code review po dokončení úloh alebo väčších funkcií, pred mergom, aby sa overilo, že práca spĺňa požiadavky.
 - id: obra-subagent-driven-development
   name: subagent-driven-development
   author: Jesse Vincent (obra)
@@ -367,11 +427,14 @@ skills:
   path: skills/subagent-driven-development
   branch: main
   category: ai-agents
-  tags: []
+  tags:
+  - subagents
+  - development
+  - delegation
   lang: en
   summary:
-    en: Use when executing implementation plans with independent tasks in the current session
-    sk: ''
+    en: Executes implementation plans with independent tasks in the current session by delegating each task to a subagent.
+    sk: Vykonáva implementačné plány s nezávislými úlohami v aktuálnej session tak, že každú úlohu deleguje subagentovi.
 - id: obra-systematic-debugging
   name: systematic-debugging
   author: Jesse Vincent (obra)
@@ -380,11 +443,14 @@ skills:
   path: skills/systematic-debugging
   branch: main
   category: dev-workflow
-  tags: []
+  tags:
+  - debugging
+  - bugs
+  - process
   lang: en
   summary:
-    en: Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes
-    sk: ''
+    en: Applies a systematic process to any bug, test failure or unexpected behavior before proposing fixes.
+    sk: Používa systematický postup pri akejkoľvek chybe, páde testu alebo neočakávanom správaní ešte pred navrhovaním opráv.
 - id: obra-test-driven-development
   name: test-driven-development
   author: Jesse Vincent (obra)
@@ -393,11 +459,14 @@ skills:
   path: skills/test-driven-development
   branch: main
   category: testing
-  tags: []
+  tags:
+  - tdd
+  - testing
+  - development
   lang: en
   summary:
-    en: Use when implementing any feature or bugfix, before writing implementation code
-    sk: ''
+    en: Applies test-driven development to any feature or bugfix by writing tests before the implementation code.
+    sk: Uplatňuje vývoj riadený testami pri každej funkcii alebo oprave chyby tak, že testy sa píšu pred implementáciou.
 - id: obra-using-git-worktrees
   name: using-git-worktrees
   author: Jesse Vincent (obra)
@@ -406,11 +475,14 @@ skills:
   path: skills/using-git-worktrees
   branch: main
   category: dev-workflow
-  tags: []
+  tags:
+  - git
+  - worktrees
+  - isolation
   lang: en
   summary:
-    en: Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback
-    sk: ''
+    en: Ensures an isolated workspace for feature work, using native tools or git worktrees as a fallback.
+    sk: Zabezpečuje izolovaný pracovný priestor pre prácu na funkciách pomocou natívnych nástrojov alebo git worktrees ako záložného riešenia.
 - id: obra-using-superpowers
   name: using-superpowers
   author: Jesse Vincent (obra)
@@ -419,11 +491,14 @@ skills:
   path: skills/using-superpowers
   branch: main
   category: meta
-  tags: []
+  tags:
+  - skills
+  - superpowers
+  - workflow
   lang: en
   summary:
-    en: Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions
-    sk: ''
+    en: Establishes how to find and use skills at the start of a conversation, requiring skill invocation before any response.
+    sk: Určuje, ako na začiatku konverzácie nájsť a používať skilly, a vyžaduje ich vyvolanie pred akoukoľvek odpoveďou.
 - id: obra-verification-before-completion
   name: verification-before-completion
   author: Jesse Vincent (obra)
@@ -432,12 +507,14 @@ skills:
   path: skills/verification-before-completion
   branch: main
   category: testing
-  tags: []
+  tags:
+  - verification
+  - testing
+  - quality
   lang: en
   summary:
-    en: Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence
-      before assertions always
-    sk: ''
+    en: Requires running verification commands and confirming their output before claiming work is complete, fixed or passing.
+    sk: Vyžaduje spustenie overovacích príkazov a potvrdenie ich výstupu skôr, než sa práca vyhlási za hotovú, opravenú alebo prechádzajúcu.
 - id: obra-writing-plans
   name: writing-plans
   author: Jesse Vincent (obra)
@@ -446,11 +523,14 @@ skills:
   path: skills/writing-plans
   branch: main
   category: dev-workflow
-  tags: []
+  tags:
+  - planning
+  - specs
+  - workflow
   lang: en
   summary:
-    en: Use when you have a spec or requirements for a multi-step task, before touching code
-    sk: ''
+    en: Turns a spec or requirements for a multi-step task into an implementation plan before any code is touched.
+    sk: Mení špecifikáciu alebo požiadavky viackrokovej úlohy na implementačný plán skôr, než sa siahne na kód.
 - id: obra-writing-skills
   name: writing-skills
   author: Jesse Vincent (obra)
@@ -459,51 +539,48 @@ skills:
   path: skills/writing-skills
   branch: main
   category: meta
-  tags: []
+  tags:
+  - skills
+  - authoring
+  - testing
   lang: en
   summary:
-    en: Use when creating new skills, editing existing skills, or verifying skills work before deployment
-    sk: ''
+    en: Guides creating and editing skills and verifying that they work before deployment.
+    sk: Sprevádza tvorbou a úpravou skillov a overením, že fungujú, pred nasadením.
 collections:
 - id: awesome-claude-skills-composio
   name: awesome-claude-skills (ComposioHQ)
   url: https://github.com/ComposioHQ/awesome-claude-skills
   summary:
     en: Large curated list of Claude Skills, resources and tools.
-    sk: ''
+    sk: Veľký kurátorovaný zoznam skillov, zdrojov a nástrojov pre Claude.
 - id: awesome-claude-skills-travisvn
   name: awesome-claude-skills (travisvn)
   url: https://github.com/travisvn/awesome-claude-skills
   summary:
     en: Curated list of Claude Skills and tooling, focused on Claude Code workflows.
-    sk: ''
+    sk: Kurátorovaný zoznam skillov a nástrojov pre Claude so zameraním na workflow v Claude Code.
 - id: awesome-claude-code
   name: awesome-claude-code
   url: https://github.com/hesreallyhim/awesome-claude-code
   summary:
     en: 'Hand-picked Claude Code resources: skills, agents, status lines, plugins and tooling.'
-    sk: ''
-- id: claude-scientific-skills
-  name: claude-scientific-skills (K-Dense)
-  url: https://github.com/K-Dense-AI/claude-scientific-skills
-  summary:
-    en: 170+ validated scientific skills for biology, chemistry, medicine and drug discovery.
-    sk: ''
+    sk: 'Ručne vybrané zdroje pre Claude Code: skilly, agenti, stavové riadky, pluginy a nástroje.'
 - id: claude-plugins-official
   name: claude-plugins-official
   url: https://github.com/anthropics/claude-plugins-official
   summary:
-    en: Official Anthropic-managed directory of Claude Code plugins (many bundle skills).
-    sk: ''
+    en: Official Anthropic-managed directory of Claude Code plugins, many of which bundle skills.
+    sk: Oficiálny adresár pluginov pre Claude Code spravovaný Anthropicom, z ktorých mnohé obsahujú skilly.
 - id: anthropics-skills
   name: anthropics/skills
   url: https://github.com/anthropics/skills
   summary:
-    en: Anthropic's public Agent Skills repository – document, design and developer skills.
-    sk: ''
+    en: Anthropic's public Agent Skills repository with document, design and developer skills.
+    sk: Verejný repozitár Agent Skills od Anthropicu so skillmi pre dokumenty, dizajn a vývoj.
 - id: superpowers
   name: obra/superpowers
   url: https://github.com/obra/superpowers
   summary:
-    en: Agentic skills framework and software-development methodology (TDD, planning, debugging, subagents).
-    sk: ''
+    en: Agentic skills framework and software-development methodology covering TDD, planning, debugging and subagents.
+    sk: Framework agentických skillov a metodika vývoja softvéru zahŕňajúca TDD, plánovanie, ladenie a subagentov.

@@ -1,0 +1,697 @@
+skills:
+- id: remotion-dev-remotion-best-practices
+  name: remotion-best-practices
+  author: remotion-dev
+  license: see repo
+  repo: https://github.com/remotion-dev/skills
+  path: skills/remotion-best-practices
+  branch: main
+  category: video
+  tags:
+  - remotion
+  - react
+  - video
+  lang: en
+  stars: 9113
+  summary:
+    en: 'Router skill for the official Remotion skills: programmatic video creation in React, with pointers to captions, rendering and studio topics.'
+    sk: 'Smerovací skill pre oficiálne skilly Remotion: programové tvorenie videa v Reacte s odkazmi na titulky, renderovanie a studio.'
+- id: remotion-dev-remotion-create
+  name: remotion-create
+  author: remotion-dev
+  license: see repo
+  repo: https://github.com/remotion-dev/skills
+  path: skills/remotion-create
+  branch: main
+  category: video
+  tags:
+  - remotion
+  - scaffold
+  - video
+  lang: en
+  stars: 9113
+  summary:
+    en: Creates a new Remotion video project from scratch.
+    sk: Vytvorí od základu nový projekt videa v Remotione.
+- id: remotion-dev-remotion-captions
+  name: remotion-captions
+  author: remotion-dev
+  license: see repo
+  repo: https://github.com/remotion-dev/skills
+  path: skills/remotion-captions
+  branch: main
+  category: video
+  tags:
+  - remotion
+  - captions
+  - subtitles
+  lang: en
+  stars: 9113
+  summary:
+    en: Transcribes speech and displays and animates captions in Remotion videos.
+    sk: Prepisuje reč a zobrazuje a animuje titulky vo videách Remotion.
+- id: heygen-com-heygen-video
+  name: heygen-video
+  author: heygen-com
+  license: MIT
+  repo: https://github.com/heygen-com/skills
+  path: heygen-video
+  branch: master
+  category: video
+  tags:
+  - heygen
+  - avatar
+  - video
+  lang: en
+  stars: 600
+  summary:
+    en: Official HeyGen skill that generates presenter-led avatar videos through the v3 Video Agent pipeline, handling prompts, avatar and voice selection.
+    sk: Oficiálny skill HeyGen na tvorbu videí s avatarom-prezentérom cez pipeline Video Agent v3 vrátane promptov, výberu avatara a hlasu.
+- id: heygen-com-heygen-translate
+  name: heygen-translate
+  author: heygen-com
+  license: MIT
+  repo: https://github.com/heygen-com/skills
+  path: heygen-translate
+  branch: master
+  category: video
+  tags:
+  - heygen
+  - dubbing
+  - translation
+  lang: en
+  stars: 600
+  summary:
+    en: Translates and dubs an existing video into other languages with voice cloning and lip-sync via HeyGen.
+    sk: Preloží a nadabuje existujúce video do iných jazykov s klonovaním hlasu a synchronizáciou pier cez HeyGen.
+- id: jimliu-baoyu-youtube-transcript
+  name: baoyu-youtube-transcript
+  author: JimLiu
+  license: MIT
+  repo: https://github.com/JimLiu/baoyu-skills
+  path: skills/baoyu-youtube-transcript
+  branch: main
+  category: video
+  tags:
+  - youtube
+  - transcript
+  - subtitles
+  lang: en
+  stars: 28345
+  summary:
+    en: Downloads YouTube transcripts, subtitles and cover images by URL, with language, translation and chapter support.
+    sk: Stiahne prepisy, titulky a obálky z YouTube podľa URL, s podporou jazykov, prekladu a kapitol.
+- id: elevenlabs-text-to-speech
+  name: text-to-speech
+  author: elevenlabs
+  license: MIT
+  repo: https://github.com/elevenlabs/skills
+  path: text-to-speech
+  branch: main
+  category: audio
+  tags:
+  - tts
+  - voice
+  - elevenlabs
+  lang: en
+  stars: 620
+  summary:
+    en: 'Official ElevenLabs skill for converting text to speech: voiceovers and voice apps in 90+ languages.'
+    sk: 'Oficiálny skill ElevenLabs na premenu textu na reč: voiceovery a hlasové aplikácie v viac ako 90 jazykoch.'
+- id: elevenlabs-speech-to-text
+  name: speech-to-text
+  author: elevenlabs
+  license: MIT
+  repo: https://github.com/elevenlabs/skills
+  path: speech-to-text
+  branch: main
+  category: audio
+  tags:
+  - transcription
+  - subtitles
+  - elevenlabs
+  lang: en
+  stars: 620
+  summary:
+    en: Transcribes audio and video to text with ElevenLabs Scribe v3, including subtitles and meeting transcripts.
+    sk: Prepisuje audio a video na text cez ElevenLabs Scribe v3, vrátane titulkov a prepisov stretnutí.
+- id: elevenlabs-music
+  name: music
+  author: elevenlabs
+  license: MIT
+  repo: https://github.com/elevenlabs/skills
+  path: music
+  branch: main
+  category: audio
+  tags:
+  - music
+  - generation
+  - elevenlabs
+  lang: en
+  stars: 620
+  summary:
+    en: Generates instrumental tracks, songs with lyrics and jingles with the ElevenLabs Music API.
+    sk: Generuje inštrumentálne skladby, piesne s textom a džingle cez ElevenLabs Music API.
+- id: elevenlabs-sound-effects
+  name: sound-effects
+  author: elevenlabs
+  license: MIT
+  repo: https://github.com/elevenlabs/skills
+  path: sound-effects
+  branch: main
+  category: audio
+  tags:
+  - sfx
+  - audio
+  - elevenlabs
+  lang: en
+  stars: 620
+  summary:
+    en: Generates sound effects, ambient sounds and UI sounds from text descriptions using ElevenLabs.
+    sk: Generuje zvukové efekty, ambientné zvuky a zvuky rozhrania z textových popisov pomocou ElevenLabs.
+- id: elevenlabs-dubbing
+  name: dubbing
+  author: elevenlabs
+  license: MIT
+  repo: https://github.com/elevenlabs/skills
+  path: dubbing
+  branch: main
+  category: audio
+  tags:
+  - dubbing
+  - translation
+  - elevenlabs
+  lang: en
+  stars: 620
+  summary:
+    en: Dubs audio and video into other languages with ElevenLabs while preserving the original speakers' voices.
+    sk: Dabuje audio a video do iných jazykov cez ElevenLabs so zachovaním hlasov pôvodných hovoriacich.
+- id: openai-speech
+  name: speech
+  author: openai
+  license: see repo
+  repo: https://github.com/openai/skills
+  path: skills/.curated/speech
+  branch: main
+  category: audio
+  tags:
+  - tts
+  - narration
+  - openai
+  lang: en
+  stars: 29432
+  summary:
+    en: OpenAI skill for text-to-speech narration, voiceovers and batch speech generation through the OpenAI Audio API.
+    sk: Skill od OpenAI na rozprávanie textu, voiceovery a dávkové generovanie reči cez OpenAI Audio API.
+- id: openai-transcribe
+  name: transcribe
+  author: openai
+  license: see repo
+  repo: https://github.com/openai/skills
+  path: skills/.curated/transcribe
+  branch: main
+  category: audio
+  tags:
+  - transcription
+  - diarization
+  - openai
+  lang: en
+  stars: 29432
+  summary:
+    en: Transcribes audio and video to text with optional speaker diarization and known-speaker hints.
+    sk: Prepisuje audio a video na text s voliteľným rozlíšením hovoriacich a nápovedami o známych hovoriacich.
+- id: openai-imagegen
+  name: imagegen
+  author: openai
+  license: see repo
+  repo: https://github.com/openai/skills
+  path: skills/.system/imagegen
+  branch: main
+  category: image
+  tags:
+  - image-generation
+  - editing
+  - openai
+  lang: en
+  stars: 29432
+  summary:
+    en: Generates or edits raster images such as photos, illustrations, textures, sprites and transparent cutouts.
+    sk: Generuje alebo upravuje rastrové obrázky, napríklad fotky, ilustrácie, textúry, spriteov a výrezy s priehľadným pozadím.
+- id: openai-screenshot
+  name: screenshot
+  author: openai
+  license: see repo
+  repo: https://github.com/openai/skills
+  path: skills/.curated/screenshot
+  branch: main
+  category: image
+  tags:
+  - screenshot
+  - desktop
+  - capture
+  lang: en
+  stars: 29432
+  summary:
+    en: Captures desktop or app-window screenshots, full-screen or by pixel region, when tool-specific capture is unavailable.
+    sk: Zachytáva snímky obrazovky plochy alebo okna aplikácie, celé alebo podľa oblasti, keď nie je k dispozícii špecifické zachytávanie.
+- id: jimliu-baoyu-image-gen
+  name: baoyu-image-gen
+  author: JimLiu
+  license: MIT
+  repo: https://github.com/JimLiu/baoyu-skills
+  path: skills/baoyu-image-gen
+  branch: main
+  category: image
+  tags:
+  - image-generation
+  - api
+  - batch
+  lang: en
+  stars: 28345
+  summary:
+    en: AI image generation across many providers (OpenAI, Google, DashScope, Replicate and more) with reference images, aspect ratios and batch mode.
+    sk: Generovanie obrázkov pomocou AI cez množstvo poskytovateľov (OpenAI, Google, DashScope, Replicate a ďalší) s referenčnými obrázkami, pomermi strán a dávkovým režimom.
+- id: jimliu-baoyu-diagram
+  name: baoyu-diagram
+  author: JimLiu
+  license: MIT
+  repo: https://github.com/JimLiu/baoyu-skills
+  path: skills/baoyu-diagram
+  branch: main
+  category: image
+  tags:
+  - diagrams
+  - svg
+  - visualization
+  lang: en
+  stars: 28345
+  summary:
+    en: Creates professional technical and conceptual diagrams with configurable dark and light themes via CSS custom properties.
+    sk: Vytvára profesionálne technické a konceptuálne diagramy s nastaviteľnou tmavou a svetlou témou cez CSS premenné.
+- id: jimliu-baoyu-infographic
+  name: baoyu-infographic
+  author: JimLiu
+  license: MIT
+  repo: https://github.com/JimLiu/baoyu-skills
+  path: skills/baoyu-infographic
+  branch: main
+  category: image
+  tags:
+  - infographic
+  - layouts
+  - visual
+  lang: en
+  stars: 28345
+  summary:
+    en: Generates publication-ready infographics from content using 21 layout types and 22 visual styles.
+    sk: Z obsahu generuje infografiky pripravené na publikovanie s 21 typmi rozloženia a 22 vizuálnymi štýlmi.
+- id: robonuggets-excalidraw
+  name: excalidraw
+  author: robonuggets
+  license: see repo
+  repo: https://github.com/robonuggets/excalidraw-skill
+  path: .claude/skills/excalidraw
+  branch: master
+  category: image
+  tags:
+  - excalidraw
+  - diagrams
+  - mcp
+  lang: en
+  stars: 88
+  summary:
+    en: Draws architecture diagrams and flowcharts on a live Excalidraw canvas via MCP, with a screenshot-and-iterate workflow.
+    sk: Kreslí architektonické diagramy a vývojové diagramy na živom plátne Excalidraw cez MCP s postupom snímka a vylepšenie.
+- id: jezweb-ai-image-generator
+  name: ai-image-generator
+  author: jezweb
+  license: MIT
+  repo: https://github.com/jezweb/claude-skills
+  path: plugins/design-assets/skills/ai-image-generator
+  branch: main
+  category: image
+  tags:
+  - image-generation
+  - gemini
+  - gpt-image
+  lang: en
+  stars: 1142
+  summary:
+    en: Generates AI images with Gemini or GPT image APIs, covering model choice, prompting framework and multi-turn editing.
+    sk: Generuje obrázky pomocou API Gemini alebo GPT Image, vrátane výberu modelu, promptovacieho postupu a viackolového upravovania.
+- id: jezweb-image-processing
+  name: image-processing
+  author: jezweb
+  license: MIT
+  repo: https://github.com/jezweb/claude-skills
+  path: plugins/design-assets/skills/image-processing
+  branch: main
+  category: image
+  tags:
+  - resize
+  - webp
+  - pillow
+  lang: en
+  stars: 1142
+  summary:
+    en: Resizes, crops, converts and optimises images for the web and creates thumbnails and OG cards using Pillow.
+    sk: Mení veľkosť, orezáva, konvertuje a optimalizuje obrázky pre web a vytvára náhľady a OG karty pomocou Pillow.
+- id: figma-figma-use
+  name: figma-use
+  author: figma
+  license: see repo
+  repo: https://github.com/figma/mcp-server-guide
+  path: skills/figma-use
+  branch: main
+  category: design
+  tags:
+  - figma
+  - mcp
+  - plugin-api
+  lang: en
+  stars: 2563
+  summary:
+    en: Official prerequisite skill for writing to Figma through the use_figma MCP tool, covering the Plugin API rules and common pitfalls.
+    sk: Oficiálny povinný skill na zapisovanie do Figmy cez nástroj MCP use_figma, s pravidlami Plugin API a častými nástrahami.
+- id: figma-figma-design-to-code
+  name: figma-design-to-code
+  author: figma
+  license: see repo
+  repo: https://github.com/figma/mcp-server-guide
+  path: skills/figma-design-to-code
+  branch: main
+  category: design
+  tags:
+  - figma
+  - implementation
+  - mcp
+  lang: en
+  stars: 2563
+  summary:
+    en: Official Figma skill for implementing a Figma design as code using the Figma MCP design context.
+    sk: Oficiálny skill Figmy na implementáciu návrhu z Figmy ako kódu pomocou dizajnového kontextu Figma MCP.
+- id: figma-figma-generate-design
+  name: figma-generate-design
+  author: figma
+  license: see repo
+  repo: https://github.com/figma/mcp-server-guide
+  path: skills/figma-generate-design
+  branch: main
+  category: design
+  tags:
+  - figma
+  - code-to-design
+  - mcp
+  lang: en
+  stars: 2563
+  summary:
+    en: Official Figma skill that builds app pages and multi-section layouts in Figma from code or descriptions.
+    sk: Oficiálny skill Figmy, ktorý z kódu alebo popisov zostaví stránky aplikácií a viacsekčné rozloženia vo Figme.
+- id: figma-figma-generate-library
+  name: figma-generate-library
+  author: figma
+  license: see repo
+  repo: https://github.com/figma/mcp-server-guide
+  path: skills/figma-generate-library
+  branch: main
+  category: design
+  tags:
+  - figma
+  - design-system
+  - tokens
+  lang: en
+  stars: 2563
+  summary:
+    en: 'Official Figma skill that builds or updates a design system in Figma from a codebase: variables, components and theming.'
+    sk: 'Oficiálny skill Figmy, ktorý z kódu vytvorí alebo aktualizuje dizajnový systém vo Figme: premenné, komponenty a témy.'
+- id: figma-figma-code-connect
+  name: figma-code-connect
+  author: figma
+  license: see repo
+  repo: https://github.com/figma/mcp-server-guide
+  path: skills/figma-code-connect
+  branch: main
+  category: design
+  tags:
+  - figma
+  - code-connect
+  - components
+  lang: en
+  stars: 2563
+  summary:
+    en: Creates and maintains Figma Code Connect files that map Figma components to code snippets.
+    sk: Vytvára a udržiava súbory Figma Code Connect, ktoré mapujú komponenty Figmy na úryvky kódu.
+- id: vercel-labs-web-design-guidelines
+  name: web-design-guidelines
+  author: vercel-labs
+  license: see repo
+  repo: https://github.com/vercel-labs/agent-skills
+  path: skills/web-design-guidelines
+  branch: main
+  category: design
+  tags:
+  - ui
+  - accessibility
+  - review
+  lang: en
+  stars: 35774
+  summary:
+    en: 'Reviews UI code for compliance with Vercel''s Web Interface Guidelines: accessibility, UX and best practices.'
+    sk: 'Kontroluje kód používateľského rozhrania voči Web Interface Guidelines od Vercelu: prístupnosť, UX a osvedčené postupy.'
+- id: nextlevelbuilder-ui-ux-pro-max
+  name: ui-ux-pro-max
+  author: nextlevelbuilder
+  license: MIT
+  repo: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+  path: .claude/skills/ui-ux-pro-max
+  branch: main
+  category: design
+  tags:
+  - ui
+  - ux
+  - design-systems
+  lang: en
+  stars: 162150
+  summary:
+    en: 'UI/UX design intelligence for web, mobile and desktop: components, accessibility, layout, typography, color and stack-specific tips.'
+    sk: 'Dizajnová inteligencia pre UI/UX na webe, mobile a desktope: komponenty, prístupnosť, rozloženie, typografia, farby a tipy pre konkrétne technológie.'
+- id: nextlevelbuilder-design-system
+  name: design-system
+  author: nextlevelbuilder
+  license: MIT
+  repo: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+  path: .claude/skills/design-system
+  branch: main
+  category: design
+  tags:
+  - design-tokens
+  - css
+  - components
+  lang: en
+  stars: 162150
+  summary:
+    en: 'Token architecture and component specifications: three-layer design tokens, CSS variables and spacing and typography scales.'
+    sk: 'Architektúra tokenov a špecifikácie komponentov: trojvrstvové dizajnové tokeny, CSS premenné a škály odsadení a typografie.'
+- id: vercel-labs-writing-guidelines
+  name: writing-guidelines
+  author: vercel-labs
+  license: see repo
+  repo: https://github.com/vercel-labs/agent-skills
+  path: skills/writing-guidelines
+  branch: main
+  category: writing
+  tags:
+  - docs
+  - style
+  - review
+  lang: en
+  stars: 35774
+  summary:
+    en: Reviews docs and prose against Vercel's Writing Guidelines for voice, tone and style.
+    sk: Kontroluje dokumentáciu a texty voči Writing Guidelines od Vercelu, pokiaľ ide o hlas, tón a štýl.
+- id: jimliu-baoyu-translate
+  name: baoyu-translate
+  author: JimLiu
+  license: MIT
+  repo: https://github.com/JimLiu/baoyu-skills
+  path: skills/baoyu-translate
+  branch: main
+  category: writing
+  tags:
+  - translation
+  - localization
+  - glossary
+  lang: en
+  stars: 28345
+  summary:
+    en: Translates articles, files and URLs in quick, normal or refined modes with custom glossary support.
+    sk: Prekladá články, súbory a URL v rýchlom, bežnom alebo prepracovanom režime s podporou vlastného glosára.
+- id: coreyhaines31-copywriting
+  name: copywriting
+  author: coreyhaines31
+  license: MIT
+  repo: https://github.com/coreyhaines31/marketingskills
+  path: skills/copywriting
+  branch: main
+  category: writing
+  tags:
+  - copywriting
+  - landing-page
+  - messaging
+  lang: en
+  stars: 65622
+  summary:
+    en: Writes and rewrites page copy for homepages, landing and pricing pages, and advises which headline or message to lead with.
+    sk: Píše a prepisuje texty stránok, ako sú domovské, vstupné a cenníkové stránky, a radí, ktorý nadpis alebo posolstvo dať na začiatok.
+- id: coreyhaines31-copy-editing
+  name: copy-editing
+  author: coreyhaines31
+  license: MIT
+  repo: https://github.com/coreyhaines31/marketingskills
+  path: skills/copy-editing
+  branch: main
+  category: writing
+  tags:
+  - editing
+  - proofreading
+  - copy
+  lang: en
+  stars: 65622
+  summary:
+    en: Edits, tightens and proofreads existing copy without rewriting it from scratch, removing AI tells.
+    sk: Upravuje, zhusťuje a koriguje existujúce texty bez prepisovania od nuly a odstraňuje typické znaky AI textu.
+- id: jimliu-baoyu-markdown-to-html
+  name: baoyu-markdown-to-html
+  author: JimLiu
+  license: MIT
+  repo: https://github.com/JimLiu/baoyu-skills
+  path: skills/baoyu-markdown-to-html
+  branch: main
+  category: documents
+  tags:
+  - markdown
+  - html
+  - mermaid
+  lang: en
+  stars: 28345
+  summary:
+    en: Converts Markdown to styled HTML with themes, code highlighting, math, Mermaid, PlantUML and footnotes.
+    sk: Konvertuje Markdown na štylizované HTML s témami, zvýrazňovaním kódu, matematikou, Mermaid, PlantUML a poznámkami pod čiarou.
+- id: jimliu-baoyu-slide-deck
+  name: baoyu-slide-deck
+  author: JimLiu
+  license: MIT
+  repo: https://github.com/JimLiu/baoyu-skills
+  path: skills/baoyu-slide-deck
+  branch: main
+  category: documents
+  tags:
+  - slides
+  - presentation
+  - images
+  lang: en
+  stars: 28345
+  summary:
+    en: 'Generates a slide deck from content: builds an outline with style instructions, then creates each slide as an image.'
+    sk: 'Z obsahu vytvorí prezentáciu: zostaví osnovu so štýlovými pokynmi a potom vygeneruje každý slajd ako obrázok.'
+- id: blader-humanizer
+  name: humanizer
+  author: blader
+  license: MIT
+  repo: https://github.com/blader/humanizer
+  path: ''
+  branch: main
+  category: writing
+  tags:
+  - editing
+  - prose
+  - style
+  lang: en
+  stars: 79175
+  summary:
+    en: Rewrites AI-sounding text so it reads like a human writer, without changing what it says.
+    sk: Prepíše text, ktorý znie ako od AI, aby pôsobil ľudsky, bez zmeny obsahu.
+- id: rnjn-excalidraw
+  name: excalidraw
+  author: rnjn
+  license: see repo
+  repo: https://github.com/rnjn/cc-excalidraw-skill
+  path: ''
+  branch: main
+  category: image
+  tags:
+  - diagrams
+  - excalidraw
+  - wireframes
+  lang: en
+  stars: 71
+  summary:
+    en: Creates and edits Excalidraw diagrams – flowcharts, architecture diagrams and wireframes – as .excalidraw files.
+    sk: Vytvára a upravuje diagramy v Excalidraw – vývojové diagramy, architektúru a wireframy – ako súbory .excalidraw.
+collections:
+- id: remotion-skills
+  name: Remotion skills
+  url: https://github.com/remotion-dev/skills
+  summary:
+    en: 'Official Remotion skills for programmatic video: creating, rendering, captions, maps, studio and upgrades.'
+    sk: 'Oficiálne skilly Remotion pre programové video: tvorba, renderovanie, titulky, mapy, studio a aktualizácie.'
+- id: elevenlabs-skills
+  name: ElevenLabs skills
+  url: https://github.com/elevenlabs/skills
+  summary:
+    en: Official ElevenLabs skills for speech, music, sound effects, dubbing, voice changer and realtime agents.
+    sk: Oficiálne skilly ElevenLabs pre reč, hudbu, zvukové efekty, dabing, zmenu hlasu a realtime agentov.
+- id: heygen-skills
+  name: HeyGen skills
+  url: https://github.com/heygen-com/skills
+  summary:
+    en: Official HeyGen skills for avatar videos, video translation and lip-synced dubbing.
+    sk: Oficiálne skilly HeyGen pre videá s avatarom, preklad videí a dabing so synchronizáciou pier.
+- id: figma-mcp-server-guide
+  name: Figma MCP skills
+  url: https://github.com/figma/mcp-server-guide
+  summary:
+    en: 'Official Figma skills for the Figma MCP server: design to code, code to design, Code Connect, design systems and FigJam.'
+    sk: 'Oficiálne skilly Figmy pre Figma MCP server: dizajn do kódu, kód do dizajnu, Code Connect, dizajnové systémy a FigJam.'
+- id: openai-skills
+  name: OpenAI skills catalog
+  url: https://github.com/openai/skills
+  summary:
+    en: OpenAI's skills catalog including image generation, speech, transcription, PDF, screenshots and Figma skills.
+    sk: Katalóg skillov od OpenAI vrátane generovania obrázkov, reči, prepisu, PDF, snímok obrazovky a skillov pre Figmu.
+- id: baoyu-skills
+  name: baoyu-skills
+  url: https://github.com/JimLiu/baoyu-skills
+  summary:
+    en: 'Content-creation skills: image generation, infographics, diagrams, comics, slide decks, translation and Markdown tools.'
+    sk: 'Skilly na tvorbu obsahu: generovanie obrázkov, infografiky, diagramy, komiksy, prezentácie, preklad a nástroje pre Markdown.'
+- id: vercel-agent-skills
+  name: Vercel agent skills
+  url: https://github.com/vercel-labs/agent-skills
+  summary:
+    en: Vercel's skills for React, web design review, writing guidelines and deployment.
+    sk: Skilly od Vercelu pre React, kontrolu webového dizajnu, pravidlá písania a nasadzovanie.
+- id: ui-ux-pro-max-skills
+  name: UI UX Pro Max skills
+  url: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+  summary:
+    en: UI/UX design skills covering design systems, branding, banners, slides and UI styling.
+    sk: Skilly pre UI/UX dizajn pokrývajúce dizajnové systémy, branding, bannery, prezentácie a štýlovanie rozhraní.
+- id: marketingskills
+  name: Marketing skills
+  url: https://github.com/coreyhaines31/marketingskills
+  summary:
+    en: 'A large set of marketing skills: copywriting, copy editing, SEO, ads, analytics and growth.'
+    sk: 'Rozsiahla sada marketingových skillov: copywriting, redakčné úpravy textu, SEO, reklama, analytika a rast.'
+- id: jezweb-claude-skills
+  name: jezweb claude-skills
+  url: https://github.com/jezweb/claude-skills
+  summary:
+    en: 'Plugin collection including design assets: image generation and processing, favicons, icons and color palettes.'
+    sk: 'Zbierka pluginov vrátane dizajnových podkladov: generovanie a spracovanie obrázkov, favicony, ikony a farebné palety.'
+- id: inference-sh-skills
+  name: inference.sh skills
+  url: https://github.com/inference-sh/skills
+  summary:
+    en: 'Skills for AI media tools and guides: image, video and audio generation, avatars, design and writing.'
+    sk: 'Skilly pre AI mediálne nástroje a návody: generovanie obrázkov, videa a zvuku, avatary, dizajn a písanie.'

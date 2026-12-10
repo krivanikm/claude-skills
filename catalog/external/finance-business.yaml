@@ -1,0 +1,1019 @@
+skills:
+- id: jakeschincariol-trader-alerts
+  name: trader-alerts
+  author: Jakeschincariol
+  license: MIT
+  repo: https://github.com/Jakeschincariol/day-trader-skill
+  path: trader-alerts
+  branch: main
+  category: trading-finance
+  tags:
+  - alerts
+  - nyse
+  - prices
+  lang: en
+  stars: 11663
+  summary:
+    en: Rings when a price, stop or the opening bell hits, and turns a trade plan into stop, target and flat-by-close alerts using free delayed quotes.
+    sk: Upozorní, keď cena, stop alebo otvárací zvonec dosiahne hranicu, a z obchodného plánu vytvorí upozornenia na stop, cieľ a uzavretie pozície do konca dňa z bezplatných oneskorených kotácií.
+- id: jakeschincariol-trader-analyst
+  name: trader-analyst
+  author: Jakeschincariol
+  license: MIT
+  repo: https://github.com/Jakeschincariol/day-trader-skill
+  path: trader-analyst
+  branch: main
+  category: trading-finance
+  tags:
+  - earnings
+  - sec-edgar
+  - fundamentals
+  lang: en
+  stars: 11663
+  summary:
+    en: Reads reported numbers straight from SEC EDGAR and sums up what changed in revenue, margins, net income and EPS against the same quarter a year earlier.
+    sk: Číta zverejnené čísla priamo zo SEC EDGAR a zhrnie zmeny v tržbách, maržiach, čistom zisku a EPS oproti rovnakému štvrťroku minulého roka.
+- id: jakeschincariol-trader-broker
+  name: trader-broker
+  author: Jakeschincariol
+  license: MIT
+  repo: https://github.com/Jakeschincariol/day-trader-skill
+  path: trader-broker
+  branch: main
+  category: trading-finance
+  tags:
+  - alpaca
+  - paper-trading
+  - orders
+  lang: en
+  stars: 11663
+  summary:
+    en: Sends approved orders to your broker, paper trading by default, never without your explicit yes. Shows each order as a plain ticket and covers Alpaca MCP setup.
+    sk: Odošle schválené príkazy brokerovi, predvolene na papierový účet a nikdy bez tvojho výslovného súhlasu. Každý príkaz ukáže ako prehľadný tiket a rieši aj nastavenie Alpaca MCP.
+- id: jakeschincariol-trader-budget
+  name: trader-budget
+  author: Jakeschincariol
+  license: MIT
+  repo: https://github.com/Jakeschincariol/day-trader-skill
+  path: trader-budget
+  branch: main
+  category: trading-finance
+  tags:
+  - position-sizing
+  - risk
+  - orders
+  lang: en
+  stars: 11663
+  summary:
+    en: Sizes every position to your budget and max loss per trade, and writes one bracket order with entry, stop-loss and take-profit. Nothing is placed.
+    sk: Určí veľkosť každej pozície podľa rozpočtu a maximálnej straty na obchod a zapíše jeden bracket príkaz so vstupom, stop-lossom a take-profitom. Nič sa neodošle.
+- id: jakeschincariol-trader-entry
+  name: trader-entry
+  author: Jakeschincariol
+  license: MIT
+  repo: https://github.com/Jakeschincariol/day-trader-skill
+  path: trader-entry
+  branch: main
+  category: trading-finance
+  tags:
+  - breakout
+  - opening-range
+  - intraday
+  lang: en
+  stars: 11663
+  summary:
+    en: Watches a setup bar by bar and calls the entry on the first completed bar that closes above the opening range high, using free Yahoo bars. Never places an order.
+    sk: Sleduje setup sviečku po sviečke a oznámi vstup pri prvej dokončenej sviečke zatvorenej nad maximom úvodného rozsahu, z bezplatných dát Yahoo. Nikdy nezadá príkaz.
+- id: jakeschincariol-trader-exit
+  name: trader-exit
+  author: Jakeschincariol
+  license: MIT
+  repo: https://github.com/Jakeschincariol/day-trader-skill
+  path: trader-exit
+  branch: main
+  category: trading-finance
+  tags:
+  - stop-loss
+  - target
+  - risk-reward
+  lang: en
+  stars: 11663
+  summary:
+    en: Sets your stop and target before you enter, defaulting to the opening-range midpoint and a 2R target, and refuses stops that are invalid or too tight.
+    sk: Nastaví stop a cieľ ešte pred vstupom, predvolene na stred úvodného rozsahu a cieľ 2R, a odmietne neplatné alebo príliš tesné stopy.
+- id: jakeschincariol-trader-news
+  name: trader-news
+  author: Jakeschincariol
+  license: MIT
+  repo: https://github.com/Jakeschincariol/day-trader-skill
+  path: trader-news
+  branch: main
+  category: trading-finance
+  tags:
+  - news
+  - sec-8k
+  - watchlist
+  lang: en
+  stars: 11663
+  summary:
+    en: Tracks breaking news on every stock you watch from Yahoo Finance headlines and SEC 8-K filings, showing and tagging only what is new since the last check.
+    sk: Sleduje čerstvé správy o každej sledovanej akcii z titulkov Yahoo Finance a podaní SEC 8-K a ukáže a označí len to, čo je nové od poslednej kontroly.
+- id: jakeschincariol-trader-pelosi
+  name: trader-pelosi
+  author: Jakeschincariol
+  license: MIT
+  repo: https://github.com/Jakeschincariol/day-trader-skill
+  path: trader-pelosi
+  branch: main
+  category: trading-finance
+  tags:
+  - congress
+  - stock-act
+  - disclosures
+  lang: en
+  stars: 11663
+  summary:
+    en: Watches STOCK Act trade disclosures filed with the House Clerk, alerts once per new filing and turns each PDF into clean rows, flagging trades in stocks you hold.
+    sk: Sleduje obchodné oznámenia podľa STOCK Act zverejnené na House Clerk, upozorní raz na každé nové podanie, z každého PDF urobí prehľadné riadky a označí obchody s akciami, ktoré držíš.
+- id: jakeschincariol-trader-risk
+  name: trader-risk
+  author: Jakeschincariol
+  license: MIT
+  repo: https://github.com/Jakeschincariol/day-trader-skill
+  path: trader-risk
+  branch: main
+  category: trading-finance
+  tags:
+  - risk-management
+  - limits
+  - pre-trade
+  lang: en
+  stars: 11663
+  summary:
+    en: Checks every trade against your limits (max loss, reward:risk, daily loss, trade count, entry window) and prints PASS or BLOCK before it can reach the broker.
+    sk: Skontroluje každý obchod voči tvojim limitom (maximálna strata, pomer zisk:riziko, denná strata, počet obchodov, okno vstupu) a vypíše PASS alebo BLOCK, kým sa dostane k brokerovi.
+- id: jakeschincariol-trader-scanner
+  name: trader-scanner
+  author: Jakeschincariol
+  license: MIT
+  repo: https://github.com/Jakeschincariol/day-trader-skill
+  path: trader-scanner
+  branch: main
+  category: trading-finance
+  tags:
+  - scanner
+  - breakouts
+  - watchlist
+  lang: en
+  stars: 11663
+  summary:
+    en: Scans US-listed stocks for setups such as 20-day breakouts, bull flags, oversold bounces and opening-range breakouts, using free Yahoo data, and writes a watchlist.
+    sk: Skenuje akcie kótované v USA a hľadá setupy ako 20-dňové prielomy, bull flagy, odraz z prepredanosti a prielomy úvodného rozsahu z bezplatných dát Yahoo, a zapíše watchlist.
+- id: jakeschincariol-trader-timemachine
+  name: trader-timemachine
+  author: Jakeschincariol
+  license: MIT
+  repo: https://github.com/Jakeschincariol/day-trader-skill
+  path: trader-timemachine
+  branch: main
+  category: trading-finance
+  tags:
+  - monte-carlo
+  - backtest
+  - simulation
+  lang: en
+  stars: 11663
+  summary:
+    en: Replays a trade plan 10,000 times from the stock's own 5-minute bars plus every past firing of the setup, and gives odds of target, stop or neither.
+    sk: Prehrá obchodný plán 10 000-krát z vlastných 5-minútových sviečok akcie a zo všetkých minulých spustení setupu a ukáže pravdepodobnosť dosiahnutia cieľa, stopu alebo ani jedného.
+- id: tradermonty-backtest-expert
+  name: backtest-expert
+  author: tradermonty
+  license: MIT
+  repo: https://github.com/tradermonty/claude-trading-skills
+  path: skills/backtest-expert
+  branch: main
+  category: trading-finance
+  tags:
+  - backtesting
+  - strategy
+  - robustness
+  lang: en
+  stars: 10520
+  summary:
+    en: 'Guidance for systematic backtesting of trading strategies: parameter robustness, slippage modeling and bias prevention.'
+    sk: 'Návod na systematický backtesting obchodných stratégií: robustnosť parametrov, modelovanie slippage a prevencia skreslení.'
+- id: tradermonty-canslim-screener
+  name: canslim-screener
+  author: tradermonty
+  license: MIT
+  repo: https://github.com/tradermonty/claude-trading-skills
+  path: skills/canslim-screener
+  branch: main
+  category: trading-finance
+  tags:
+  - screener
+  - growth
+  - canslim
+  lang: en
+  stars: 10520
+  summary:
+    en: Screens US stocks with William O'Neil's CANSLIM growth methodology to find names with strong earnings and price momentum.
+    sk: Preosieva americké akcie metodikou rastových akcií CANSLIM Williama O'Neila a hľadá tituly so silnými ziskami a cenovou dynamikou.
+- id: tradermonty-position-sizer
+  name: position-sizer
+  author: tradermonty
+  license: MIT
+  repo: https://github.com/tradermonty/claude-trading-skills
+  path: skills/position-sizer
+  branch: main
+  category: trading-finance
+  tags:
+  - position-sizing
+  - kelly
+  - atr
+  lang: en
+  stars: 10520
+  summary:
+    en: Calculates risk-based position sizes for long stock trades, including stop-loss distance, Kelly criterion and ATR-based sizing.
+    sk: Počíta veľkosť pozícií podľa rizika pre dlhé akciové obchody vrátane vzdialenosti stop-lossu, Kellyho kritéria a veľkosti podľa ATR.
+- id: tradermonty-technical-analyst
+  name: technical-analyst
+  author: tradermonty
+  license: MIT
+  repo: https://github.com/tradermonty/claude-trading-skills
+  path: skills/technical-analyst
+  branch: main
+  category: trading-finance
+  tags:
+  - charts
+  - technical-analysis
+  - scenarios
+  lang: en
+  stars: 10520
+  summary:
+    en: 'Analyzes weekly price charts of stocks, indices, crypto or forex from chart images: trends, support and resistance and scenario planning.'
+    sk: 'Analyzuje týždenné cenové grafy akcií, indexov, kryptomien alebo forexu z obrázkov grafov: trendy, podpory a odpory a plánovanie scenárov.'
+- id: tradermonty-vcp-screener
+  name: vcp-screener
+  author: tradermonty
+  license: MIT
+  repo: https://github.com/tradermonty/claude-trading-skills
+  path: skills/vcp-screener
+  branch: main
+  category: trading-finance
+  tags:
+  - screener
+  - minervini
+  - vcp
+  lang: en
+  stars: 10520
+  summary:
+    en: Screens S&P 500 or all US stocks for Minervini's Volatility Contraction Pattern, with a broader candidate tier and a focus list.
+    sk: Preosieva S&P 500 alebo všetky americké akcie na Minerviniho vzor kontrakcie volatility so širším stupňom kandidátov a zoznamom priorít.
+- id: tradermonty-crypto-regime-analyzer
+  name: crypto-regime-analyzer
+  author: tradermonty
+  license: MIT
+  repo: https://github.com/tradermonty/claude-trading-skills
+  path: skills/crypto-regime-analyzer
+  branch: main
+  category: trading-finance
+  tags:
+  - crypto
+  - regime
+  - market-health
+  lang: en
+  stars: 10520
+  summary:
+    en: Scores the crypto market regime from 0 to 100 across six components using free keyless CoinGecko and Binance funding data, with a posture recommendation.
+    sk: Ohodnotí režim kryptotrhu od 0 do 100 v šiestich zložkách z bezplatných dát CoinGecko a Binance bez kľúča a pridá odporúčanú pozíciu.
+- id: tradermonty-options-strategy-advisor
+  name: options-strategy-advisor
+  author: tradermonty
+  license: MIT
+  repo: https://github.com/tradermonty/claude-trading-skills
+  path: skills/options-strategy-advisor
+  branch: main
+  category: trading-finance
+  tags:
+  - options
+  - greeks
+  - black-scholes
+  lang: en
+  stars: 10520
+  summary:
+    en: 'Options strategy analysis and simulation: Black-Scholes pricing, Greeks, strategy P/L simulation and risk guidance for covered calls, puts and spreads.'
+    sk: 'Analýza a simulácia opčných stratégií: ocenenie Black-Scholes, Greeks, simulácia zisku a straty a rady k riziku pre covered cally, puty a spready.'
+- id: tradermonty-trader-memory-core
+  name: trader-memory-core
+  author: tradermonty
+  license: MIT
+  repo: https://github.com/tradermonty/claude-trading-skills
+  path: skills/trader-memory-core
+  branch: main
+  category: trading-finance
+  tags:
+  - thesis
+  - journal
+  - postmortem
+  lang: en
+  stars: 10520
+  summary:
+    en: Tracks investment theses from screening idea to closed position, with state transitions, sizing, review dates and P&L postmortems.
+    sk: Sleduje investičné tézy od nápadu zo screeneru po uzavretú pozíciu so zmenami stavu, veľkosťou pozície, dátumami revízií a pomortem správami o zisku a strate.
+- id: anthropics-dcf-model
+  name: dcf-model
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/financial-services
+  path: plugins/vertical-plugins/financial-analysis/skills/dcf-model
+  branch: main
+  category: trading-finance
+  tags:
+  - dcf
+  - valuation
+  - excel
+  lang: en
+  stars: 41776
+  summary:
+    en: Builds DCF equity valuation models from SEC filings and analyst reports with cash flow projections, WACC and sensitivity analysis.
+    sk: Vytvára DCF modely ocenenia akcií zo SEC podaní a analytických správ s projekciami peňažných tokov, WACC a analýzou citlivosti.
+- id: anthropics-comps-analysis
+  name: comps-analysis
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/financial-services
+  path: plugins/vertical-plugins/financial-analysis/skills/comps-analysis
+  branch: main
+  category: trading-finance
+  tags:
+  - comps
+  - valuation
+  - excel
+  lang: en
+  stars: 41776
+  summary:
+    en: Builds comparable company analyses with operating metrics, valuation multiples and statistical benchmarking in spreadsheet format.
+    sk: Vytvára analýzy porovnateľných spoločností s prevádzkovými metrikami, násobkami ocenenia a štatistickým porovnaním v tabuľkovom formáte.
+- id: anthropics-earnings-analysis
+  name: earnings-analysis
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/financial-services
+  path: plugins/vertical-plugins/equity-research/skills/earnings-analysis
+  branch: main
+  category: trading-finance
+  tags:
+  - equity-research
+  - earnings
+  - reports
+  lang: en
+  stars: 41776
+  summary:
+    en: Creates equity research earnings update reports on quarterly results with beat/miss analysis, key metrics, updated estimates and revised thesis.
+    sk: Vytvára správy o výsledkoch pre akciový výskum k štvrťročným výsledkom s analýzou nad/pod očakávaním, kľúčovými metrikami, aktualizovanými odhadmi a upravenou tézou.
+- id: anthropics-thesis-tracker
+  name: thesis-tracker
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/financial-services
+  path: plugins/vertical-plugins/equity-research/skills/thesis-tracker
+  branch: main
+  category: trading-finance
+  tags:
+  - thesis
+  - portfolio
+  - catalysts
+  lang: en
+  stars: 41776
+  summary:
+    en: Maintains investment theses for portfolio positions and watchlist names, tracking data points, catalysts and milestones over time.
+    sk: Udržiava investičné tézy pre pozície v portfóliu a sledované tituly a sleduje dátové body, katalyzátory a míľniky v čase.
+- id: alirezarezvani-stock-analysis
+  name: stock-analysis
+  author: alirezarezvani
+  license: MIT
+  repo: https://github.com/alirezarezvani/claude-skills
+  path: finance/skills/stock-analysis
+  branch: main
+  category: trading-finance
+  tags:
+  - stocks
+  - valuation
+  - ratios
+  lang: en
+  stars: 31152
+  summary:
+    en: Analyzes, researches and values a listed stock or company (US, global, NSE or BSE) with verified data, ratios, scores and valuation.
+    sk: Analyzuje, skúma a oceňuje kótovanú akciu alebo spoločnosť (USA, svet, NSE alebo BSE) s overenými dátami, ukazovateľmi, skóre a ocenením.
+- id: anthropics-variance-analysis
+  name: variance-analysis
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/knowledge-work-plugins
+  path: finance/skills/variance-analysis
+  branch: main
+  category: trading-finance
+  tags:
+  - accounting
+  - budget
+  - variance
+  lang: en
+  stars: 37841
+  summary:
+    en: Decomposes financial variances into drivers with narrative explanations and waterfall analysis for budget vs. actual and period-over-period changes.
+    sk: Rozkladá finančné odchýlky na príčiny s vysvetľujúcim komentárom a waterfall analýzou pre porovnanie rozpočtu so skutočnosťou a zmeny medzi obdobiami.
+- id: anthropics-reconciliation
+  name: reconciliation
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/knowledge-work-plugins
+  path: finance/skills/reconciliation
+  branch: main
+  category: trading-finance
+  tags:
+  - accounting
+  - bank-reconciliation
+  - gl
+  lang: en
+  stars: 37841
+  summary:
+    en: Reconciles accounts by comparing GL balances to subledgers, bank statements or third-party data and categorizes reconciling items.
+    sk: Zosúlaďuje účty porovnaním zostatkov hlavnej knihy s podsúvahami, bankovými výpismi alebo dátami tretích strán a kategorizuje rozdielové položky.
+- id: alirezarezvani-month-end-close
+  name: month-end-close
+  author: alirezarezvani
+  license: MIT
+  repo: https://github.com/alirezarezvani/claude-skills
+  path: finance/skills/month-end-close
+  branch: main
+  category: trading-finance
+  tags:
+  - accounting
+  - close
+  - flux
+  lang: en
+  stars: 31152
+  summary:
+    en: 'Runs and speeds up month-end or quarter-end close: checklists, bank and subledger reconciliation and flux variance explanations.'
+    sk: 'Vedie a urýchľuje mesačnú či štvrťročnú uzávierku: kontrolné zoznamy, zosúladenie banky a podsúvah a vysvetlenie fluxových odchýlok.'
+- id: anthropics-cash-flow-snapshot
+  name: cash-flow-snapshot
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/knowledge-work-plugins
+  path: small-business/skills/cash-flow-snapshot
+  branch: main
+  category: business
+  tags:
+  - cash-flow
+  - forecast
+  - small-business
+  lang: en
+  stars: 37841
+  summary:
+    en: Produces a 30/60/90-day cash flow forecast with confidence bands and risk flags from accounting ledger data, payment platforms or a CSV.
+    sk: Vytvorí 30/60/90-dňovú prognózu peňažných tokov s pásmami spoľahlivosti a rizikovými značkami z účtovnej knihy, platobných platforiem alebo CSV.
+- id: anthropics-proposal-builder
+  name: proposal-builder
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/knowledge-work-plugins
+  path: small-business/skills/proposal-builder
+  branch: main
+  category: business
+  tags:
+  - proposals
+  - estimates
+  - sow
+  lang: en
+  stars: 37841
+  summary:
+    en: Turns discovery notes, transcripts or RFPs into a branded, costed proposal, estimate or statement of work built on your own templates.
+    sk: Premení poznámky z úvodných rozhovorov, prepisy alebo RFP na značkovú, ocenenú ponuku, odhad alebo SOW podľa tvojich vlastných šablón.
+- id: anthropics-call-prep
+  name: call-prep
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/knowledge-work-plugins
+  path: sales/skills/call-prep
+  branch: main
+  category: business
+  tags:
+  - sales
+  - meetings
+  - crm
+  lang: en
+  stars: 37841
+  summary:
+    en: Builds a pre-call brief with attendees, account history, prior call context, open opportunity status and suggested discovery questions.
+    sk: Pripraví prehľad pred hovorom s účastníkmi, históriou účtu, kontextom predošlých hovorov, stavom otvorených príležitostí a navrhovanými otázkami.
+- id: anthropics-account-research
+  name: account-research
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/knowledge-work-plugins
+  path: sales/skills/account-research
+  branch: main
+  category: business
+  tags:
+  - sales
+  - prospecting
+  - research
+  lang: en
+  stars: 37841
+  summary:
+    en: 'Researches a target company and contact: overview, recent news, likely priorities and ICP fit, cross-referenced with CRM records.'
+    sk: 'Preskúma cieľovú firmu a kontakt: prehľad, nedávne správy, pravdepodobné priority a zhodu s ICP, s porovnaním so záznamami v CRM.'
+- id: alirezarezvani-saas-metrics-coach
+  name: saas-metrics-coach
+  author: alirezarezvani
+  license: MIT
+  repo: https://github.com/alirezarezvani/claude-skills
+  path: finance/skills/saas-metrics-coach
+  branch: main
+  category: business
+  tags:
+  - saas
+  - metrics
+  - unit-economics
+  lang: en
+  stars: 31152
+  summary:
+    en: Computes SaaS metrics such as ARR, MRR, churn, LTV, CAC and NRR, plus quick ratio and unit economics from your revenue and customer numbers.
+    sk: Počíta metriky SaaS ako ARR, MRR, churn, LTV, CAC a NRR a navyše quick ratio a jednotkovú ekonomiku z tvojich tržieb a počtu zákazníkov.
+- id: alirezarezvani-revenue-operations
+  name: revenue-operations
+  author: alirezarezvani
+  license: MIT
+  repo: https://github.com/alirezarezvani/claude-skills
+  path: business-growth/skills/revenue-operations
+  branch: main
+  category: business
+  tags:
+  - sales
+  - pipeline
+  - forecast
+  lang: en
+  stars: 31152
+  summary:
+    en: 'Checks sales pipeline and forecast health: pipeline coverage, forecast accuracy, magic number and CAC payback.'
+    sk: 'Kontroluje zdravie predajného pipeline a prognóz: pokrytie pipeline, presnosť prognózy, magic number a návratnosť CAC.'
+- id: alirezarezvani-customer-success-manager
+  name: customer-success-manager
+  author: alirezarezvani
+  license: MIT
+  repo: https://github.com/alirezarezvani/claude-skills
+  path: business-growth/skills/customer-success-manager
+  branch: main
+  category: business
+  tags:
+  - customer-success
+  - churn
+  - health-score
+  lang: en
+  stars: 31152
+  summary:
+    en: Reviews customer accounts for health, churn risk and expansion opportunity with scoring scripts.
+    sk: Posudzuje zdravie zákazníckych účtov, riziko odchodu a príležitosti na rozšírenie pomocou skórovacích skriptov.
+- id: coreyhaines31-seo-audit
+  name: seo-audit
+  author: Corey Haines
+  license: MIT
+  repo: https://github.com/coreyhaines31/marketingskills
+  path: skills/seo-audit
+  branch: main
+  category: marketing
+  tags:
+  - seo
+  - audit
+  - technical-seo
+  lang: en
+  stars: 65622
+  summary:
+    en: 'Audits and diagnoses SEO: technical issues, indexing, on-page and titles, Core Web Vitals and why traffic dropped or a page won''t rank.'
+    sk: 'Auditovanie a diagnostika SEO: technické problémy, indexácia, on-page a titulky, Core Web Vitals a dôvody poklesu návštevnosti alebo zlého umiestnenia stránky.'
+- id: coreyhaines31-cold-email
+  name: cold-email
+  author: Corey Haines
+  license: MIT
+  repo: https://github.com/coreyhaines31/marketingskills
+  path: skills/cold-email
+  branch: main
+  category: marketing
+  tags:
+  - cold-email
+  - outbound
+  - b2b
+  lang: en
+  stars: 65622
+  summary:
+    en: 'Writes and runs B2B cold outbound: emails, follow-ups, sending domains, deliverability, LinkedIn and cadences.'
+    sk: 'Píše a vedie B2B cold outbound: e-maily, nadväzujúce správy, odosielacie domény, doručiteľnosť, LinkedIn a kadencie.'
+- id: coreyhaines31-pricing
+  name: pricing
+  author: Corey Haines
+  license: MIT
+  repo: https://github.com/coreyhaines31/marketingskills
+  path: skills/pricing
+  branch: main
+  category: marketing
+  tags:
+  - pricing
+  - packaging
+  - saas
+  lang: en
+  stars: 65622
+  summary:
+    en: 'Helps set pricing and packaging: tiers, value metrics, per-seat vs usage, freemium and trials, willingness to pay and pricing pages.'
+    sk: 'Pomáha nastaviť ceny a balíčky: úrovne, hodnotové metriky, cena za používateľa či využitie, freemium a skúšobné verzie, ochotu platiť a cenové stránky.'
+- id: coreyhaines31-launch
+  name: launch
+  author: Corey Haines
+  license: MIT
+  repo: https://github.com/coreyhaines31/marketingskills
+  path: skills/launch
+  branch: main
+  category: marketing
+  tags:
+  - launch
+  - go-to-market
+  - product-hunt
+  lang: en
+  stars: 65622
+  summary:
+    en: 'Plans product or feature launches: Product Hunt, beta and early access, waitlists, go-to-market, launch checklists and release notes.'
+    sk: 'Plánuje uvedenie produktu alebo funkcie: Product Hunt, beta a predčasný prístup, čakacie listiny, go-to-market, kontrolné zoznamy a poznámky k vydaniu.'
+- id: coreyhaines31-ai-seo
+  name: ai-seo
+  author: Corey Haines
+  license: MIT
+  repo: https://github.com/coreyhaines31/marketingskills
+  path: skills/ai-seo
+  branch: main
+  category: marketing
+  tags:
+  - aeo
+  - geo
+  - ai-visibility
+  lang: en
+  stars: 65622
+  summary:
+    en: 'Gets content cited and recommended in AI answers such as ChatGPT, Perplexity and AI Overviews: AEO, GEO and AI visibility.'
+    sk: 'Pomáha, aby bol obsah citovaný a odporúčaný v odpovediach AI ako ChatGPT, Perplexity a AI Overviews: AEO, GEO a viditeľnosť v AI.'
+- id: jeffli1993-seo-audit
+  name: seo-audit
+  author: JeffLi1993
+  license: MIT
+  repo: https://github.com/JeffLi1993/seo-audit-skill
+  path: seo-audit
+  branch: main
+  category: marketing
+  tags:
+  - seo
+  - audit
+  - single-page
+  lang: en
+  stars: 797
+  summary:
+    en: Quick, lightweight SEO audits of a single page, suited to beginners, with clear findings and fixes.
+    sk: Rýchle a nenáročné SEO audity jednej stránky vhodné pre začiatočníkov s jasnými zisteniami a opravami.
+- id: anthropics-campaign-plan
+  name: campaign-plan
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/knowledge-work-plugins
+  path: marketing/skills/campaign-plan
+  branch: main
+  category: marketing
+  tags:
+  - campaigns
+  - content-calendar
+  - planning
+  lang: en
+  stars: 37841
+  summary:
+    en: Generates a full campaign brief with objectives, audience, messaging, channel strategy, content calendar and success metrics.
+    sk: Vytvorí kompletný brief kampane s cieľmi, publikom, posolstvom, stratégiou kanálov, obsahovým kalendárom a metrikami úspechu.
+- id: anthropics-brand-review
+  name: brand-review
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/knowledge-work-plugins
+  path: marketing/skills/brand-review
+  branch: main
+  category: marketing
+  tags:
+  - brand
+  - voice
+  - review
+  lang: en
+  stars: 37841
+  summary:
+    en: Reviews content against your brand voice, style guide and messaging pillars, flagging deviations by severity with before/after fixes.
+    sk: Kontroluje obsah voči hlasu značky, štýlovému sprievodcovi a pilierom posolstva, označí odchýlky podľa závažnosti a navrhne opravy pred/po.
+- id: anthropics-review-contract
+  name: review-contract
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/knowledge-work-plugins
+  path: legal/skills/review-contract
+  branch: main
+  category: legal
+  tags:
+  - contracts
+  - redlines
+  - negotiation
+  lang: en
+  stars: 37841
+  summary:
+    en: Reviews a contract against your negotiation playbook, flags deviations, generates redlines and gives business impact analysis.
+    sk: Posúdi zmluvu voči tvojmu vyjednávaciemu playbooku, označí odchýlky, vytvorí redliny a pridá analýzu obchodného dopadu.
+- id: anthropics-triage-nda
+  name: triage-nda
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/knowledge-work-plugins
+  path: legal/skills/triage-nda
+  branch: main
+  category: legal
+  tags:
+  - nda
+  - triage
+  - contracts
+  lang: en
+  stars: 37841
+  summary:
+    en: Triages an incoming NDA as GREEN, YELLOW or RED, screening for non-solicits, non-competes and missing carveouts.
+    sk: Roztriedi prichádzajúce NDA ako ZELENÉ, ŽLTÉ alebo ČERVENÉ a skontroluje zákazy lákania zamestnancov, zákazy konkurencie a chýbajúce výnimky.
+- id: anthropics-compliance-check
+  name: compliance-check
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/knowledge-work-plugins
+  path: legal/skills/compliance-check
+  branch: main
+  category: legal
+  tags:
+  - compliance
+  - regulation
+  - risk
+  lang: en
+  stars: 37841
+  summary:
+    en: Runs a compliance check on a proposed action or feature, surfacing applicable regulations, required approvals and risk areas.
+    sk: Vykoná kontrolu súladu navrhovanej akcie alebo funkcie a ukáže uplatniteľné predpisy, potrebné schválenia a rizikové oblasti.
+- id: anthropics-legal-risk-assessment
+  name: legal-risk-assessment
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/knowledge-work-plugins
+  path: legal/skills/legal-risk-assessment
+  branch: main
+  category: legal
+  tags:
+  - risk
+  - severity
+  - escalation
+  lang: en
+  stars: 37841
+  summary:
+    en: Classifies legal risks with a severity-by-likelihood framework and escalation criteria for senior or outside counsel.
+    sk: Klasifikuje právne riziká pomocou rámca závažnosť krát pravdepodobnosť s kritériami eskalácie na senior alebo externého právnika.
+- id: alirezarezvani-contract-and-proposal-writer
+  name: contract-and-proposal-writer
+  author: alirezarezvani
+  license: MIT
+  repo: https://github.com/alirezarezvani/claude-skills
+  path: business-growth/skills/contract-and-proposal-writer
+  branch: main
+  category: legal
+  tags:
+  - contracts
+  - nda
+  - sow
+  lang: en
+  stars: 31152
+  summary:
+    en: Drafts freelance contracts, proposals, SOWs, NDAs and MSAs for US, EU, UK or DACH jurisdictions as structured Markdown. Not legal advice.
+    sk: Navrhuje zmluvy pre freelancerov, ponuky, SOW, NDA a MSA pre jurisdikcie USA, EÚ, UK alebo DACH ako štruktúrovaný Markdown. Nejde o právne poradenstvo.
+- id: anthropics-icd10-cm-skill
+  name: icd10-cm-skill
+  author: Anthropic
+  license: see repo
+  repo: https://github.com/anthropics/healthcare
+  path: plugins/healthcare/skills/icd10-cm
+  branch: main
+  category: health
+  tags:
+  - icd-10
+  - medical-coding
+  - claims
+  lang: en
+  stars: 474
+  summary:
+    en: Extracts billable ICD-10-CM diagnosis codes from a clinical note the way a professional coder builds the claim.
+    sk: Extrahuje fakturovateľné diagnostické kódy ICD-10-CM z klinickej poznámky tak, ako ich zostavuje profesionálny kódovač pre nárok.
+- id: anthropics-prior-auth-review-skill
+  name: prior-auth-review-skill
+  author: Anthropic
+  license: see repo
+  repo: https://github.com/anthropics/healthcare
+  path: plugins/healthcare/skills/prior-auth
+  branch: main
+  category: health
+  tags:
+  - prior-authorization
+  - payer
+  - medical-necessity
+  lang: en
+  stars: 474
+  summary:
+    en: Automates payer review of prior authorization requests, assessing medical necessity and generating a decision.
+    sk: Automatizuje posúdenie žiadostí o vopred schválenú starostlivosť platiteľom, hodnotí lekársku nevyhnutnosť a vytvorí rozhodnutie.
+- id: anthropics-fhir-developer-skill
+  name: fhir-developer-skill
+  author: Anthropic
+  license: see repo
+  repo: https://github.com/anthropics/healthcare
+  path: plugins/healthcare/skills/fhir-developer
+  branch: main
+  category: health
+  tags:
+  - fhir
+  - api
+  - healthcare-it
+  lang: en
+  stars: 474
+  summary:
+    en: Guide for building FHIR REST endpoints such as Patient, Observation, Encounter, Condition and MedicationRequest.
+    sk: Sprievodca tvorbou FHIR REST endpointov ako Patient, Observation, Encounter, Condition a MedicationRequest.
+- id: anthropics-clinical-trial-protocol-skill
+  name: clinical-trial-protocol-skill
+  author: Anthropic
+  license: see repo
+  repo: https://github.com/anthropics/healthcare
+  path: plugins/healthcare/skills/clinical-trial-protocol
+  branch: main
+  category: health
+  tags:
+  - clinical-trials
+  - protocols
+  - devices
+  lang: en
+  stars: 474
+  summary:
+    en: Generates clinical trial protocols for medical devices or drugs, researching similar trials to inform study design.
+    sk: Vytvára protokoly klinických skúšaní pre zdravotnícke pomôcky alebo lieky a skúma podobné štúdie ako podklad pre návrh štúdie.
+- id: othmanadi-planning-with-files
+  name: planning-with-files
+  author: OthmanAdi
+  license: MIT
+  repo: https://github.com/OthmanAdi/planning-with-files
+  path: skills/planning-with-files
+  branch: master
+  category: productivity
+  tags:
+  - planning
+  - memory
+  - long-running
+  lang: en
+  stars: 28474
+  summary:
+    en: Persistent file-based planning for multi-step agent work, keeping task_plan.md, findings.md and progress.md on disk with recovery after interruptions.
+    sk: Trvalé plánovanie založené na súboroch pre viackrokovú prácu agenta, ktoré drží task_plan.md, findings.md a progress.md na disku a umožňuje obnovu po prerušení.
+- id: ayghri-i-have-adhd
+  name: i-have-adhd
+  author: ayghri
+  license: MIT
+  repo: https://github.com/ayghri/i-have-adhd
+  path: skills/i-have-adhd
+  branch: main
+  category: productivity
+  tags:
+  - adhd
+  - accessibility
+  - output-style
+  lang: en
+  stars: 65960
+  summary:
+    en: 'Shapes output for readers with ADHD: leads with the next action, numbers steps, restates state, suppresses tangents and gives time estimates.'
+    sk: 'Upraví výstup pre čitateľov s ADHD: začne ďalším krokom, číslovaním krokov, pripomína stav, potláča odbočky a uvádza časové odhady.'
+- id: kepano-obsidian-markdown
+  name: obsidian-markdown
+  author: kepano
+  license: MIT
+  repo: https://github.com/kepano/obsidian-skills
+  path: plugins/obsidian/skills/obsidian-markdown
+  branch: main
+  category: productivity
+  tags:
+  - obsidian
+  - notes
+  - markdown
+  lang: en
+  stars: 57882
+  summary:
+    en: Creates and edits Obsidian Flavored Markdown with wikilinks, embeds, callouts and properties.
+    sk: Vytvára a upravuje Obsidian Flavored Markdown s wikilinkami, vložením, callout boxmi a vlastnosťami.
+- id: kepano-obsidian-cli
+  name: obsidian-cli
+  author: kepano
+  license: MIT
+  repo: https://github.com/kepano/obsidian-skills
+  path: plugins/obsidian/skills/obsidian-cli
+  branch: main
+  category: productivity
+  tags:
+  - obsidian
+  - cli
+  - vault
+  lang: en
+  stars: 57882
+  summary:
+    en: Uses the Obsidian CLI to read, create, search and manage notes, tasks and properties, and to develop plugins and themes.
+    sk: Používa Obsidian CLI na čítanie, vytváranie, vyhľadávanie a správu poznámok, úloh a vlastností a na vývoj pluginov a tém.
+- id: anthropics-task-management
+  name: task-management
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/knowledge-work-plugins
+  path: productivity/skills/task-management
+  branch: main
+  category: productivity
+  tags:
+  - tasks
+  - todo
+  - tasks-md
+  lang: en
+  stars: 37841
+  summary:
+    en: Simple task management using a shared TASKS.md file for adding, completing and tracking commitments.
+    sk: Jednoduchá správa úloh pomocou zdieľaného súboru TASKS.md na pridávanie, dokončovanie a sledovanie záväzkov.
+- id: anthropics-memory-management
+  name: memory-management
+  author: Anthropic
+  license: Apache-2.0
+  repo: https://github.com/anthropics/knowledge-work-plugins
+  path: productivity/skills/memory-management
+  branch: main
+  category: productivity
+  tags:
+  - memory
+  - claude-md
+  - workplace
+  lang: en
+  stars: 37841
+  summary:
+    en: Two-tier memory system with CLAUDE.md as working memory and a memory directory as knowledge base, decoding shorthand and internal language.
+    sk: Dvojúrovňový pamäťový systém s CLAUDE.md ako pracovnou pamäťou a adresárom memory ako znalostnou bázou, ktorý dekóduje skratky a interný žargón.
+collections:
+- id: day-trader-skill
+  name: day-trader-skill
+  url: https://github.com/Jakeschincariol/day-trader-skill
+  summary:
+    en: Eleven chained day-trading skills from scanner to broker with risk checks, paper trading by default.
+    sk: Jedenásť prepojených skillov pre day trading od skeneru po brokera s kontrolou rizika, predvolene papierový účet.
+- id: claude-trading-skills
+  name: claude-trading-skills
+  url: https://github.com/tradermonty/claude-trading-skills
+  summary:
+    en: 'Large library of trading and investing skills: screeners, market analysis, sizing, backtesting and journaling.'
+    sk: 'Veľká knižnica skillov pre trading a investovanie: screenery, analýza trhu, veľkosť pozícií, backtesting a denník.'
+- id: anthropics-financial-services
+  name: financial-services
+  url: https://github.com/anthropics/financial-services
+  summary:
+    en: 'Anthropic''s financial services plugins: financial analysis, equity research, investment banking, private equity and fund admin.'
+    sk: 'Pluginy Anthropicu pre finančné služby: finančná analýza, akciový výskum, investičné bankovníctvo, private equity a správa fondov.'
+- id: knowledge-work-plugins
+  name: knowledge-work-plugins
+  url: https://github.com/anthropics/knowledge-work-plugins
+  summary:
+    en: Anthropic's role-based plugins for finance, legal, marketing, sales, productivity, HR and small business.
+    sk: Pluginy Anthropicu podľa rolí pre financie, právo, marketing, predaj, produktivitu, HR a malé podnikanie.
+- id: marketingskills
+  name: marketingskills
+  url: https://github.com/coreyhaines31/marketingskills
+  summary:
+    en: 'Marketing skills for agents: CRO, copywriting, SEO, analytics, pricing, launches and growth.'
+    sk: 'Marketingové skilly pre agentov: CRO, copywriting, SEO, analytika, ceny, uvedenia a rast.'
+- id: alirezarezvani-claude-skills
+  name: alirezarezvani/claude-skills
+  url: https://github.com/alirezarezvani/claude-skills
+  summary:
+    en: Hundreds of skills across engineering, marketing, finance, business growth and productivity.
+    sk: Stovky skillov pre inžiniering, marketing, financie, rast podnikania a produktivitu.
+- id: anthropics-healthcare
+  name: healthcare
+  url: https://github.com/anthropics/healthcare
+  summary:
+    en: 'Anthropic''s healthcare plugin: FHIR, ICD-10 coding, prior authorization and clinical trial protocols.'
+    sk: 'Zdravotnícky plugin Anthropicu: FHIR, kódovanie ICD-10, vopred schválená starostlivosť a protokoly klinických skúšaní.'
+- id: obsidian-skills
+  name: obsidian-skills
+  url: https://github.com/kepano/obsidian-skills
+  summary:
+    en: 'Skills for working with Obsidian vaults: Markdown, Bases, Canvas and the CLI.'
+    sk: 'Skilly na prácu s Obsidian trezormi: Markdown, Bases, Canvas a CLI.'

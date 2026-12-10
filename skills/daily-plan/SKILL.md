@@ -1,46 +1,46 @@
 ---
-name: denny-plan
-description: Denný plán a úlohy v jednoduchých Markdown súboroch (~/Poznámky/denne/RRRR-MM-DD.md + ~/Poznámky/ulohy.md). Ráno zostaví plán dňa (prenesie nedokončené úlohy, termíny, úlohy do školy), počas dňa pridáva a odškrtáva úlohy, večer urobí krátke zhrnutie a ukáže, čo sa blíži. Použi, keď používateľ napíše „čo mám dnes“, „plán na dnes“, „ranný prehľad“, „pridaj úlohu“, „pripomeň mi“, „mám do piatku…“, „hotovo s…“, „čo sa blíži“, „zhrň mi deň“, „týždenný prehľad“, alebo len hodí úlohu či termín do chatu.
+name: daily-plan
+description: Manage a daily plan and tasks in plain Markdown files (~/Notes/daily/YYYY-MM-DD.md and ~/Notes/tasks.md, configurable with NOTES_DIR). Build a morning plan with unfinished tasks and deadlines, track tasks during the day, and write a short evening summary or weekly review. Use when the user asks what they have today, for a daily plan or morning overview, to add or be reminded about a task, mentions a deadline, says something is done, asks what is coming up, requests a daily or weekly summary, or simply shares a task or deadline.
 ---
 
-# Denný plán
+# Daily plan
 
-Jednoduchý systém v čistom Markdowne, ktorý sa dá čítať aj bez Claude (v nvim, na mobile cez sync). Komunikuj po slovensky a stručne. Dátumy počítaj zo `date`, nehádaj.
+A simple plain-Markdown system that is readable without an assistant, including in an editor or synced on a phone. Be concise. Calculate dates with `date`; do not guess.
 
-## Súbory
+## Files
 
-- `~/Poznámky/ulohy.md`: všetky otvorené úlohy. Formát riadku:
-  `- [ ] Text úlohy 📅 2026-11-20 #skola #matematika`
-  (`📅` = termín, voliteľný; hotové úlohy: `- [x] … ✅ 2026-11-14`). Ak súbor neexistuje, vytvor ho s nadpismi `## Termíny`, `## Bez termínu` a `## Hotové`.
-- `~/Poznámky/denne/RRRR-MM-DD.md`: plán a záznam daného dňa.
+- `${NOTES_DIR:-~/Notes}/tasks.md`: all open tasks. Each task is a line:
+  `- [ ] Task text 📅 2026-11-20 #school #project`
+  (`📅` marks an optional deadline; completed tasks use `- [x] … ✅ 2026-11-14`). If the file does not exist, create it with `## Deadlines`, `## No deadline`, and `## Done`.
+- `${NOTES_DIR:-~/Notes}/daily/YYYY-MM-DD.md`: the plan and record for that day.
 
-Úlohy upravuj cez Edit (odškrtnutie, pridanie riadku) a nikdy neprepisuj celý súbor naslepo, lebo používateľ ho môže upravovať aj ručne.
+Edit tasks in place (check them off or add a line). Never blindly overwrite the whole file, since the user may also edit it manually.
 
-## Ráno: „čo mám dnes“
+## Morning: “What do I have today?”
 
-Vytvor (alebo otvor) dnešný denný súbor:
+Create or open today's daily file:
 
 ```markdown
-# Piatok 13. 11. 2026
+# Friday, November 13, 2026
 
-## Dnes
-- [ ] … (úlohy s termínom dnes/zajtra a po termíne, najprv tie najdôležitejšie)
+## Today
+- [ ] … (tasks due today or tomorrow, and overdue tasks, with the most important first)
 
-## Blíži sa (7 dní)
-- 2026-11-18 Písomka z matematiky #skola
+## Coming up
+- 2026-11-18 Math test #school
 
-## Poznámky
+## Notes
 ```
 
-Úlohy po termíne vyznač ⚠️. Ak sú k dispozícii, pripoj aj nepushnutú prácu (skill `stav-projektov`, len počet) a dôležité systémové veci (napr. 140+ aktualizácií). Nech je to max 1 obrazovka. Používateľovi odpovedz len stručným zhrnutím, nie celým súborom.
+Mark overdue tasks with ⚠️. If available, include unpushed work (from the `repo-status` skill, count only) and important system tasks. Keep it to one screen. Reply with a brief summary, not the entire file.
 
-## Počas dňa
+## During the day
 
-- „pridaj…“ / „mám do piatku…“: preveď relatívny termín na dátum (`date -d 'next friday' +%F`), urči tag (#skola, #projekt, #osobne) a pridaj riadok do `ulohy.md` pod správny nadpis. Potvrď jedným riadkom.
-- „hotovo s…“: nájdi úlohu podľa podobnosti a odškrtni ju aj s dátumom. Ak nájdeš viac kandidátov, opýtaj sa.
-- Myšlienky a poznámky zapisuj do `## Poznámky` v dnešnom súbore.
-- Pripomenutie na konkrétny čas: `systemd-run --user --on-calendar='2026-11-13 18:00' notify-send 'Pripomienka' '<text>'`, potvrď čas a vypíš, ako sa dá zrušiť (`systemctl --user list-timers`).
+- For “add…” or “I need this by Friday…”, convert relative deadlines to dates (for example, `date -d 'next friday' +%F`), choose a tag (`#school`, `#project`, or `#personal`), and add the task under the right heading in `tasks.md`. Confirm in one line.
+- For “I finished…”, find the closest matching task and check it off with the completion date. If there are multiple likely matches, ask which one.
+- Record ideas and notes under `## Notes` in today's file.
+- For a reminder at a specific time, use `systemd-run --user --on-calendar='2026-11-13 18:00' notify-send 'Reminder' '<text>'`. Confirm the time and explain that it can be cancelled with `systemctl --user list-timers`.
 
-## Večer / týždeň
+## Evening and weekly review
 
-„Zhrň deň“: čo sa stihlo, čo sa presúva na zajtra (bez obviňovania) a 1 riadok o tom, čo je zajtra najdôležitejšie. Zhrnutie pripíš do denného súboru. „Týždenný prehľad“: hotové úlohy za 7 dní podľa tagov a termíny na budúci týždeň.
+For “summarize the day”, note what was completed, what moves to tomorrow (without blame), and the single most important thing for tomorrow. Add the summary to the daily file. For a weekly review, summarize tasks completed in the last seven days by tag and list deadlines for the coming week.

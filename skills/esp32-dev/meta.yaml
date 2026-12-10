@@ -1,0 +1,7 @@
+category: hardware
+tags: [esp32, esp-idf, arduino-esp32, platformio, micropython, wifi, ble]
+requires: [esp-idf, platformio, mpremote]
+origin: new
+summary:
+  en: ESP32, S3, C3 and C6 development with ESP-IDF, Arduino-ESP32, PlatformIO or MicroPython. Covers flashing and bootloader mode, partitions, menuconfig, Wi-Fi and BLE gotchas, deep sleep, decoding panics and keeping credentials out of git.
+  sk: Vývoj pre ESP32, S3, C3 a C6 cez ESP-IDF, Arduino-ESP32, PlatformIO alebo MicroPython. Pokrýva flashovanie a bootloader režim, partície, menuconfig, úskalia Wi-Fi a BLE, deep sleep, dekódovanie panikov a držanie hesiel mimo gitu.

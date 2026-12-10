@@ -1,0 +1,7 @@
+category: hardware
+tags: [fpga, verilog, systemverilog, yosys, nextpnr, verilator, iverilog, cocotb]
+requires: [yosys, nextpnr, iverilog, verilator, openfpgaloader]
+origin: new
+summary:
+  en: Open-source FPGA workflow. Lints Verilog with Verilator, simulates self-checking testbenches with Icarus and GTKWave, synthesizes with Yosys, places and routes with nextpnr and programs boards with openFPGALoader. Vendor tools in batch mode as an alternative.
+  sk: Open-source FPGA workflow. Lintuje Verilog cez Verilator, simuluje samokontrolné testbenche v Icarus a GTKWave, syntetizuje cez Yosys, place and route robí nextpnr a dosky programuje openFPGALoader. Nástroje výrobcov v batch režime ako alternatíva.

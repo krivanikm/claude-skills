@@ -1,0 +1,7 @@
+category: linux
+tags: [linux, arch, disk, cleanup, maintenance]
+requires: [pacman-contrib]
+origin: original
+summary:
+  en: Frees disk space by risk level. Runs a read-only analysis, proposes safe, check-first and careful items, moves user files to ~/TO-DELETE instead of deleting them and writes a final report.
+  sk: Uvoľňuje miesto na disku podľa rizika. Spraví analýzu len na čítanie, navrhne bezpečné, kontrolované a opatrné položky, používateľské súbory presúva do ~/TO-DELETE namiesto mazania a napíše záverečnú správu.
