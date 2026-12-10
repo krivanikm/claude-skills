@@ -1,0 +1,1437 @@
+skills:
+- id: vercel-labs-vercel-react-best-practices
+  name: vercel-react-best-practices
+  author: Vercel
+  license: see repo
+  repo: https://github.com/vercel-labs/agent-skills
+  path: skills/react-best-practices
+  branch: main
+  category: web-dev
+  tags:
+  - react
+  - nextjs
+  - performance
+  lang: en
+  stars: 35773
+  summary:
+    en: React and Next.js performance guidelines from Vercel Engineering for writing, reviewing and refactoring components, data fetching and bundles.
+    sk: Pravidlá výkonu pre React a Next.js od Vercel Engineering pri písaní, kontrole a refaktoringu komponentov, načítavania dát a bundlov.
+- id: vercel-labs-deploy-to-vercel
+  name: deploy-to-vercel
+  author: Vercel
+  license: see repo
+  repo: https://github.com/vercel-labs/agent-skills
+  path: skills/deploy-to-vercel
+  branch: main
+  category: web-dev
+  tags:
+  - vercel
+  - deploy
+  - hosting
+  lang: en
+  stars: 35773
+  summary:
+    en: Deploys applications and websites to Vercel, including preview deployments, when you ask to push something live.
+    sk: Nasadí aplikácie a weby na Vercel vrátane preview nasadení, keď chcete niečo zverejniť.
+- id: vercel-labs-vercel-composition-patterns
+  name: vercel-composition-patterns
+  author: Vercel
+  license: see repo
+  repo: https://github.com/vercel-labs/agent-skills
+  path: skills/composition-patterns
+  branch: main
+  category: web-dev
+  tags:
+  - react
+  - components
+  - patterns
+  lang: en
+  stars: 35773
+  summary:
+    en: 'React composition patterns that scale: compound components, render props and context providers instead of boolean prop sprawl.'
+    sk: 'Škálovateľné kompozičné vzory pre React: compound komponenty, render props a context providery namiesto množstva boolean props.'
+- id: cloudflare-workers-best-practices
+  name: workers-best-practices
+  author: Cloudflare
+  license: Apache-2.0
+  repo: https://github.com/cloudflare/skills
+  path: skills/workers-best-practices
+  branch: main
+  category: web-dev
+  tags:
+  - cloudflare
+  - workers
+  - edge
+  lang: en
+  stars: 3651
+  summary:
+    en: Official Cloudflare best practices for writing, reviewing and configuring production Workers.
+    sk: Oficiálne odporúčané postupy Cloudflare pre písanie, kontrolu a konfiguráciu produkčných Workers.
+- id: cloudflare-nextjs-on-cloudflare
+  name: nextjs-on-cloudflare
+  author: Cloudflare
+  license: Apache-2.0
+  repo: https://github.com/cloudflare/skills
+  path: skills/nextjs-on-cloudflare
+  branch: main
+  category: web-dev
+  tags:
+  - nextjs
+  - cloudflare
+  - vinext
+  lang: en
+  stars: 3651
+  summary:
+    en: Builds, migrates and deploys Next.js apps on Cloudflare Workers with vinext, and helps choose between vinext and OpenNext.
+    sk: Vytvára, migruje a nasadzuje Next.js aplikácie na Cloudflare Workers cez vinext a pomáha vybrať medzi vinext a OpenNext.
+- id: cloudflare-web-perf
+  name: web-perf
+  author: Cloudflare
+  license: Apache-2.0
+  repo: https://github.com/cloudflare/skills
+  path: skills/web-perf
+  branch: main
+  category: web-dev
+  tags:
+  - performance
+  - lighthouse
+  - web-vitals
+  lang: en
+  stars: 3651
+  summary:
+    en: Audits and optimizes website loading and interaction performance, Core Web Vitals and Lighthouse scores.
+    sk: Audituje a optimalizuje rýchlosť načítania a interakcie webu, Core Web Vitals a skóre Lighthouse.
+- id: supabase-supabase
+  name: supabase
+  author: Supabase
+  license: MIT
+  repo: https://github.com/supabase/agent-skills
+  path: skills/supabase
+  branch: main
+  category: web-dev
+  tags:
+  - supabase
+  - auth
+  - backend
+  lang: en
+  stars: 3226
+  summary:
+    en: 'Official skill for any Supabase task: Database, Auth, Edge Functions, Realtime, Storage and client libraries such as supabase-js and @supabase/ssr.'
+    sk: 'Oficiálny skill pre akúkoľvek prácu so Supabase: databáza, Auth, Edge Functions, Realtime, Storage a klientske knižnice ako supabase-js a @supabase/ssr.'
+- id: stripe-stripe-best-practices
+  name: stripe-best-practices
+  author: Stripe
+  license: MIT
+  repo: https://github.com/stripe/ai
+  path: providers/claude/plugin/skills/stripe-best-practices
+  branch: main
+  category: web-dev
+  tags:
+  - stripe
+  - payments
+  - billing
+  lang: en
+  stars: 2128
+  summary:
+    en: 'Guides Stripe integration decisions: Checkout Sessions vs PaymentIntents, Connect setup, billing and subscriptions, and test environments.'
+    sk: 'Radí pri rozhodnutiach o integrácii Stripe: Checkout Sessions vs PaymentIntents, nastavenie Connect, fakturácia, predplatné a testovacie prostredia.'
+- id: jeffallan-nextjs-developer
+  name: nextjs-developer
+  author: Jeffallan
+  license: MIT
+  repo: https://github.com/Jeffallan/claude-skills
+  path: plugin/skills/nextjs-developer
+  branch: main
+  category: web-dev
+  tags:
+  - nextjs
+  - app-router
+  - ssr
+  lang: en
+  stars: 12656
+  summary:
+    en: Builds Next.js 15+ apps with App Router, server components and actions, route handlers, middleware, streaming SSR and metadata.
+    sk: Vytvára aplikácie v Next.js 15+ s App Routerom, server komponentmi a akciami, route handlermi, middleware, streamovaným SSR a metadátami.
+- id: jeffallan-vue-expert
+  name: vue-expert
+  author: Jeffallan
+  license: MIT
+  repo: https://github.com/Jeffallan/claude-skills
+  path: plugin/skills/vue-expert
+  branch: main
+  category: web-dev
+  tags:
+  - vue
+  - pinia
+  - vite
+  lang: en
+  stars: 12656
+  summary:
+    en: Builds Vue 3 components with the Composition API, Pinia stores, composables, PWA features and optimized Vite builds.
+    sk: Vytvára komponenty vo Vue 3 s Composition API, Pinia store, composables, PWA funkciami a optimalizovanými Vite buildmi.
+- id: jeffallan-react-expert
+  name: react-expert
+  author: Jeffallan
+  license: MIT
+  repo: https://github.com/Jeffallan/claude-skills
+  path: plugin/skills/react-expert
+  branch: main
+  category: web-dev
+  tags:
+  - react
+  - hooks
+  - state
+  lang: en
+  stars: 12656
+  summary:
+    en: 'Builds React 18+ apps: components, custom hooks, state management, Server Components, Suspense and migrating class components.'
+    sk: 'Vytvára aplikácie v Reacte 18+: komponenty, vlastné hooky, správu stavu, Server Components, Suspense a migráciu triednych komponentov.'
+- id: vercel-labs-vercel-react-native-skills
+  name: vercel-react-native-skills
+  author: Vercel
+  license: see repo
+  repo: https://github.com/vercel-labs/agent-skills
+  path: skills/react-native-skills
+  branch: main
+  category: mobile
+  tags:
+  - react-native
+  - expo
+  - performance
+  lang: en
+  stars: 35773
+  summary:
+    en: 'React Native and Expo best practices for performant mobile apps: list performance, animations and native modules.'
+    sk: 'Osvedčené postupy pre React Native a Expo pre výkonné mobilné aplikácie: výkon zoznamov, animácie a natívne moduly.'
+- id: expo-expo-router
+  name: expo-router
+  author: Expo
+  license: MIT
+  repo: https://github.com/expo/skills
+  path: plugins/expo/skills/expo-router
+  branch: main
+  category: mobile
+  tags:
+  - expo
+  - navigation
+  - react-native
+  lang: en
+  stars: 4384
+  summary:
+    en: 'Official Expo Router guide: file-based routes, dynamic routes, native stacks and tabs, modals, form sheets and headers.'
+    sk: 'Oficiálny sprievodca Expo Router: file-based routy, dynamické routy, natívne stacky a taby, modály, form sheets a hlavičky.'
+- id: expo-eas-update
+  name: eas-update
+  author: Expo
+  license: MIT
+  repo: https://github.com/expo/skills
+  path: plugins/expo/skills/eas-update
+  branch: main
+  category: mobile
+  tags:
+  - expo
+  - eas
+  - ota
+  lang: en
+  stars: 4384
+  summary:
+    en: 'Configures EAS Update for over-the-air JavaScript and asset updates: branches, channels, runtime versions and debugging old builds.'
+    sk: 'Nastaví EAS Update pre OTA aktualizácie JavaScriptu a assetov: vetvy, kanály, runtime verzie a ladenie starých buildov.'
+- id: expo-expo-upgrade
+  name: expo-upgrade
+  author: Expo
+  license: MIT
+  repo: https://github.com/expo/skills
+  path: plugins/expo/skills/expo-upgrade
+  branch: main
+  category: mobile
+  tags:
+  - expo
+  - upgrade
+  - dependencies
+  lang: en
+  stars: 4384
+  summary:
+    en: Guidelines for upgrading Expo SDK versions and fixing the dependency issues that follow.
+    sk: Postup aktualizácie verzií Expo SDK a opravy závislostí, ktoré s tým súvisia.
+- id: flutter-flutter-apply-architecture-best-practices
+  name: flutter-apply-architecture-best-practices
+  author: Flutter
+  license: BSD-3-Clause
+  repo: https://github.com/flutter/skills
+  path: skills/flutter-apply-architecture-best-practices
+  branch: main
+  category: mobile
+  tags:
+  - flutter
+  - architecture
+  - dart
+  lang: en
+  stars: 3242
+  summary:
+    en: Structures a Flutter app with the recommended layered approach (UI, logic, data) for new projects or scalable refactors.
+    sk: Navrhne štruktúru Flutter aplikácie podľa odporúčaného vrstvenia (UI, logika, dáta) pre nové projekty aj škálovateľný refaktoring.
+- id: flutter-flutter-add-widget-test
+  name: flutter-add-widget-test
+  author: Flutter
+  license: BSD-3-Clause
+  repo: https://github.com/flutter/skills
+  path: skills/flutter-add-widget-test
+  branch: main
+  category: mobile
+  tags:
+  - flutter
+  - testing
+  - widgets
+  lang: en
+  stars: 3242
+  summary:
+    en: Writes component-level widget tests with WidgetTester to verify rendering, taps, scrolling and text entry.
+    sk: Píše widgetové testy cez WidgetTester na overenie vykresľovania, klikov, posúvania a zadávania textu.
+- id: android-jetpack-compose-performance
+  name: jetpack-compose-performance
+  author: Android (Google)
+  license: Apache-2.0
+  repo: https://github.com/android/skills
+  path: jetpack-compose/jetpack-compose-performance
+  branch: main
+  category: mobile
+  tags:
+  - android
+  - compose
+  - performance
+  lang: en
+  stars: 10963
+  summary:
+    en: Diagnoses and optimizes Jetpack Compose UI code to cut recomposition overhead, dropped frames and lag.
+    sk: Diagnostikuje a optimalizuje UI kód v Jetpack Compose, aby znížil rekompozície, zahodené snímky a sekanie.
+- id: android-navigation-3
+  name: navigation-3
+  author: Android (Google)
+  license: Apache-2.0
+  repo: https://github.com/android/skills
+  path: navigation/navigation-3
+  branch: main
+  category: mobile
+  tags:
+  - android
+  - navigation
+  - compose
+  lang: en
+  stars: 10963
+  summary:
+    en: Installs and migrates to Jetpack Navigation 3 and implements deep links, multiple backstacks, scenes and conditional navigation.
+    sk: Nainštaluje a migruje na Jetpack Navigation 3 a implementuje deep linky, viac backstackov, scény a podmienenú navigáciu.
+- id: android-migrate-xml-views-to-jetpack-compose
+  name: migrate-xml-views-to-jetpack-compose
+  author: Android (Google)
+  license: Apache-2.0
+  repo: https://github.com/android/skills
+  path: jetpack-compose/migration/migrate-xml-views-to-jetpack-compose
+  branch: main
+  category: mobile
+  tags:
+  - android
+  - compose
+  - migration
+  lang: en
+  stars: 10963
+  summary:
+    en: Structured workflow for migrating an Android XML View to Jetpack Compose, from planning and theming to XML cleanup.
+    sk: Štruktúrovaný postup migrácie Android XML View na Jetpack Compose, od plánovania a témovania po upratanie XML.
+- id: twostraws-swiftui-pro
+  name: swiftui-pro
+  author: twostraws
+  license: MIT
+  repo: https://github.com/twostraws/SwiftUI-Agent-Skill
+  path: swiftui-pro
+  branch: main
+  category: mobile
+  tags:
+  - swiftui
+  - ios
+  - review
+  lang: en
+  stars: 6747
+  summary:
+    en: Reviews SwiftUI code for modern APIs, maintainability and performance when writing or reviewing SwiftUI projects.
+    sk: Kontroluje kód SwiftUI z hľadiska moderných API, udržiavateľnosti a výkonu pri písaní aj review projektov v SwiftUI.
+- id: avdlee-swiftui-expert-skill
+  name: swiftui-expert-skill
+  author: AvdLee
+  license: MIT
+  repo: https://github.com/AvdLee/SwiftUI-Agent-Skill
+  path: skills/swiftui-expert-skill
+  branch: main
+  category: mobile
+  tags:
+  - swiftui
+  - ios
+  - macos
+  lang: en
+  stars: 3963
+  summary:
+    en: 'Helps write, review and refactor SwiftUI for iOS and macOS: state and @Observable data flow, layouts, performance and Liquid Glass.'
+    sk: 'Pomáha písať, kontrolovať a refaktorovať SwiftUI pre iOS a macOS: stav a dátový tok cez @Observable, layouty, výkon a Liquid Glass.'
+- id: avdlee-swift-concurrency
+  name: swift-concurrency
+  author: AvdLee
+  license: MIT
+  repo: https://github.com/AvdLee/Swift-Concurrency-Agent-Skill
+  path: skills/swift-concurrency
+  branch: main
+  category: mobile
+  tags:
+  - swift
+  - concurrency
+  - async-await
+  lang: en
+  stars: 1742
+  summary:
+    en: Diagnoses Swift Concurrency issues, refactors callbacks to async/await and guides Swift 6 migration (actors, Sendable, data races).
+    sk: Diagnostikuje problémy so Swift Concurrency, refaktoruje callbacky na async/await a vedie migráciu na Swift 6 (actory, Sendable, data races).
+- id: dimillian-swiftui-performance-audit
+  name: swiftui-performance-audit
+  author: Dimillian
+  license: MIT
+  repo: https://github.com/Dimillian/Skills
+  path: swiftui-performance-audit
+  branch: main
+  category: mobile
+  tags:
+  - swiftui
+  - performance
+  - instruments
+  lang: en
+  stars: 4055
+  summary:
+    en: 'Audits SwiftUI runtime performance from code and architecture: slow rendering, janky scrolling, excess view updates.'
+    sk: 'Audituje výkon SwiftUI za behu z kódu a architektúry: pomalé vykresľovanie, sekavé posúvanie, zbytočné aktualizácie view.'
+- id: haxqer-godot
+  name: godot
+  author: haxqer
+  license: MIT
+  repo: https://github.com/haxqer/godot-skill
+  path: skill/godot
+  branch: main
+  category: game-dev
+  tags:
+  - godot
+  - gdscript
+  - engine
+  lang: en
+  stars: 260
+  summary:
+    en: 'Builds and fixes Godot 4 games: inspects and edits scenes, resources and shaders headlessly, lints GDScript, runs smoke tests and exports.'
+    sk: 'Vytvára a opravuje hry v Godote 4: kontroluje a upravuje scény, zdroje a shadery bez GUI, lintuje GDScript, spúšťa smoke testy a exportuje.'
+- id: el4cteo-godot-core
+  name: godot-core
+  author: EL4CTEO
+  license: MIT
+  repo: https://github.com/EL4CTEO/godot-skills
+  path: skills/godot-core
+  branch: main
+  category: game-dev
+  tags:
+  - godot
+  - gdscript
+  - csharp
+  lang: en
+  stars: 78
+  summary:
+    en: 'Entry point for Godot 4.7 tasks (GDScript or C#): exact API lookup, headless runs, safe scene editing and routing to specialized skills.'
+    sk: 'Vstupný bod pre úlohy v Godote 4.7 (GDScript alebo C#): presné vyhľadanie API, beh bez GUI, bezpečné úpravy scén a smerovanie na špecializované skilly.'
+- id: el4cteo-godot-architecture
+  name: godot-architecture
+  author: EL4CTEO
+  license: MIT
+  repo: https://github.com/EL4CTEO/godot-skills
+  path: skills/godot-architecture
+  branch: main
+  category: game-dev
+  tags:
+  - godot
+  - architecture
+  - patterns
+  lang: en
+  stars: 78
+  summary:
+    en: 'Structures scalable Godot 4.7 projects: scene composition, autoloads, event bus, custom Resources, state machines and save/load.'
+    sk: 'Navrhuje štruktúru škálovateľných projektov v Godote 4.7: skladanie scén, autoloady, event bus, vlastné Resources, stavové automaty a ukladanie.'
+- id: nice-wolf-studio-unity-foundations
+  name: unity-foundations
+  author: Nice-Wolf-Studio
+  license: MIT
+  repo: https://github.com/Nice-Wolf-Studio/unity-claude-skills
+  path: skills/unity-foundations
+  branch: main
+  category: game-dev
+  tags:
+  - unity
+  - gameobjects
+  - architecture
+  lang: en
+  stars: 41
+  summary:
+    en: 'Unity 6 core concepts: GameObjects, Components, Scenes, Prefabs, ScriptableObjects and project conventions.'
+    sk: 'Základné koncepty Unity 6: GameObjecty, komponenty, scény, prefaby, ScriptableObjects a konvencie projektu.'
+- id: nice-wolf-studio-unity-game-architecture
+  name: unity-game-architecture
+  author: Nice-Wolf-Studio
+  license: MIT
+  repo: https://github.com/Nice-Wolf-Studio/unity-claude-skills
+  path: skills/unity-game-architecture
+  branch: main
+  category: game-dev
+  tags:
+  - unity
+  - architecture
+  - patterns
+  lang: en
+  stars: 41
+  summary:
+    en: 'Decision patterns for Unity architecture: Service Locator vs Singleton vs DI, event bus vs ScriptableObject channels, composition.'
+    sk: 'Rozhodovacie vzory pre architektúru Unity: Service Locator vs Singleton vs DI, event bus vs ScriptableObject kanály, kompozícia.'
+- id: jeffallan-game-developer
+  name: game-developer
+  author: Jeffallan
+  license: MIT
+  repo: https://github.com/Jeffallan/claude-skills
+  path: plugin/skills/game-developer
+  branch: main
+  category: game-dev
+  tags:
+  - unity
+  - unreal
+  - gameplay
+  lang: en
+  stars: 12656
+  summary:
+    en: 'Builds game systems for Unity/Unreal: ECS, physics, multiplayer networking, shaders and frame-rate optimization.'
+    sk: 'Vytvára herné systémy pre Unity/Unreal: ECS, fyziku, sieťový multiplayer, shadery a optimalizáciu snímkovej frekvencie.'
+- id: hashicorp-terraform-style-guide
+  name: terraform-style-guide
+  author: HashiCorp
+  license: MPL-2.0
+  repo: https://github.com/hashicorp/agent-skills
+  path: plugins/terraform/skills/terraform-style-guide
+  branch: main
+  category: devops-cloud
+  tags:
+  - terraform
+  - hcl
+  - style
+  lang: en
+  stars: 956
+  summary:
+    en: Generates Terraform HCL following HashiCorp's official style conventions and best practices.
+    sk: Generuje Terraform HCL podľa oficiálnych štýlových konvencií a odporúčaní HashiCorp.
+- id: hashicorp-terraform-test
+  name: terraform-test
+  author: HashiCorp
+  license: MPL-2.0
+  repo: https://github.com/hashicorp/agent-skills
+  path: plugins/terraform/skills/terraform-test
+  branch: main
+  category: devops-cloud
+  tags:
+  - terraform
+  - testing
+  - iac
+  lang: en
+  stars: 956
+  summary:
+    en: 'Guide to writing and running Terraform tests: .tftest.hcl files, run blocks, assertions and provider mocking.'
+    sk: 'Sprievodca písaním a spúšťaním testov Terraformu: súbory .tftest.hcl, bloky run, asercie a mockovanie providerov.'
+- id: hashicorp-refactor-module
+  name: refactor-module
+  author: HashiCorp
+  license: MPL-2.0
+  repo: https://github.com/hashicorp/agent-skills
+  path: plugins/terraform/skills/refactor-module
+  branch: main
+  category: devops-cloud
+  tags:
+  - terraform
+  - modules
+  - refactor
+  lang: en
+  stars: 956
+  summary:
+    en: Turns monolithic Terraform configurations into reusable modules following HashiCorp's module design principles.
+    sk: Premení monolitické konfigurácie Terraformu na znovupoužiteľné moduly podľa princípov návrhu modulov HashiCorp.
+- id: jeffallan-kubernetes-specialist
+  name: kubernetes-specialist
+  author: Jeffallan
+  license: MIT
+  repo: https://github.com/Jeffallan/claude-skills
+  path: plugin/skills/kubernetes-specialist
+  branch: main
+  category: devops-cloud
+  tags:
+  - kubernetes
+  - helm
+  - manifests
+  lang: en
+  stars: 12656
+  summary:
+    en: Creates Kubernetes manifests, configures pod security and network isolation, debugs pod crashes and right-sizes workloads.
+    sk: Vytvára manifesty Kubernetes, nastavuje zabezpečenie podov a sieťovú izoláciu, ladí pády podov a správne dimenzuje záťaž.
+- id: jeffallan-devops-engineer
+  name: devops-engineer
+  author: Jeffallan
+  license: MIT
+  repo: https://github.com/Jeffallan/claude-skills
+  path: plugin/skills/devops-engineer
+  branch: main
+  category: devops-cloud
+  tags:
+  - docker
+  - ci-cd
+  - terraform
+  lang: en
+  stars: 12656
+  summary:
+    en: Creates Dockerfiles, CI/CD pipelines, Kubernetes manifests and Terraform/Pulumi templates, plus GitOps and runbooks.
+    sk: Vytvára Dockerfiles, CI/CD pipeline, manifesty Kubernetes a šablóny Terraform/Pulumi, vrátane GitOps a runbookov.
+- id: awslabs-deploy
+  name: deploy
+  author: AWS Labs
+  license: Apache-2.0
+  repo: https://github.com/awslabs/agent-plugins
+  path: plugins/deploy-on-aws/skills/deploy
+  branch: main
+  category: devops-cloud
+  tags:
+  - aws
+  - deploy
+  - infrastructure
+  lang: en
+  stars: 964
+  summary:
+    en: Analyzes a codebase and deploys it to the best-fitting AWS services, with architecture suggestions and cost estimates.
+    sk: Analyzuje kódovú základňu a nasadí ju na najvhodnejšie služby AWS, s návrhom architektúry a odhadom nákladov.
+- id: awslabs-aws-lambda
+  name: aws-lambda
+  author: AWS Labs
+  license: Apache-2.0
+  repo: https://github.com/awslabs/agent-plugins
+  path: plugins/aws-serverless/skills/aws-lambda
+  branch: main
+  category: devops-cloud
+  tags:
+  - aws
+  - lambda
+  - serverless
+  lang: en
+  stars: 964
+  summary:
+    en: Designs, builds, deploys, tests and debugs serverless applications with AWS Lambda and event sources.
+    sk: Navrhuje, vytvára, nasadzuje, testuje a ladí serverless aplikácie s AWS Lambda a zdrojmi udalostí.
+- id: microsoft-aks-troubleshooting
+  name: aks-troubleshooting
+  author: Microsoft
+  license: MIT
+  repo: https://github.com/microsoft/skills
+  path: .github/plugins/aks-skills/skills/aks-troubleshooting
+  branch: main
+  category: devops-cloud
+  tags:
+  - azure
+  - kubernetes
+  - troubleshooting
+  lang: en
+  stars: 3330
+  summary:
+    en: 'Read-only, evidence-first debugging of live Azure Kubernetes Service incidents: CrashLoopBackOff, node NotReady, DNS and ingress failures.'
+    sk: 'Evidenciou podložené ladenie živých incidentov v Azure Kubernetes Service iba na čítanie: CrashLoopBackOff, node NotReady, chyby DNS a ingressu.'
+- id: cloudflare-wrangler
+  name: wrangler
+  author: Cloudflare
+  license: Apache-2.0
+  repo: https://github.com/cloudflare/skills
+  path: skills/wrangler
+  branch: main
+  category: devops-cloud
+  tags:
+  - cloudflare
+  - wrangler
+  - cli
+  lang: en
+  stars: 3651
+  summary:
+    en: Runs and troubleshoots Wrangler CLI commands for local dev, previews, deployment and resource management.
+    sk: Spúšťa a rieši problémy s príkazmi Wrangler CLI pre lokálny vývoj, náhľady, nasadenie a správu zdrojov.
+- id: supabase-supabase-postgres-best-practices
+  name: supabase-postgres-best-practices
+  author: Supabase
+  license: MIT
+  repo: https://github.com/supabase/agent-skills
+  path: skills/supabase-postgres-best-practices
+  branch: main
+  category: databases
+  tags:
+  - postgres
+  - schema
+  - migrations
+  lang: en
+  stars: 3226
+  summary:
+    en: Postgres best practices maintained by Supabase for schema design, column types, migrations and performance, usable on any Postgres.
+    sk: Osvedčené postupy pre Postgres od Supabase pre návrh schémy, typy stĺpcov, migrácie a výkon, použiteľné na akomkoľvek Postgrese.
+- id: neondatabase-neon-postgres
+  name: neon-postgres
+  author: Neon
+  license: Apache-2.0
+  repo: https://github.com/neondatabase/agent-skills
+  path: skills/neon-postgres
+  branch: main
+  category: databases
+  tags:
+  - postgres
+  - neon
+  - branching
+  lang: en
+  stars: 122
+  summary:
+    en: 'Neon Postgres guide: connections, pooling, migrations, branching workflows, autoscaling and read replicas.'
+    sk: 'Sprievodca Neon Postgres: pripojenia, pooling, migrácie, vetvenie databáz, autoškálovanie a read repliky.'
+- id: prisma-prisma-orm-setup
+  name: prisma-orm-setup
+  author: Prisma
+  license: MIT
+  repo: https://github.com/prisma/skills
+  path: prisma-orm-setup
+  branch: main
+  category: databases
+  tags:
+  - prisma
+  - orm
+  - setup
+  lang: en
+  stars: 85
+  summary:
+    en: Sets up Prisma ORM, connects its database and troubleshoots a missing or broken DATABASE_URL in Prisma 6, 7 or 8 apps.
+    sk: Nastaví Prisma ORM, pripojí databázu a rieši chýbajúci alebo nefunkčný DATABASE_URL v aplikáciách s Prisma 6, 7 alebo 8.
+- id: jeffallan-postgres-pro
+  name: postgres-pro
+  author: Jeffallan
+  license: MIT
+  repo: https://github.com/Jeffallan/claude-skills
+  path: plugin/skills/postgres-pro
+  branch: main
+  category: databases
+  tags:
+  - postgres
+  - explain
+  - tuning
+  lang: en
+  stars: 12656
+  summary:
+    en: 'Optimizes PostgreSQL: EXPLAIN analysis, JSONB, extensions, replication, VACUUM tuning and monitoring.'
+    sk: 'Optimalizuje PostgreSQL: analýzu EXPLAIN, JSONB, rozšírenia, replikáciu, ladenie VACUUM a monitoring.'
+- id: jeffallan-sql-pro
+  name: sql-pro
+  author: Jeffallan
+  license: MIT
+  repo: https://github.com/Jeffallan/claude-skills
+  path: plugin/skills/sql-pro
+  branch: main
+  category: databases
+  tags:
+  - sql
+  - queries
+  - schema
+  lang: en
+  stars: 12656
+  summary:
+    en: Optimizes slow SQL queries, writes complex joins and window functions, and designs or migrates database schemas.
+    sk: Optimalizuje pomalé SQL dotazy, píše zložité joiny a window funkcie a navrhuje či migruje databázové schémy.
+- id: firebase-firebase-firestore
+  name: firebase-firestore
+  author: Firebase
+  license: Apache-2.0
+  repo: https://github.com/firebase/agent-skills
+  path: skills/firebase-firestore
+  branch: main
+  category: databases
+  tags:
+  - firestore
+  - firebase
+  - nosql
+  lang: en
+  stars: 545
+  summary:
+    en: 'Sets up and queries Cloud Firestore: data modeling, security rules, indexes and SDK integrations for web, mobile and admin.'
+    sk: 'Nastaví a dotazuje Cloud Firestore: modelovanie dát, pravidlá zabezpečenia, indexy a integrácie SDK pre web, mobil aj admin.'
+- id: awslabs-dsql
+  name: dsql
+  author: AWS Labs
+  license: Apache-2.0
+  repo: https://github.com/awslabs/agent-plugins
+  path: plugins/databases-on-aws/skills/dsql
+  branch: main
+  category: databases
+  tags:
+  - aws
+  - aurora
+  - sql
+  lang: en
+  stars: 964
+  summary:
+    en: 'Builds with Aurora DSQL: schemas, queries, migrations, query-plan diagnosis and PostgreSQL-to-DSQL schema conversion.'
+    sk: 'Práca s Aurora DSQL: schémy, dotazy, migrácie, diagnostika plánov dotazov a konverzia schém z PostgreSQL do DSQL.'
+- id: wedsamuel1230-arduino-cli-skill
+  name: arduino-cli-skill
+  author: wedsamuel1230
+  license: MIT
+  repo: https://github.com/wedsamuel1230/embedded-engineering-skills
+  path: skills/arduino-cli-skill
+  branch: main
+  category: hardware
+  tags:
+  - arduino
+  - cli
+  - upload
+  lang: en
+  stars: 37
+  summary:
+    en: Arduino CLI commands for board discovery, library installation, compiling, uploading and serial-port troubleshooting.
+    sk: Príkazy Arduino CLI na objavenie dosiek, inštaláciu knižníc, kompiláciu, nahrávanie a riešenie problémov so sériovým portom.
+- id: wedsamuel1230-micropython-development
+  name: micropython-development
+  author: wedsamuel1230
+  license: MIT
+  repo: https://github.com/wedsamuel1230/embedded-engineering-skills
+  path: skills/micropython-development
+  branch: main
+  category: hardware
+  tags:
+  - micropython
+  - mpremote
+  - firmware
+  lang: en
+  stars: 37
+  summary:
+    en: 'Develops and debugs MicroPython firmware with mpremote and the REPL: boot failures, heap limits and device file transfer.'
+    sk: 'Vývoj a ladenie firmvéru v MicroPythone cez mpremote a REPL: chyby pri štarte, limity haldy a prenos súborov do zariadenia.'
+- id: wedsamuel1230-stm32-development
+  name: stm32-development
+  author: wedsamuel1230
+  license: MIT
+  repo: https://github.com/wedsamuel1230/embedded-engineering-skills
+  path: skills/stm32-development
+  branch: main
+  category: hardware
+  tags:
+  - stm32
+  - hal
+  - firmware
+  lang: en
+  stars: 37
+  summary:
+    en: 'Builds and diagnoses STM32Cube HAL/LL projects: clocks, startup and linker files, generated code and SWD setup.'
+    sk: 'Zostavuje a diagnostikuje projekty STM32Cube HAL/LL: hodiny, štartovacie a linker súbory, generovaný kód a nastavenie SWD.'
+- id: jeffallan-embedded-systems
+  name: embedded-systems
+  author: Jeffallan
+  license: MIT
+  repo: https://github.com/Jeffallan/claude-skills
+  path: plugin/skills/embedded-systems
+  branch: main
+  category: hardware
+  tags:
+  - embedded
+  - rtos
+  - firmware
+  lang: en
+  stars: 12656
+  summary:
+    en: 'Develops microcontroller firmware: STM32, FreeRTOS, bare-metal, peripherals, interrupts, DMA and power optimization.'
+    sk: 'Vývoj firmvéru pre mikrokontroléry: STM32, FreeRTOS, bare-metal, periférie, prerušenia, DMA a optimalizácia spotreby.'
+- id: milind220-ki-stack-orient
+  name: ki-stack-orient
+  author: Milind220
+  license: MIT
+  repo: https://github.com/Milind220/Ki-Stack
+  path: skills/ki-stack/ki-stack-orient
+  branch: main
+  category: hardware
+  tags:
+  - kicad
+  - pcb
+  - eda
+  lang: en
+  stars: 23
+  summary:
+    en: 'First-stop KiCad orientation: locates project files, checks kicad-cli and Python IPC, and picks the right way to work on a design.'
+    sk: 'Úvodná orientácia v KiCade: nájde súbory projektu, overí kicad-cli a Python IPC a vyberie správny spôsob práce na návrhu.'
+- id: milind220-ki-stack-pcb
+  name: ki-stack-pcb
+  author: Milind220
+  license: MIT
+  repo: https://github.com/Milind220/Ki-Stack
+  path: skills/ki-stack/ki-stack-pcb
+  branch: main
+  category: hardware
+  tags:
+  - kicad
+  - pcb
+  - drc
+  lang: en
+  stars: 23
+  summary:
+    en: 'Board-level KiCad workflow: inspect footprints, tracks and zones, render the PCB, run DRC and produce fabrication exports.'
+    sk: 'Pracovný postup na úrovni dosky v KiCade: kontrola footprintov, spojov a zón, vykreslenie PCB, DRC a exporty pre výrobu.'
+- id: trailofbits-differential-review
+  name: differential-review
+  author: Trail of Bits
+  license: CC-BY-SA-4.0
+  repo: https://github.com/trailofbits/skills
+  path: plugins/differential-review/skills/differential-review
+  branch: main
+  category: security
+  tags:
+  - code-review
+  - diff
+  - audit
+  lang: en
+  stars: 8757
+  summary:
+    en: Security-focused review of code changes with blast-radius analysis, git blame context and test-coverage checks.
+    sk: Bezpečnostne zameraná kontrola zmien kódu s analýzou dosahu, kontextom z git blame a kontrolou pokrytia testmi.
+- id: trailofbits-semgrep-rule-creator
+  name: semgrep-rule-creator
+  author: Trail of Bits
+  license: CC-BY-SA-4.0
+  repo: https://github.com/trailofbits/skills
+  path: plugins/semgrep-rule-creator/skills/semgrep-rule-creator
+  branch: main
+  category: security
+  tags:
+  - semgrep
+  - sast
+  - rules
+  lang: en
+  stars: 8757
+  summary:
+    en: Creates custom Semgrep rules to detect security vulnerabilities and bug patterns.
+    sk: Vytvára vlastné pravidlá Semgrep na odhaľovanie bezpečnostných zraniteľností a vzorov chýb.
+- id: trailofbits-audit-context-building
+  name: audit-context-building
+  author: Trail of Bits
+  license: CC-BY-SA-4.0
+  repo: https://github.com/trailofbits/skills
+  path: plugins/audit-context-building/skills/audit-context-building
+  branch: main
+  category: security
+  tags:
+  - audit
+  - threat-model
+  - architecture
+  lang: en
+  stars: 8757
+  summary:
+    en: 'Builds deep understanding of unfamiliar code before bug hunting: what each function assumes, guarantees and depends on.'
+    sk: 'Vytvorí hlboké pochopenie neznámeho kódu pred hľadaním chýb: čo každá funkcia predpokladá, zaručuje a od čoho závisí.'
+- id: trailofbits-sharp-edges
+  name: sharp-edges
+  author: Trail of Bits
+  license: CC-BY-SA-4.0
+  repo: https://github.com/trailofbits/skills
+  path: plugins/sharp-edges/skills/sharp-edges
+  branch: main
+  category: security
+  tags:
+  - api-design
+  - secure-by-default
+  - review
+  lang: en
+  stars: 8757
+  summary:
+    en: Finds error-prone APIs, dangerous configurations and footgun designs that invite security mistakes.
+    sk: Nájde náchylné API, nebezpečné konfigurácie a návrhy, ktoré lákajú k bezpečnostným chybám.
+- id: trailofbits-supply-chain-risk-auditor
+  name: supply-chain-risk-auditor
+  author: Trail of Bits
+  license: CC-BY-SA-4.0
+  repo: https://github.com/trailofbits/skills
+  path: plugins/supply-chain-risk-auditor/skills/supply-chain-risk-auditor
+  branch: main
+  category: security
+  tags:
+  - dependencies
+  - supply-chain
+  - advisories
+  lang: en
+  stars: 8757
+  summary:
+    en: 'Audits dependencies for supply-chain risk: advisories, abandoned upstreams, publisher concentration and install-time scripts.'
+    sk: 'Audituje závislosti z hľadiska rizík dodávateľského reťazca: bezpečnostné upozornenia, opustené projekty, koncentrácia vydavateľov a inštalačné skripty.'
+- id: trailofbits-codeql
+  name: codeql
+  author: Trail of Bits
+  license: CC-BY-SA-4.0
+  repo: https://github.com/trailofbits/skills
+  path: plugins/static-analysis/skills/codeql
+  branch: main
+  category: security
+  tags:
+  - codeql
+  - sast
+  - taint-analysis
+  lang: en
+  stars: 8757
+  summary:
+    en: Scans a codebase with CodeQL using interprocedural data flow and taint tracking to find vulnerabilities.
+    sk: Skenuje kód nástrojom CodeQL pomocou medziprocedurálneho toku dát a sledovania taintu na hľadanie zraniteľností.
+- id: getsentry-security-review
+  name: security-review
+  author: Sentry
+  license: Apache-2.0
+  repo: https://github.com/getsentry/skills
+  path: skills/security-review
+  branch: main
+  category: security
+  tags:
+  - owasp
+  - code-review
+  - vulnerabilities
+  lang: en
+  stars: 1243
+  summary:
+    en: Systematic security code review for injection, XSS, auth, authorization and crypto issues, with confidence ratings.
+    sk: Systematická bezpečnostná kontrola kódu na injection, XSS, autentifikáciu, autorizáciu a kryptografiu, s hodnotením istoty nálezov.
+- id: jeffallan-secure-code-guardian
+  name: secure-code-guardian
+  author: Jeffallan
+  license: MIT
+  repo: https://github.com/Jeffallan/claude-skills
+  path: plugin/skills/secure-code-guardian
+  branch: main
+  category: security
+  tags:
+  - owasp
+  - auth
+  - hardening
+  lang: en
+  stars: 12656
+  summary:
+    en: 'Implements authentication and authorization securely and guards against OWASP Top 10: hashing, parameterized SQL, CORS and CSP.'
+    sk: 'Bezpečne implementuje autentifikáciu a autorizáciu a chráni pred OWASP Top 10: hashovanie, parametrizované SQL, CORS a CSP.'
+- id: firebase-firebase-security-rules-auditor
+  name: firebase-security-rules-auditor
+  author: Firebase
+  license: Apache-2.0
+  repo: https://github.com/firebase/agent-skills
+  path: skills/firebase-security-rules-auditor
+  branch: main
+  category: security
+  tags:
+  - firebase
+  - rules
+  - audit
+  lang: en
+  stars: 545
+  summary:
+    en: Audits Firestore and Cloud Storage security rules for privilege escalation, role bypasses and ownership-check gaps.
+    sk: Audituje bezpečnostné pravidlá Firestore a Cloud Storage na eskaláciu oprávnení, obchádzanie rolí a medzery v kontrole vlastníctva.
+- id: microsoft-playwright-cli
+  name: playwright-cli
+  author: Microsoft
+  license: Apache-2.0
+  repo: https://github.com/microsoft/playwright-cli
+  path: skills/playwright-cli
+  branch: main
+  category: testing
+  tags:
+  - playwright
+  - browser
+  - e2e
+  lang: en
+  stars: 15827
+  summary:
+    en: Official Playwright CLI skill for automating browser interactions, testing web pages and working with Playwright tests.
+    sk: Oficiálny skill Playwright CLI na automatizáciu prehliadača, testovanie webových stránok a prácu s testmi Playwright.
+- id: trailofbits-property-based-testing
+  name: property-based-testing
+  author: Trail of Bits
+  license: CC-BY-SA-4.0
+  repo: https://github.com/trailofbits/skills
+  path: plugins/property-based-testing/skills/property-based-testing
+  branch: main
+  category: testing
+  tags:
+  - property-based
+  - hypothesis
+  - fuzzing
+  lang: en
+  stars: 8757
+  summary:
+    en: Writes and debugs property-based tests with Hypothesis, fast-check, proptest and more to cover whole input domains.
+    sk: Píše a ladí property-based testy s Hypothesis, fast-check, proptest a ďalšími, aby pokryli celé vstupné domény.
+- id: trailofbits-mutation-testing
+  name: mutation-testing
+  author: Trail of Bits
+  license: CC-BY-SA-4.0
+  repo: https://github.com/trailofbits/skills
+  path: plugins/mutation-testing/skills/mutation-testing
+  branch: main
+  category: testing
+  tags:
+  - mutation
+  - coverage
+  - test-quality
+  lang: en
+  stars: 8757
+  summary:
+    en: Configures mutation testing campaigns, analyzes surviving mutants and finds bugs exposed by testing gaps.
+    sk: Nastaví kampane mutačného testovania, analyzuje prežívajúce mutanty a nájde chyby odhalené medzerami v testoch.
+- id: jeffallan-test-master
+  name: test-master
+  author: Jeffallan
+  license: MIT
+  repo: https://github.com/Jeffallan/claude-skills
+  path: plugin/skills/test-master
+  branch: main
+  category: testing
+  tags:
+  - unit-tests
+  - e2e
+  - coverage
+  lang: en
+  stars: 12656
+  summary:
+    en: Generates tests, mocking strategies and test plans across unit, integration, E2E, performance and security testing.
+    sk: Generuje testy, stratégie mockovania a testovacie plány pre unit, integračné, E2E, výkonnostné a bezpečnostné testovanie.
+- id: jeffallan-playwright-expert
+  name: playwright-expert
+  author: Jeffallan
+  license: MIT
+  repo: https://github.com/Jeffallan/claude-skills
+  path: plugin/skills/playwright-expert
+  branch: main
+  category: testing
+  tags:
+  - playwright
+  - e2e
+  - page-objects
+  lang: en
+  stars: 12656
+  summary:
+    en: Writes Playwright E2E tests, page objects and fixtures, fixes flaky tests and adds CI integration and visual regression.
+    sk: Píše E2E testy v Playwright, page objects a fixtures, opravuje nestabilné testy a pridáva CI integráciu a vizuálnu regresiu.
+- id: android-testing-setup
+  name: testing-setup
+  author: Android (Google)
+  license: Apache-2.0
+  repo: https://github.com/android/skills
+  path: testing/testing-setup
+  branch: main
+  category: testing
+  tags:
+  - android
+  - unit-tests
+  - ui-tests
+  lang: en
+  stars: 10963
+  summary:
+    en: Creates a testing strategy for Android apps and sets up libraries and harnesses for unit, UI, screenshot and end-to-end tests.
+    sk: Navrhne testovaciu stratégiu pre Android aplikácie a nastaví knižnice a harness pre unit, UI, screenshot a end-to-end testy.
+- id: addyosmani-browser-testing-with-devtools
+  name: browser-testing-with-devtools
+  author: addyosmani
+  license: MIT
+  repo: https://github.com/addyosmani/agent-skills
+  path: skills/browser-testing-with-devtools
+  branch: main
+  category: testing
+  tags:
+  - browser
+  - devtools
+  - debugging
+  lang: en
+  stars: 123979
+  summary:
+    en: 'Tests in real browsers via Chrome DevTools MCP: inspects the DOM, console errors, network requests and performance.'
+    sk: 'Testuje v skutočných prehliadačoch cez Chrome DevTools MCP: kontroluje DOM, chyby konzoly, sieťové požiadavky a výkon.'
+- id: addyosmani-ci-cd-and-automation
+  name: ci-cd-and-automation
+  author: addyosmani
+  license: MIT
+  repo: https://github.com/addyosmani/agent-skills
+  path: skills/ci-cd-and-automation
+  branch: main
+  category: dev-workflow
+  tags:
+  - ci-cd
+  - automation
+  - deployment
+  lang: en
+  stars: 123979
+  summary:
+    en: Sets up CI/CD pipelines with automated quality gates, test runners and deployment strategies.
+    sk: Nastaví CI/CD pipeline s automatickými kontrolami kvality, spúšťaním testov a stratégiami nasadenia.
+- id: addyosmani-git-workflow-and-versioning
+  name: git-workflow-and-versioning
+  author: addyosmani
+  license: MIT
+  repo: https://github.com/addyosmani/agent-skills
+  path: skills/git-workflow-and-versioning
+  branch: main
+  category: dev-workflow
+  tags:
+  - git
+  - commits
+  - pull-requests
+  lang: en
+  stars: 123979
+  summary:
+    en: 'Structures git workflow: branching, atomic commits from a messy tree, conflict resolution and opening or reviewing PRs.'
+    sk: 'Štruktúruje git workflow: vetvenie, atomické commity z neprehľadného stromu, riešenie konfliktov a otváranie či kontrolu PR.'
+- id: addyosmani-spec-driven-development
+  name: spec-driven-development
+  author: addyosmani
+  license: MIT
+  repo: https://github.com/addyosmani/agent-skills
+  path: skills/spec-driven-development
+  branch: main
+  category: dev-workflow
+  tags:
+  - spec
+  - planning
+  - prd
+  lang: en
+  stars: 123979
+  summary:
+    en: 'Writes a specification before coding: PRD, objectives and scope for new projects or when requirements are vague.'
+    sk: 'Pred kódovaním napíše špecifikáciu: PRD, ciele a rozsah pre nové projekty alebo pri nejasných požiadavkách.'
+- id: getsentry-commit
+  name: commit
+  author: Sentry
+  license: Apache-2.0
+  repo: https://github.com/getsentry/skills
+  path: skills/commit
+  branch: main
+  category: dev-workflow
+  tags:
+  - git
+  - commit
+  - conventional-commits
+  lang: en
+  stars: 1243
+  summary:
+    en: Creates Sentry-style conventional commits with issue references whenever you commit or draft a commit message.
+    sk: Vytvára conventional commity v štýle Sentry s odkazmi na issues vždy, keď commitujete alebo pripravujete správu commitu.
+- id: getsentry-iterate-pr
+  name: iterate-pr
+  author: Sentry
+  license: Apache-2.0
+  repo: https://github.com/getsentry/skills
+  path: skills/iterate-pr
+  branch: main
+  category: dev-workflow
+  tags:
+  - pull-requests
+  - ci
+  - review
+  lang: en
+  stars: 1243
+  summary:
+    en: Iterates on a PR until actionable CI passes and high and medium review feedback is addressed.
+    sk: Iteruje nad PR, kým neprejde použiteľné CI a nie je vyriešená dôležitá spätná väzba z review.
+- id: getsentry-find-bugs
+  name: find-bugs
+  author: Sentry
+  license: Apache-2.0
+  repo: https://github.com/getsentry/skills
+  path: skills/find-bugs
+  branch: main
+  category: dev-workflow
+  tags:
+  - bugs
+  - review
+  - branch
+  lang: en
+  stars: 1243
+  summary:
+    en: Finds bugs, security vulnerabilities and code quality issues in local branch changes.
+    sk: Hľadá chyby, zraniteľnosti a problémy s kvalitou kódu v zmenách lokálnej vetvy.
+- id: mattpocock-diagnosing-bugs
+  name: diagnosing-bugs
+  author: mattpocock
+  license: MIT
+  repo: https://github.com/mattpocock/skills
+  path: skills/engineering/diagnosing-bugs
+  branch: main
+  category: dev-workflow
+  tags:
+  - debugging
+  - performance
+  - diagnosis
+  lang: en
+  stars: 344360
+  summary:
+    en: Diagnosis loop for hard bugs and performance regressions when something is broken, throwing, failing or slow.
+    sk: Diagnostický cyklus pre ťažké chyby a výkonnostné regresie, keď niečo nefunguje, hádže chyby, zlyháva alebo je pomalé.
+- id: mattpocock-tdd
+  name: tdd
+  author: mattpocock
+  license: MIT
+  repo: https://github.com/mattpocock/skills
+  path: skills/engineering/tdd
+  branch: main
+  category: dev-workflow
+  tags:
+  - tdd
+  - red-green-refactor
+  - testing
+  lang: en
+  stars: 344360
+  summary:
+    en: 'Test-driven development: builds features or fixes bugs test-first with red-green-refactor and integration tests.'
+    sk: 'Test-driven development: vytvára funkcie alebo opravuje chyby najprv testom, cez red-green-refactor a integračné testy.'
+- id: trailofbits-gh-cli
+  name: gh-cli
+  author: Trail of Bits
+  license: CC-BY-SA-4.0
+  repo: https://github.com/trailofbits/skills
+  path: plugins/gh-cli/skills/gh-cli
+  branch: main
+  category: dev-workflow
+  tags:
+  - github
+  - gh
+  - pull-requests
+  lang: en
+  stars: 8757
+  summary:
+    en: Enforces authenticated gh CLI workflows over unauthenticated curl or fetch for GitHub URLs, API access, PRs and issues.
+    sk: Presadzuje autentifikované používanie gh CLI namiesto neautentifikovaného curl alebo fetch pre GitHub URL, API, PR a issues.
+collections:
+- id: vercel-labs-agent-skills
+  name: Vercel agent skills
+  url: https://github.com/vercel-labs/agent-skills
+  summary:
+    en: Official Vercel skills for React, Next.js, React Native, deployment and web design guidelines.
+    sk: Oficiálne skilly Vercelu pre React, Next.js, React Native, nasadzovanie a pravidlá webového dizajnu.
+- id: cloudflare-skills
+  name: Cloudflare skills
+  url: https://github.com/cloudflare/skills
+  summary:
+    en: Official Cloudflare skills covering Workers, Durable Objects, Wrangler, web performance and the Agents SDK.
+    sk: Oficiálne skilly Cloudflare pre Workers, Durable Objects, Wrangler, výkon webu a Agents SDK.
+- id: supabase-agent-skills
+  name: Supabase agent skills
+  url: https://github.com/supabase/agent-skills
+  summary:
+    en: Official Supabase skills for the platform and Postgres best practices.
+    sk: Oficiálne skilly Supabase pre platformu a osvedčené postupy Postgresu.
+- id: stripe-ai
+  name: Stripe AI
+  url: https://github.com/stripe/ai
+  summary:
+    en: Official Stripe plugin and skills for payments, billing, Connect and Stripe apps across coding agents.
+    sk: Oficiálny plugin a skilly Stripe pre platby, fakturáciu, Connect a aplikácie Stripe vo viacerých kódovacích agentoch.
+- id: expo-skills
+  name: Expo skills
+  url: https://github.com/expo/skills
+  summary:
+    en: Official Expo skills for Expo Router, EAS builds and updates, native UI, upgrades and modules.
+    sk: Oficiálne skilly Expo pre Expo Router, buildy a aktualizácie EAS, natívne UI, upgrady a moduly.
+- id: flutter-skills
+  name: Flutter skills
+  url: https://github.com/flutter/skills
+  summary:
+    en: Official Flutter and Dart skills for architecture, testing, layouts, routing, localization and static analysis.
+    sk: Oficiálne skilly Flutter a Dart pre architektúru, testovanie, layouty, routing, lokalizáciu a statickú analýzu.
+- id: android-skills
+  name: Android skills
+  url: https://github.com/android/skills
+  summary:
+    en: Official Android skills from Google for Jetpack Compose, navigation, performance, testing, security and Play.
+    sk: Oficiálne skilly Androidu od Googlu pre Jetpack Compose, navigáciu, výkon, testovanie, bezpečnosť a Play.
+- id: dimillian-skills
+  name: Dimillian skills
+  url: https://github.com/Dimillian/Skills
+  summary:
+    en: 'Collection of Swift and SwiftUI skills: performance audits, Liquid Glass, view refactoring, concurrency and macOS packaging.'
+    sk: 'Zbierka skillov pre Swift a SwiftUI: audity výkonu, Liquid Glass, refaktoring view, concurrency a balenie pre macOS.'
+- id: hashicorp-agent-skills
+  name: HashiCorp agent skills
+  url: https://github.com/hashicorp/agent-skills
+  summary:
+    en: Official HashiCorp skills for Terraform (style, tests, modules, providers) and Packer image builds.
+    sk: Oficiálne skilly HashiCorp pre Terraform (štýl, testy, moduly, providery) a tvorbu obrazov cez Packer.
+- id: awslabs-agent-plugins
+  name: AWS agent plugins
+  url: https://github.com/awslabs/agent-plugins
+  summary:
+    en: Official AWS Labs plugins and skills for deploying to AWS, serverless, databases, Amplify and SageMaker.
+    sk: Oficiálne pluginy a skilly AWS Labs pre nasadzovanie na AWS, serverless, databázy, Amplify a SageMaker.
+- id: microsoft-skills
+  name: Microsoft skills
+  url: https://github.com/microsoft/skills
+  summary:
+    en: Large Microsoft collection of skills for Azure, AKS, cost management, observability and Azure SDKs.
+    sk: Rozsiahla zbierka skillov od Microsoftu pre Azure, AKS, správu nákladov, observabilitu a Azure SDK.
+- id: firebase-agent-skills
+  name: Firebase agent skills
+  url: https://github.com/firebase/agent-skills
+  summary:
+    en: Official Firebase skills for Auth, Firestore, Hosting, App Hosting, Crashlytics and security rules.
+    sk: Oficiálne skilly Firebase pre Auth, Firestore, Hosting, App Hosting, Crashlytics a pravidlá zabezpečenia.
+- id: jeffallan-claude-skills
+  name: Jeffallan claude-skills
+  url: https://github.com/Jeffallan/claude-skills
+  summary:
+    en: About 65 full-stack developer skills covering languages, frameworks, databases, DevOps, testing and security.
+    sk: 'Približne 65 skillov pre full-stack vývojárov: jazyky, frameworky, databázy, DevOps, testovanie a bezpečnosť.'
+- id: trailofbits-skills
+  name: Trail of Bits skills
+  url: https://github.com/trailofbits/skills
+  summary:
+    en: 'Security research and auditing skills from Trail of Bits: static analysis, fuzzing, code review and supply-chain checks.'
+    sk: 'Skilly pre bezpečnostný výskum a audit od Trail of Bits: statická analýza, fuzzing, review kódu a kontroly dodávateľského reťazca.'
+- id: getsentry-skills
+  name: Sentry skills
+  url: https://github.com/getsentry/skills
+  summary:
+    en: Sentry engineering team skills for code review, security review, commits, PRs and bug finding.
+    sk: Skilly inžinierskeho tímu Sentry pre review kódu, bezpečnostné review, commity, PR a hľadanie chýb.
+- id: addyosmani-agent-skills
+  name: Addy Osmani agent skills
+  url: https://github.com/addyosmani/agent-skills
+  summary:
+    en: 'Engineering-process skills: spec-driven development, TDD, CI/CD, code review, performance and security hardening.'
+    sk: 'Skilly pre inžiniersky proces: špecifikácie, TDD, CI/CD, review kódu, výkon a posilnenie bezpečnosti.'
+- id: mattpocock-skills
+  name: Matt Pocock skills
+  url: https://github.com/mattpocock/skills
+  summary:
+    en: Popular collection of engineering skills for TDD, bug diagnosis, code review, planning and architecture improvement.
+    sk: Obľúbená zbierka inžinierskych skillov pre TDD, diagnostiku chýb, review kódu, plánovanie a zlepšovanie architektúry.
+- id: el4cteo-godot-skills
+  name: Godot 4.7 agent skills
+  url: https://github.com/EL4CTEO/godot-skills
+  summary:
+    en: Set of godot-* skills for Godot 4.7 covering 2D, 3D, animation, audio, UI, architecture and export CI.
+    sk: 'Sada skillov godot-* pre Godot 4.7: 2D, 3D, animácie, zvuk, UI, architektúra a export v CI.'
+- id: nice-wolf-studio-unity-claude-skills
+  name: Unity 6 Claude skills
+  url: https://github.com/Nice-Wolf-Studio/unity-claude-skills
+  summary:
+    en: '20 skills covering Unity 6.3 LTS documentation: 2D, animation, audio, ECS/DOTS, editor tools and architecture.'
+    sk: '20 skillov k dokumentácii Unity 6.3 LTS: 2D, animácie, zvuk, ECS/DOTS, nástroje editora a architektúra.'
+- id: milind220-ki-stack
+  name: Ki-Stack (KiCad)
+  url: https://github.com/Milind220/Ki-Stack
+  summary:
+    en: 'Deep KiCad skills for coding agents: schematics, PCB layout, footprints, symbols, DRC and verification.'
+    sk: 'Podrobné skilly pre KiCad pre kódovacích agentov: schémy, návrh PCB, footprinty, symboly, DRC a overovanie.'
+- id: wedsamuel1230-embedded-engineering-skills
+  name: Embedded engineering skills
+  url: https://github.com/wedsamuel1230/embedded-engineering-skills
+  summary:
+    en: 'Skills for firmware and hardware engineers: Arduino, STM32, Zephyr, Pico SDK, power design and board bring-up.'
+    sk: 'Skilly pre firmvérových a hardvérových inžinierov: Arduino, STM32, Zephyr, Pico SDK, návrh napájania a oživovanie dosiek.'
