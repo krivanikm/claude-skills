@@ -1,0 +1,7 @@
+category: writing
+tags: [readme, documentation, docs, audit]
+requires: [git]
+origin: new
+summary:
+  en: Audits a README against the real code and scripts, tests quickstart commands where safe, and rewrites stale parts in the author's own voice.
+  sk: Porovná README so skutočným kódom a skriptmi, bezpečne vyskúša príkazy z úvodu a prepíše zastarané časti v autorovom štýle.
