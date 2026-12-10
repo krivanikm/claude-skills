@@ -1270,7 +1270,7 @@ skills:
   - performance
   - diagnosis
   lang: en
-  stars: 344360
+  stars: 344361
   summary:
     en: Diagnosis loop for hard bugs and performance regressions when something is broken, throwing, failing or slow.
     sk: Diagnostický cyklus pre ťažké chyby a výkonnostné regresie, keď niečo nefunguje, hádže chyby, zlyháva alebo je pomalé.
@@ -1287,7 +1287,7 @@ skills:
   - red-green-refactor
   - testing
   lang: en
-  stars: 344360
+  stars: 344361
   summary:
     en: 'Test-driven development: builds features or fixes bugs test-first with red-green-refactor and integration tests.'
     sk: 'Test-driven development: vytvára funkcie alebo opravuje chyby najprv testom, cez red-green-refactor a integračné testy.'
@@ -1381,24 +1381,12 @@ collections:
   summary:
     en: Official Firebase skills for Auth, Firestore, Hosting, App Hosting, Crashlytics and security rules.
     sk: Oficiálne skilly Firebase pre Auth, Firestore, Hosting, App Hosting, Crashlytics a pravidlá zabezpečenia.
-- id: jeffallan-claude-skills
-  name: Jeffallan claude-skills
-  url: https://github.com/Jeffallan/claude-skills
-  summary:
-    en: About 65 full-stack developer skills covering languages, frameworks, databases, DevOps, testing and security.
-    sk: 'Približne 65 skillov pre full-stack vývojárov: jazyky, frameworky, databázy, DevOps, testovanie a bezpečnosť.'
 - id: trailofbits-skills
   name: Trail of Bits skills
   url: https://github.com/trailofbits/skills
   summary:
     en: 'Security research and auditing skills from Trail of Bits: static analysis, fuzzing, code review and supply-chain checks.'
     sk: 'Skilly pre bezpečnostný výskum a audit od Trail of Bits: statická analýza, fuzzing, review kódu a kontroly dodávateľského reťazca.'
-- id: getsentry-skills
-  name: Sentry skills
-  url: https://github.com/getsentry/skills
-  summary:
-    en: Sentry engineering team skills for code review, security review, commits, PRs and bug finding.
-    sk: Skilly inžinierskeho tímu Sentry pre review kódu, bezpečnostné review, commity, PR a hľadanie chýb.
 - id: addyosmani-agent-skills
   name: Addy Osmani agent skills
   url: https://github.com/addyosmani/agent-skills
