@@ -26,7 +26,7 @@ description: Find personal data in files, repositories, and documents before pub
    ```bash
    python3 scripts/scrub_scan.py --root /path/to/repository --output /tmp/privacy-findings.md
    ```
-   Run this command from the installed `privacy-scrub` skill directory and replace the generic target path.
+   Values are masked in all output; the exit code is 1 when anything is found. Run this command from the installed `privacy-scrub` skill directory and replace the generic target path.
 5. Add confirmed names supplied by the requester:
    ```bash
    python3 scripts/scrub_scan.py --root /path/to/repository --names "NAME_TO_CHECK" --output /tmp/privacy-findings.md
@@ -49,8 +49,9 @@ description: Find personal data in files, repositories, and documents before pub
    - Mark uncertain findings for owner review.
 9. Select replacement classes:
    - Use `[REDACTED]` for sensitive values.
-   - Use `example.invalid` only for intentionally synthetic email addresses.
-   - Use `user@example.invalid` for a generic sample email.
+   - Use `[EMAIL]` for email addresses and `[PHONE]` for phone numbers.
+   - Use `192.0.2.1` or `2001:db8::1` for documentation IP addresses.
+   - Use `host.example.invalid` for internal hostnames.
    - Use `~` for absolute home paths.
    - Use `[PERSON]` for confirmed personal names.
 10. Present the table before changing files.

@@ -9,7 +9,8 @@ description: Scan working trees and Git history for API keys, tokens, private ke
 
 - Treat findings as sensitive.
 - Never print full secret values in terminal output or reports.
-- Prefer repository-provided redaction and send findings only through approved channels.
+- Write scanner reports with `umask 077` and delete them when triage is done.
+- TruffleHog JSON contains raw secrets; never display it, extract only detector name and location with `jq`.
 - Rotate credentials before rewriting history; exposed credentials remain exposed until revoked.
 - Do not rewrite history or force-push unless the requester explicitly approves it.
 - Run destructive Git commands only after approval and a verified backup or remote backup.
@@ -38,13 +39,14 @@ description: Scan working trees and Git history for API keys, tokens, private ke
    history_report=$(mktemp /tmp/trufflehog-history.XXXXXX)
    trufflehog filesystem . --json --no-verification > "$working_report"
    trufflehog git "file://$(pwd)" --json --no-verification > "$history_report"
+   jq -r '[.DetectorName, (.SourceMetadata.Data | tostring | .[0:120])] | @tsv' "$working_report" "$history_report"
    ```
 6. If neither scanner is installed, run the built-in fallback; history scanning is enabled by default:
    ```bash
    umask 077
    python3 scripts/scan.py --root /path/to/repository --output /tmp/secret-findings.md
    ```
-   Run this command from the installed `secret-scan` skill directory and replace the generic target path.
+   Run this command from the installed `secret-scan` skill directory and replace the generic target path. Output shows only a 4-character prefix and the length of each value; the exit code is 1 when anything is found.
 7. For an explicitly approved working-tree-only check, add `--no-history`; record that history remains unscanned.
 8. Redact values from the output and retain only file, line, detector, and confidence; report skipped files and treat any skipped data as an incomplete scan.
 9. Triage each finding:

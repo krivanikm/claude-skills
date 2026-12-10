@@ -7,157 +7,173 @@ import subprocess
 import sys
 from collections import Counter
 
-PATTERNS = {
-    "AWS access key": re.compile(r"AKIA[0-9A-Z]{16}"),
-    "AWS secret assignment": re.compile(r"(?i)(aws[_-]?secret[_-]?access[_-]?key|aws_secret_key)\s*[:=]\s*[\"']?([A-Za-z0-9/+=]{32,})"),
-    "GitHub token": re.compile(r"\b(?:gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,})\b"),
-    "GitLab token": re.compile(r"\bglpat-[A-Za-z0-9_-]{20,}\b"),
-    "Slack token": re.compile(r"\bxox[baprs]-[A-Za-z0-9-]{10,}\b"),
-    "Google API key": re.compile(r"\bAIza[0-9A-Za-z_-]{35}\b"),
-    "Bearer token": re.compile(r"(?i)\bBearer\s+[A-Za-z0-9._~+/=-]{20,}"),
-    "JWT": re.compile(r"\beyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}\b"),
-    "Private key": re.compile(r"-----BEGIN(?: RSA| EC| OPENSSH| DSA)? PRIVATE KEY-----"),
-    "Password assignment": re.compile(r"(?i)(password|passwd|pwd|secret)\s*[:=]\s*[\"']([^\"'\s]{8,})[\"']"),
-    "Credential URL": re.compile(r"(?i)\b(?:https?|ftp)://[^/\s:@]+:[^/\s@]+@"),
-    "Generic API key": re.compile(r"(?i)(api[_-]?key|client[_-]?secret|access[_-]?token)\s*[:=]\s*[\"']([A-Za-z0-9_.-]{16,})[\"']"),
-}
-SKIPPED_DIRS = {".git", ".hg", ".svn"}
-ENVIRONMENT_FILE = re.compile(r"^\.env(?:\..+)?$")
+PATTERNS = [
+    ("AWS access key", "high", re.compile(r"\b(?:AKIA|ASIA)[0-9A-Z]{16}\b"), 0),
+    ("AWS secret key", "high", re.compile(r"(?i)aws[_-]?secret[_-]?(?:access[_-]?)?key\s*[:=]\s*[\"']?([A-Za-z0-9/+=]{40})\b"), 1),
+    ("GitHub token", "high", re.compile(r"\b(?:gh[pousr]_[A-Za-z0-9]{30,}|github_pat_[A-Za-z0-9_]{30,})\b"), 0),
+    ("GitLab token", "high", re.compile(r"\bglpat-[A-Za-z0-9_-]{20,}\b"), 0),
+    ("Slack token", "high", re.compile(r"\bxox[abposr]-[A-Za-z0-9-]{10,}\b"), 0),
+    ("Stripe key", "high", re.compile(r"\b[sr]k_live_[A-Za-z0-9]{16,}\b"), 0),
+    ("Google API key", "high", re.compile(r"\bAIza[0-9A-Za-z_-]{35}\b"), 0),
+    ("OpenAI or Anthropic key", "high", re.compile(r"\bsk-(?:ant-)?[A-Za-z0-9_-]{32,}\b"), 0),
+    ("JWT", "medium", re.compile(r"\beyJ[A-Za-z0-9_-]{10,}\.eyJ[A-Za-z0-9_-]{10,}\.[A-Za-z0-9_-]{10,}\b"), 0),
+    ("Private key", "high", re.compile(r"-----BEGIN (?:[A-Z]+ )?PRIVATE KEY(?: BLOCK)?-----"), 0),
+    ("Bearer token", "medium", re.compile(r"(?i)\bBearer\s+([A-Za-z0-9._~+/=-]{24,})"), 1),
+    ("Credentials in URL", "high", re.compile(r"(?i)\b[a-z][a-z0-9+.-]*://[^/\s:@]+:([^/\s@]{3,})@"), 1),
+    ("Password assignment", "medium", re.compile(r"(?i)\b(?:password|passwd|pwd|secret)\w*\s*[:=]\s*[\"']([^\"'\s]{8,})[\"']"), 1),
+    ("Generic API key", "medium", re.compile(r"(?i)\b(?:api[_-]?key|client[_-]?secret|access[_-]?token|auth[_-]?token)\s*[:=]\s*[\"']?([A-Za-z0-9_./+=-]{16,})"), 1),
+]
+PLACEHOLDER = re.compile(r"(?i)example|your[_-]|changeme|placeholder|xxxx|<[^>]+>|\$\{|\{\{|dummy|sample|redacted|\*{4}")
+TOKEN = re.compile(r"[A-Za-z0-9+/=_-]{24,}")
+ENV_NAME = re.compile(r"^\.env(?:\..+)?$")
+ENV_TEMPLATES = {".env.example", ".env.sample", ".env.template", ".env.dist"}
+SKIPPED_DIRS = {".git", ".hg", ".svn", "node_modules", "__pycache__"}
+MAX_SIZE = 5_000_000
+
 
 def entropy(value):
-    if not value:
-        return 0.0
     counts = Counter(value)
-    length = len(value)
-    return -sum((count / length) * math.log2(count / length) for count in counts.values())
+    total = len(value)
+    return -sum(c / total * math.log2(c / total) for c in counts.values())
 
-def decode(data):
-    try:
-        return data.decode("utf-8")
-    except UnicodeDecodeError:
-        return data.decode("latin-1", errors="replace")
 
-def scan_text(text, location, history=False):
-    findings = []
-    for line_number, line in enumerate(text.splitlines(), 1):
-        for name, pattern in PATTERNS.items():
-            if pattern.search(line):
-                findings.append([location, str(line_number), name, "high" if name != "Generic API key" else "medium", "git-history" if history else "working-tree"])
-        token_matches = re.findall(r"[A-Za-z0-9+/=_-]{24,}", line)
-        for token in token_matches:
-            if entropy(token) >= 4.5:
-                findings.append([location, str(line_number), "High entropy token", "medium", "git-history" if history else "working-tree"])
-    return findings
+def redact(value):
+    return value[:4] + "... (" + str(len(value)) + " chars)"
+
+
+def is_env_file(path):
+    name = path.rsplit("/", 1)[-1]
+    return bool(ENV_NAME.match(name)) and name not in ENV_TEMPLATES
+
+
+def scan_line(line):
+    hits = []
+    for detector, confidence, pattern, group in PATTERNS:
+        for match in pattern.finditer(line):
+            value = match.group(group)
+            if group and PLACEHOLDER.search(value):
+                continue
+            hits.append((detector, confidence, redact(value) if detector != "Private key" else "header"))
+    if hits:
+        return hits
+    for token in TOKEN.findall(line):
+        if "//" in token or token.startswith("/") or re.fullmatch(r"[0-9a-fA-F]+", token):
+            continue
+        if not (re.search(r"\d", token) and re.search(r"[a-z]", token) and re.search(r"[A-Z]", token)):
+            continue
+        if PLACEHOLDER.search(token):
+            continue
+        if entropy(token) >= 4.3:
+            hits.append(("High entropy string", "low", redact(token)))
+    return hits
+
 
 def scan_worktree(root):
-    findings = []
-    skipped = 0
-    def walk_error(_):
-        raise RuntimeError("Unable to read all working-tree entries; the scan is incomplete.")
-    for directory, dirs, files in os.walk(root, onerror=walk_error):
-        kept_dirs = []
-        for name in dirs:
-            path = os.path.join(directory, name)
-            if name in SKIPPED_DIRS:
-                continue
-            if os.path.islink(path):
-                skipped += 1
-                continue
-            kept_dirs.append(name)
-        dirs[:] = kept_dirs
-        for name in files:
+    rows = []
+    skipped = []
+    for directory, dirs, files in os.walk(root):
+        dirs[:] = sorted(d for d in dirs if d not in SKIPPED_DIRS and not os.path.islink(os.path.join(directory, d)))
+        for name in sorted(files):
             path = os.path.join(directory, name)
             relative = os.path.relpath(path, root)
-            if ENVIRONMENT_FILE.fullmatch(name) and name not in {".env.example", ".env.sample", ".env.template"}:
-                findings.append([relative, "-", "Environment file", "high", "working-tree"])
+            if os.path.islink(path):
+                continue
+            if is_env_file(relative):
+                rows.append(("working tree", relative, "-", "Environment file", "high", "not shown"))
             try:
-                if os.path.islink(path):
-                    skipped += 1
-                    continue
-                if os.path.getsize(path) > 10_000_000:
-                    skipped += 1
+                if os.path.getsize(path) > MAX_SIZE:
+                    skipped.append(relative + " (too large)")
                     continue
                 with open(path, "rb") as handle:
-                    text = decode(handle.read())
-            except (OSError, PermissionError):
-                skipped += 1
+                    data = handle.read()
+            except OSError:
+                skipped.append(relative + " (unreadable)")
                 continue
-            findings.extend(scan_text(text, relative))
-    return findings, skipped
+            if b"\0" in data[:8192]:
+                continue
+            for number, line in enumerate(data.decode("utf-8", errors="replace").splitlines(), 1):
+                for detector, confidence, shown in scan_line(line):
+                    rows.append(("working tree", relative, str(number), detector, confidence, shown))
+    return rows, skipped
 
-def git_output(root, arguments):
-    try:
-        result = subprocess.run(["git", "-C", root, *arguments], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, check=False)
-    except FileNotFoundError as error:
-        raise RuntimeError("Git is not installed; the history scan could not run.") from error
-    if result.returncode:
-        raise RuntimeError("A Git command failed; the history scan could not be completed.")
-    return result.stdout
 
 def scan_history(root):
-    findings = []
-    skipped = 0
-    commits = git_output(root, ["rev-list", "--all"]).decode("utf-8", errors="replace").splitlines()
-    seen_blobs = set()
-    for commit in commits:
-        entries = git_output(root, ["ls-tree", "-r", "-z", commit]).split(b"\0")
-        for entry in entries:
-            if not entry:
-                continue
-            parts = entry.split(None, 3)
-            if len(parts) != 4:
-                continue
-            blob = parts[2].decode("ascii", errors="replace")
-            path = parts[3].decode("utf-8", errors="replace")
-            filename = path.rsplit("/", 1)[-1]
-            if ENVIRONMENT_FILE.fullmatch(filename) and filename not in {".env.example", ".env.sample", ".env.template"}:
-                findings.append([path, "-", "Environment file", "high", "git-history"])
-            if blob in seen_blobs:
-                continue
-            seen_blobs.add(blob)
-            data = git_output(root, ["cat-file", "blob", blob])
-            if len(data) > 10_000_000:
-                skipped += 1
-                continue
-            findings.extend(scan_text(decode(data), path, history=True))
-    return findings, skipped
+    rows = []
+    command = ["git", "-C", root, "log", "--all", "--no-ext-diff", "--text", "-U0", "--format=commit %H", "-p"]
+    try:
+        process = subprocess.Popen(command, stdout=subprocess.PIPE, stderr=subprocess.PIPE)
+    except FileNotFoundError:
+        raise RuntimeError("git is not installed")
+    commit = path = ""
+    number = 0
+    for raw in process.stdout:
+        line = raw.decode("utf-8", errors="replace").rstrip("\n")
+        if line.startswith("commit ") and len(line) == 47:
+            commit = line[7:15]
+            path = ""
+        elif line.startswith("diff --git "):
+            path = ""
+        elif line.startswith("+++ "):
+            path = line[6:] if line.startswith("+++ b/") else ""
+            if path and is_env_file(path):
+                rows.append(("commit " + commit, path, "-", "Environment file", "high", "not shown"))
+        elif line.startswith("@@"):
+            match = re.search(r"\+(\d+)", line)
+            number = int(match.group(1)) if match else 0
+        elif line.startswith("+") and path:
+            for detector, confidence, shown in scan_line(line[1:]):
+                rows.append(("commit " + commit, path, str(number), detector, confidence, shown))
+            number += 1
+    error = process.stderr.read().decode("utf-8", errors="replace")
+    if process.wait() != 0:
+        raise RuntimeError("git log failed: " + error.strip().splitlines()[-1] if error.strip() else "git log failed")
+    return rows
 
-def render(rows, skipped):
-    lines = ["| File or commit | Line | Detector | Confidence | Source |", "|---|---:|---|---|---|"]
-    for row in sorted(set(tuple(item) for item in rows)):
-        lines.append("| " + " | ".join(value.replace("|", "\\|") for value in row) + " |")
-    lines.extend(["", "Files skipped: " + str(skipped)])
+
+def render(rows, notes):
+    lines = ["| Source | File | Line | Detector | Confidence | Value (redacted) |", "|---|---|---:|---|---|---|"]
+    for row in sorted(set(rows)):
+        lines.append("| " + " | ".join(v.replace("|", "\\|") for v in row) + " |")
+    lines.append("")
+    lines.append("Findings: " + str(len(set(rows))))
+    lines.extend(notes)
     return "\n".join(lines) + "\n"
 
+
 def main():
-    parser = argparse.ArgumentParser()
+    parser = argparse.ArgumentParser(description="Built-in secret scanner (fallback when gitleaks or trufflehog is missing).")
     parser.add_argument("--root", default=".")
-    scope = parser.add_mutually_exclusive_group()
-    scope.add_argument("--history", dest="history", action="store_true")
-    scope.add_argument("--no-history", dest="history", action="store_false")
-    parser.set_defaults(history=True)
+    parser.add_argument("--no-history", action="store_true")
     parser.add_argument("--output")
     args = parser.parse_args()
     root = os.path.abspath(args.root)
     if not os.path.isdir(root):
-        print("Error: --root must be an accessible directory.", file=sys.stderr)
+        print("Error: --root is not a directory", file=sys.stderr)
         return 2
+    notes = []
     try:
         rows, skipped = scan_worktree(root)
-        if args.history:
-            history_rows, history_skipped = scan_history(root)
-            rows.extend(history_rows)
-            skipped += history_skipped
+        if skipped:
+            notes.append("Skipped files (scan incomplete): " + ", ".join(skipped))
+        if args.no_history:
+            notes.append("History NOT scanned (--no-history).")
+        elif os.path.isdir(os.path.join(root, ".git")):
+            rows.extend(scan_history(root))
+        else:
+            notes.append("History NOT scanned: no .git directory in root.")
     except RuntimeError as error:
         print("Error: " + str(error), file=sys.stderr)
         return 2
-    output = render(rows, skipped)
+    output = render(rows, notes)
     if args.output:
-        with open(args.output, "w", encoding="utf-8") as handle:
+        fd = os.open(args.output, os.O_WRONLY | os.O_CREAT | os.O_TRUNC, 0o600)
+        with os.fdopen(fd, "w", encoding="utf-8") as handle:
             handle.write(output)
+        print("Findings: " + str(len(set(rows))) + " (report written to " + args.output + ")")
     else:
         sys.stdout.write(output)
-    return 0
+    return 1 if rows else 0
+
 
 if __name__ == "__main__":
     raise SystemExit(main())

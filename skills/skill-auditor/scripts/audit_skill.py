@@ -6,33 +6,30 @@ import re
 from pathlib import Path
 
 PERSONAL_PATH = re.compile(r"(?:/" + r"home/[^/\s]+|/" + r"Users/[^/\s]+|[A-Z]:\\Users\\[^\\\s]+)")
-DEFAULT_CATEGORIES = {
-    "dev-workflow",
-    "testing",
-    "linux",
-    "productivity",
-    "learning",
-    "documents",
-    "design",
-    "writing",
-    "ai-agents",
-    "security",
-    "meta",
-}
 
 def read_frontmatter(text):
     if not text.startswith("---\n"):
-        return {}, ""
+        return {}, text
     match = re.search(r"(?m)^---\s*$", text[4:])
     if not match:
-        return {}, ""
-    block = text[4:4 + match.start()]
+        return {}, text
+    block = text[4:4 + match.start()].splitlines()
     body = text[4 + match.end():]
     values = {}
-    for line in block.splitlines():
-        found = re.match(r"^([A-Za-z][A-Za-z0-9_-]*):\s*(.*)$", line)
-        if found:
-            values[found.group(1)] = found.group(2).strip().strip("\"'")
+    index = 0
+    while index < len(block):
+        found = re.match(r"^([A-Za-z][A-Za-z0-9_-]*):\s*(.*)$", block[index])
+        index += 1
+        if not found:
+            continue
+        key, value = found.group(1), found.group(2).strip()
+        if value in {">", "|", ">-", "|-"}:
+            parts = []
+            while index < len(block) and (not block[index].strip() or block[index][0] in " \t"):
+                parts.append(block[index].strip())
+                index += 1
+            value = " ".join(part for part in parts if part)
+        values[key] = value.strip("\"'")
     return values, body
 
 def read_metadata(path):
@@ -53,31 +50,13 @@ def read_metadata(path):
     return values
 
 def load_categories(skill):
-    skill = Path(skill).resolve()
-    warnings = []
-    for parent in (skill, *skill.parents):
-        categories_path = parent / "catalog" / "categories.yaml"
-        if categories_path.is_file():
-            categories = set()
-            for line in categories_path.read_text(encoding="utf-8", errors="replace").splitlines():
-                found = re.match(r"^\s*(?:-\s*)?id:\s*([a-z][a-z0-9-]*)\s*$", line)
-                if not found:
-                    found = re.match(r"^\s*(?:-\s*)?([a-z][a-z0-9-]*)\s*:\s*(?:.*)?$", line)
-                if found:
-                    categories.add(found.group(1))
+    for parent in (skill.resolve(), *skill.resolve().parents):
+        path = parent / "catalog" / "categories.yaml"
+        if path.is_file():
+            categories = set(re.findall(r"\bid:\s*([a-z][a-z0-9-]*)", path.read_text(encoding="utf-8", errors="replace")))
             if categories:
-                return categories, "catalog/categories.yaml", warnings
-            warnings.append("A category catalog was found but contained no readable category ids.")
-        contract_path = parent / "CONTRACT.md"
-        if contract_path.is_file():
-            text = contract_path.read_text(encoding="utf-8", errors="replace")
-            match = re.search(r"(?ms)^## Categories\b(.*?)(?=^## |\Z)", text)
-            categories = set(re.findall(r"(?m)^-\s+([a-z][a-z0-9-]*):", match.group(1))) if match else set()
-            if categories:
-                return categories, "CONTRACT.md", warnings
-            warnings.append("A contract was found but contained no readable category list.")
-    warnings.append("No usable category source was found; validation used the built-in contract category set.")
-    return set(DEFAULT_CATEGORIES), "built-in contract defaults", warnings
+                return categories, "catalog/categories.yaml", []
+    return set(), "none", ["catalog/categories.yaml not found; category not validated."]
 
 def add(checks, name, score, maximum, evidence, suggestion):
     status = "pass" if score == maximum else "needs work" if score else "fail"
@@ -110,11 +89,11 @@ def audit(skill):
     if not 80 <= len(description) <= 500:
         description_score -= 7
         description_issues.append("Keep the description between 80 and 500 characters.")
-    has_purpose = any(phrase in description.lower() for phrase in ("scan", "audit", "find", "review", "detect", "check", "scrub"))
-    has_trigger = any(phrase in description.lower() for phrase in ("use when", "when asked", "before ", "when reviewing", "when you"))
+    has_purpose = len(description.split()) >= 8
+    has_trigger = bool(re.search(r"(?i)\b(use (?:when|for|this|it|before|after|whenever)|when (?:the user|asked|asking|you)|triggers?\b|whenever|before |after |if the user)", description))
     if not has_purpose:
         description_score -= 4
-        description_issues.append("State the task the skill performs.")
+        description_issues.append("State the task the skill performs in one full sentence.")
     if not has_trigger:
         description_score -= 4
         description_issues.append("Add a clear use-when sentence with concrete trigger phrases.")
@@ -133,14 +112,14 @@ def audit(skill):
         procedure_issues.append("Add an imperative, numbered procedure under ## Procedure.")
     add(checks, "Procedure quality", procedure_score, 20, "body lines=" + str(body_lines) + ", procedure heading=" + str(procedure) + ", numbered steps=" + str(ordered_steps), " ".join(procedure_issues) or "Keep the ordered procedure concise and actionable.")
 
-    safety_section = re.search(r"(?m)^## Safety\s*$", body) is not None
+    safety_section = re.search(r"(?im)^#{1,4}\s+.*(safety|rules|guardrail|constraint|important|do not|never)", body) is not None
     approval_rule = bool(re.search(r"(?i)(approval|approved|permission|authorization)", body))
     sensitive_rule = bool(re.search(r"(?i)(redact|sensitive|personal data|secret|privacy)", body))
     safety_score = 15
     safety_issues = []
     if not safety_section:
         safety_score -= 5
-        safety_issues.append("Add a ## Safety section.")
+        safety_issues.append("Add a Safety or Rules section.")
     if not approval_rule:
         safety_score -= 5
         safety_issues.append("State which changes or destructive actions require approval.")
@@ -179,7 +158,7 @@ def audit(skill):
     add(checks, "Progressive disclosure", disclosure_score, 10, "SKILL.md bytes=" + str(len(text.encode("utf-8"))) + ", sections=" + str(body.count("## ")), " ".join(disclosure_issues) or "Keep the main instructions focused and move lengthy references out.")
 
     categories, category_source, warnings = load_categories(skill)
-    category_ok = metadata.get("category") in categories
+    category_ok = metadata.get("category") in categories if categories else bool(metadata.get("category"))
     origin_ok = metadata.get("origin") in {"original", "new"}
     tags_ok = metadata.get("tags", "").startswith("[") and metadata.get("tags", "").endswith("]")
     requires_ok = metadata.get("requires", "").startswith("[") and metadata.get("requires", "").endswith("]")
@@ -206,22 +185,26 @@ def markdown(result):
     for row in result["checks"]:
         values = [row["check"], str(row["score"]) + "/" + str(row["maximum"]), row["status"], row["evidence"], row["suggestion"]]
         lines.append("| " + " | ".join(str(value).replace("|", "\\|") for value in values) + " |")
+    lines.extend("" if not result["warnings"] else ["", "Warnings: " + "; ".join(result["warnings"])])
     lines.extend(["", "Total: " + str(result["total"]) + "/" + str(result["maximum"])])
     blocking = [row for row in result["checks"] if row["status"] == "fail"]
     lines.extend(["", "Blocking issues: " + ("; ".join(row["check"] for row in blocking) if blocking else "None")])
     return "\n".join(lines) + "\n"
 
 def main():
-    parser = argparse.ArgumentParser()
+    parser = argparse.ArgumentParser(description="Mechanical quality checks for an Agent Skill folder.")
     parser.add_argument("--skill", required=True)
     parser.add_argument("--json")
     args = parser.parse_args()
+    if not os.path.isfile(os.path.join(args.skill, "SKILL.md")):
+        print("Error: no SKILL.md in " + args.skill)
+        return 2
     result = audit(args.skill)
     print(markdown(result), end="")
     if args.json:
         with open(args.json, "w", encoding="utf-8") as handle:
             json.dump(result, handle, indent=2)
-    return 0
+    return 1 if any(row["status"] == "fail" for row in result["checks"]) else 0
 
 if __name__ == "__main__":
     raise SystemExit(main())

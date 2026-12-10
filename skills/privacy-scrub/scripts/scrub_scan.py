@@ -6,176 +6,181 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 import xml.etree.ElementTree as ET
 import zipfile
-from pathlib import PureWindowsPath
 
-EMAIL = re.compile(r"(?<![\w.-])[A-Za-z0-9.!$%&'*+/=?^_`{|}~-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+(?![\w.-])")
-PHONE = re.compile(r"(?<!\d)(?:\+\d{1,3}[ .-]?)?(?:\(?\d{2,4}\)?[ .-]?)\d{3}[ .-]?\d{3,4}(?!\d)")
-IPV4 = re.compile(r"\b(?:\d{1,3}\.){3}\d{1,3}\b")
-IPV6 = re.compile(r"(?<![:\w])(?:[0-9A-Fa-f]{1,4}:){2,7}[0-9A-Fa-f]{0,4}(?![:\w])")
-HOME = re.compile(r"(?:/(?:home|Users)/[^/\s]+|[A-Za-z]:\\Users\\[^\\\s]+)")
-HOSTNAME = re.compile(r"\b(?:[A-Za-z0-9](?:[A-Za-z0-9-]{0,61}[A-Za-z0-9])?\.)+(?:[A-Za-z]{2,63}|local)\b", re.I)
-PDF_AUTHOR = re.compile(r"/Author\s*\(([^)]{1,200})\)")
-SKIPPED_DIRS = {".git", ".hg", ".svn"}
+EMAIL = re.compile(r"(?<![\w.+-])[A-Za-z0-9._%+-]+@([A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,})\b")
+SAFE_EMAIL_DOMAIN = re.compile(r"(?i)(?:^|\.)(?:example\.(?:com|org|net)|[a-z]+\.invalid|[a-z]+\.test|localhost|users\.noreply\.github\.com)$")
+PHONE = re.compile(r"(?<![\w.:/-])(?:\+\d{1,3}[ .-]?)?(?:\(\d{2,4}\)[ .-]?|\d{2,4}[ .-])\d{2,4}[ .-]\d{2,4}(?:[ .-]\d{2,4})?(?![\w.:/-])")
+PLUS_PHONE = re.compile(r"(?<![\w])\+\d{8,14}(?!\d)")
+IPV4 = re.compile(r"(?<![\w.])(?:\d{1,3}\.){3}\d{1,3}(?![\w.]*\w)")
+IPV6 = re.compile(r"(?<![\w:])(?:[0-9A-Fa-f]{1,4}:){3,7}[0-9A-Fa-f]{1,4}(?![\w:])|(?<![\w:])(?:[0-9A-Fa-f]{1,4}:){1,6}:[0-9A-Fa-f]{1,4}(?![\w:])")
+HOME = re.compile(r"(?:/home/[A-Za-z0-9._-]+|/Users/[A-Za-z0-9._ -]+?(?=/)|[A-Za-z]:\\Users\\[A-Za-z0-9._-]+)")
+HOST = re.compile(r"(?<![\w.-])(?:[A-Za-z0-9-]+\.)+(?:local|lan|home|internal|corp|localdomain|intranet)\b", re.I)
+PDF_META = re.compile(rb"/(Author|Creator|Producer)\s*\(([^)]{1,200})\)")
+SKIPPED_DIRS = {".git", ".hg", ".svn", "node_modules", "__pycache__"}
+IMAGES = (".jpg", ".jpeg", ".png", ".tif", ".tiff", ".heic", ".webp")
+OFFICE = (".docx", ".xlsx", ".pptx", ".odt", ".ods", ".odp")
+LEGACY = (".doc", ".xls", ".ppt")
+DOC_RANGES = [ipaddress.ip_network(n) for n in ("192.0.2.0/24", "198.51.100.0/24", "203.0.113.0/24")]
+MAX_SIZE = 20_000_000
 
-def valid_ip(value):
+
+def mask(value):
+    return value[:2] + "... (" + str(len(value)) + " chars)"
+
+
+def ip_finding(text):
     try:
-        ipaddress.ip_address(value)
-        return True
+        ip = ipaddress.ip_address(text)
     except ValueError:
-        return False
+        return None
+    if ip.is_loopback or ip.is_unspecified or ip.is_multicast or any(ip in net for net in DOC_RANGES if ip.version == 4):
+        return None
+    kind = "private" if ip.is_private or ip.is_link_local else "public"
+    return "IPv" + str(ip.version) + " address (" + kind + ")"
 
-def decode(data):
-    try:
-        return data.decode("utf-8")
-    except UnicodeDecodeError:
-        return data.decode("latin-1", errors="replace")
 
-def exiftool_rows(path, image):
-    executable = shutil.which("exiftool")
-    if not executable:
+def scan_text(text, path, names):
+    rows = []
+    for number, line in enumerate(text.splitlines(), 1):
+        where = (path, str(number))
+        for match in EMAIL.finditer(line):
+            if not SAFE_EMAIL_DOMAIN.search(match.group(1)):
+                rows.append(where + ("Email address", mask(match.group(0)), "[EMAIL]"))
+        for pattern in (PHONE, PLUS_PHONE):
+            for match in pattern.finditer(line):
+                digits = re.sub(r"\D", "", match.group(0))
+                if 9 <= len(digits) <= 15 and not re.fullmatch(r"\d{4}[ .-]\d{2}[ .-]\d{2}", match.group(0)):
+                    rows.append(where + ("Phone number", mask(match.group(0)), "[PHONE]"))
+        for pattern in (IPV4, IPV6):
+            for match in pattern.finditer(line):
+                kind = ip_finding(match.group(0))
+                if kind:
+                    rows.append(where + (kind, mask(match.group(0)), "192.0.2.1" if ":" not in match.group(0) else "2001:db8::1"))
+        for match in HOME.finditer(line):
+            rows.append(where + ("Absolute home path", mask(match.group(0)), "~"))
+        for match in HOST.finditer(line):
+            rows.append(where + ("Internal hostname", mask(match.group(0)), "host.example.invalid"))
+        for name in names:
+            if re.search(r"(?<!\w)" + re.escape(name) + r"(?!\w)", line, re.I):
+                rows.append(where + ("Supplied personal name", mask(name), "[PERSON]"))
+    return rows
+
+
+def exiftool_rows(path, relative, image):
+    exe = shutil.which("exiftool")
+    if not exe:
         return [], True
-    requested = ["-GPSLatitude", "-GPSLongitude", "-GPSPosition", "-Artist", "-Copyright"] if image else ["-Author", "-Creator", "-Producer", "-Subject"]
+    fields = ["-GPSLatitude", "-GPSLongitude", "-Artist", "-Copyright", "-OwnerName", "-SerialNumber", "-Author", "-Creator", "-LastModifiedBy"]
     try:
-        result = subprocess.run([executable, "-j", *requested, path], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, check=True)
+        result = subprocess.run([exe, "-j", "-n", *fields, path], stdout=subprocess.PIPE, stderr=subprocess.DEVNULL, check=True)
         data = json.loads(result.stdout.decode("utf-8", errors="replace"))
     except (subprocess.CalledProcessError, json.JSONDecodeError, OSError):
         return [], True
     rows = []
-    if data:
-        sensitive = {"GPSLatitude", "GPSLongitude", "GPSPosition", "Artist", "Copyright"} if image else {"Author", "Creator", "Producer", "Subject"}
-        for key, value in data[0].items():
-            if key in sensitive:
-                label = "GPS metadata" if key.startswith("GPS") else "Image author/copyright metadata" if image else "PDF author or document metadata"
-                rows.append([path, "-", label, "[REDACTED]"])
+    for key, value in (data[0] if data else {}).items():
+        if key == "SourceFile" or value in ("", None):
+            continue
+        label = "GPS location in " if key.startswith("GPS") else "Identity metadata (" + key + ") in "
+        rows.append((relative, "-", label + ("image" if image else "document"), mask(str(value)), "strip with exiftool -all="))
     return rows, False
 
-def office_metadata_rows(path):
+
+def office_rows(path, relative):
     rows = []
-    if not path.lower().endswith((".docx", ".xlsx", ".pptx", ".odt", ".ods", ".odp")):
-        return rows, False
+    wanted = {"creator", "lastmodifiedby", "initial-creator", "author", "manager", "company"}
     try:
         with zipfile.ZipFile(path) as archive:
-            names = set(archive.namelist())
-            candidates = [name for name in names if name.endswith(("core.xml", "extended.xml", "meta.xml"))]
-            for name in candidates:
-                root = ET.fromstring(archive.read(name))
-                local_names = {"creator", "lastmodifiedby", "initial-creator", "title", "author", "manager", "company"}
-                if any(element.tag.rsplit("}", 1)[-1].lower() in local_names and (element.text or "").strip() for element in root.iter()):
-                    rows.append([path, "-", "Office document author or identity metadata", "[REDACTED]"])
-    except (zipfile.BadZipFile, OSError, KeyError, ET.ParseError):
+            for name in archive.namelist():
+                if name.endswith(("core.xml", "app.xml", "meta.xml")):
+                    for element in ET.fromstring(archive.read(name)).iter():
+                        tag = element.tag.rsplit("}", 1)[-1].lower()
+                        if tag in wanted and (element.text or "").strip():
+                            rows.append((relative, "-", "Document author metadata (" + tag + ")", mask(element.text.strip()), "remove author properties"))
+    except (zipfile.BadZipFile, OSError, ET.ParseError):
         return rows, True
     return rows, False
 
-def scan_text(text, path, names):
-    rows = []
-    for line_number, line in enumerate(text.splitlines(), 1):
-        for match in EMAIL.findall(line):
-            rows.append([path, str(line_number), "Email address", "example.invalid"])
-        for match in PHONE.findall(line):
-            rows.append([path, str(line_number), "Phone number", "[REDACTED]"])
-        for match in IPV4.findall(line):
-            if valid_ip(match):
-                rows.append([path, str(line_number), "IPv4 address", "[REDACTED]"])
-        for match in IPV6.findall(line):
-            if valid_ip(match):
-                rows.append([path, str(line_number), "IPv6 address", "[REDACTED]"])
-        for match in HOME.findall(line):
-            rows.append([path, str(line_number), "Absolute home path", "~"])
-        for match in HOSTNAME.findall(line):
-            rows.append([path, str(line_number), "Hostname or domain", "[HOSTNAME_REDACTED]"])
-        for name in names:
-            if name and re.search(r"(?<!\w)" + re.escape(name) + r"(?!\w)", line, re.I):
-                rows.append([path, str(line_number), "Supplied personal name", "[PERSON]"])
-    return rows
 
 def scan(root, names):
     rows = []
-    skipped = 0
-    def walk_error(_):
-        nonlocal skipped
-        skipped += 1
-    for directory, dirs, files in os.walk(root, onerror=walk_error):
-        kept_dirs = []
-        for name in dirs:
-            path = os.path.join(directory, name)
-            if name in SKIPPED_DIRS:
-                continue
-            if os.path.islink(path):
-                skipped += 1
-                continue
-            kept_dirs.append(name)
-        dirs[:] = kept_dirs
-        for name in files:
+    skipped = []
+    for directory, dirs, files in os.walk(root):
+        dirs[:] = sorted(d for d in dirs if d not in SKIPPED_DIRS and not os.path.islink(os.path.join(directory, d)))
+        for name in sorted(files):
             path = os.path.join(directory, name)
             relative = os.path.relpath(path, root)
+            lower = name.lower()
+            if os.path.islink(path):
+                continue
             try:
-                if os.path.islink(path):
-                    skipped += 1
+                if os.path.getsize(path) > MAX_SIZE:
+                    skipped.append(relative + " (too large)")
                     continue
-                if os.path.getsize(path) > 20_000_000:
-                    skipped += 1
+                if lower.endswith(IMAGES) or lower.endswith(LEGACY):
+                    found, incomplete = exiftool_rows(path, relative, lower.endswith(IMAGES))
+                    rows.extend(found)
+                    if incomplete:
+                        skipped.append(relative + " (metadata needs exiftool)")
                     continue
-                if name.lower().endswith((".jpg", ".jpeg", ".png", ".tiff", ".tif", ".heic", ".webp")):
-                    metadata_rows, incomplete = exiftool_rows(path, True)
-                    rows.extend([[relative, line, finding, replacement] for _, line, finding, replacement in metadata_rows])
-                    skipped += int(incomplete)
+                if lower.endswith(OFFICE):
+                    found, incomplete = office_rows(path, relative)
+                    rows.extend(found)
+                    if incomplete:
+                        skipped.append(relative + " (unreadable archive)")
                     continue
-                legacy_office = name.lower().endswith((".doc", ".xls", ".ppt"))
-                if legacy_office:
-                    metadata_rows, incomplete = exiftool_rows(path, False)
-                    rows.extend([[relative, line, finding, replacement] for _, line, finding, replacement in metadata_rows])
-                    skipped += int(incomplete)
-                else:
-                    office_rows, office_incomplete = office_metadata_rows(path)
-                    rows.extend([[relative, line, finding, replacement] for _, line, finding, replacement in office_rows])
-                    skipped += int(office_incomplete)
                 with open(path, "rb") as handle:
-                    text = decode(handle.read())
-                rows.extend(scan_text(text, relative, names))
-                if name.lower().endswith(".pdf"):
-                    metadata_rows, incomplete = exiftool_rows(path, False)
-                    rows.extend([[relative, line, finding, replacement] for _, line, finding, replacement in metadata_rows])
-                    skipped += int(incomplete)
-                    for match in PDF_AUTHOR.findall(text):
-                        rows.append([relative, "-", "PDF author metadata", "[REDACTED]"])
-            except (OSError, PermissionError):
-                skipped += 1
-    return sorted(set(tuple(row) for row in rows)), skipped
+                    data = handle.read()
+            except OSError:
+                skipped.append(relative + " (unreadable)")
+                continue
+            if lower.endswith(".pdf"):
+                for key, value in PDF_META.findall(data):
+                    rows.append((relative, "-", "PDF metadata (" + key.decode() + ")", mask(value.decode("latin-1")), "remove author metadata"))
+                continue
+            if b"\0" in data[:8192]:
+                continue
+            rows.extend(scan_text(data.decode("utf-8", errors="replace"), relative, names))
+    return sorted(set(rows)), skipped
 
-def markdown(rows, skipped):
-    lines = ["| File | Line | Finding | Suggested replacement |", "|---|---:|---|---|"]
+
+def render(rows, skipped):
+    lines = ["| File | Line | Finding | Value (masked) | Suggested replacement |", "|---|---:|---|---|---|"]
     for row in rows:
-        lines.append("| " + " | ".join(str(value).replace("|", "\\|") for value in row) + " |")
-    lines.extend(["", "Items not fully scanned: " + str(skipped)])
+        lines.append("| " + " | ".join(str(v).replace("|", "\\|") for v in row) + " |")
+    lines.extend(["", "Findings: " + str(len(rows))])
+    if skipped:
+        lines.append("Not fully scanned: " + ", ".join(skipped))
     return "\n".join(lines) + "\n"
 
+
 def main():
-    parser = argparse.ArgumentParser()
+    parser = argparse.ArgumentParser(description="Find personal data and identifying metadata before publishing.")
     parser.add_argument("--root", default=".")
     parser.add_argument("--names", default="")
     parser.add_argument("--output")
     parser.add_argument("--json")
     args = parser.parse_args()
     if not os.path.isdir(args.root):
-        parser.error("--root must be an accessible directory")
-    names = [value.strip() for value in args.names.split(",") if value.strip()]
-    rows, skipped = scan(args.root, names)
-    rendered = markdown(rows, skipped)
+        print("Error: --root is not a directory", file=sys.stderr)
+        return 2
+    names = [n.strip() for n in args.names.split(",") if n.strip()]
+    rows, skipped = scan(os.path.abspath(args.root), names)
+    text = render(rows, skipped)
     if args.output:
         with open(args.output, "w", encoding="utf-8") as handle:
-            handle.write(rendered)
+            handle.write(text)
+        print("Findings: " + str(len(rows)) + " (report written to " + args.output + ")")
     else:
-        print(rendered, end="")
+        sys.stdout.write(text)
     if args.json:
-        payload = {
-            "findings": [{"file": row[0], "line": row[1], "finding": row[2], "suggested_replacement": row[3]} for row in rows],
-            "items_not_fully_scanned": skipped,
-        }
+        keys = ("file", "line", "finding", "value_masked", "suggested_replacement")
         with open(args.json, "w", encoding="utf-8") as handle:
-            json.dump(payload, handle, indent=2)
-    return 0
+            json.dump({"findings": [dict(zip(keys, row)) for row in rows], "not_fully_scanned": skipped}, handle, indent=2)
+    return 1 if rows else 0
+
 
 if __name__ == "__main__":
     raise SystemExit(main())
