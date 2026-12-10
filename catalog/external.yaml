@@ -1,0 +1,509 @@
+skills:
+- id: anthropics-academy-guide
+  name: academy-guide
+  author: Anthropic
+  license: Apache-2.0 / source-available (see repo)
+  repo: https://github.com/anthropics/skills
+  path: skills/academy-guide
+  branch: main
+  category: meta
+  tags: []
+  lang: en
+  summary:
+    en: 'Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product — it recommends matching courses, tutorials, and use cases from Claude Academy (academy.claude.com),
+      Anthropic''s learning hub. Trigger on: "how do I", "how can I", "getting started with", "'
+    sk: ''
+- id: anthropics-algorithmic-art
+  name: algorithmic-art
+  author: Anthropic
+  license: Apache-2.0 / source-available (see repo)
+  repo: https://github.com/anthropics/skills
+  path: skills/algorithmic-art
+  branch: main
+  category: design
+  tags: []
+  lang: en
+  summary:
+    en: Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields,
+      or particle systems. Create original algorithmic art rather than copying existing artists' work to avo
+    sk: ''
+- id: anthropics-brand-guidelines
+  name: brand-guidelines
+  author: Anthropic
+  license: Apache-2.0 / source-available (see repo)
+  repo: https://github.com/anthropics/skills
+  path: skills/brand-guidelines
+  branch: main
+  category: design
+  tags: []
+  lang: en
+  summary:
+    en: Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting,
+      or company design standards apply.
+    sk: ''
+- id: anthropics-canvas-design
+  name: canvas-design
+  author: Anthropic
+  license: Apache-2.0 / source-available (see repo)
+  repo: https://github.com/anthropics/skills
+  path: skills/canvas-design
+  branch: main
+  category: design
+  tags: []
+  lang: en
+  summary:
+    en: Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create
+      original visual designs, never copying existing artists' work to avoid copyright violations.
+    sk: ''
+- id: anthropics-claude-api
+  name: claude-api
+  author: Anthropic
+  license: Apache-2.0 / source-available (see repo)
+  repo: https://github.com/anthropics/skills
+  path: skills/claude-api
+  branch: main
+  category: ai-agents
+  tags: []
+  lang: en
+  summary:
+    en: 'Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER — read BEFORE opening the target file;
+      don''t skip because it "looks like a one-liner" — whenever: the prompt names Claude/Anthropic in any fo'
+    sk: ''
+- id: anthropics-discernment-nudge
+  name: discernment-nudge
+  author: Anthropic
+  license: Apache-2.0 / source-available (see repo)
+  repo: https://github.com/anthropics/skills
+  path: skills/discernment-nudge
+  branch: main
+  category: meta
+  tags: []
+  lang: en
+  summary:
+    en: After you give a substantive answer or draft that the user may act on — advice or recommendations, drafted artifacts such as goals, plans, pitches, proposals, or emails, estimates or projections,
+      analysis or interpretation of data, factual claims they may rely on, or a multi-step argument — invoke t
+    sk: ''
+- id: anthropics-doc-coauthoring
+  name: doc-coauthoring
+  author: Anthropic
+  license: Apache-2.0 / source-available (see repo)
+  repo: https://github.com/anthropics/skills
+  path: skills/doc-coauthoring
+  branch: main
+  category: writing
+  tags: []
+  lang: en
+  summary:
+    en: Guide users through a structured workflow for co-authoring documentation. Use when user wants to write documentation, proposals, technical specs, decision docs, or similar structured content. This
+      workflow helps users efficiently transfer context, refine content through iteration, and verify the doc
+    sk: ''
+- id: anthropics-docx
+  name: docx
+  author: Anthropic
+  license: Apache-2.0 / source-available (see repo)
+  repo: https://github.com/anthropics/skills
+  path: skills/docx
+  branch: main
+  category: documents
+  tags: []
+  lang: en
+  summary:
+    en: 'Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of ''Word doc'', ''word document'',
+      ''.docx'', ''.dotx'', or requests to produce professional documents with formatting like tables of conte'
+    sk: ''
+- id: anthropics-frontend-design
+  name: frontend-design
+  author: Anthropic
+  license: Apache-2.0 / source-available (see repo)
+  repo: https://github.com/anthropics/skills
+  path: skills/frontend-design
+  branch: main
+  category: design
+  tags: []
+  lang: en
+  summary:
+    en: Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. Helps with aesthetic direction, typography, and making choices that don't read as templated
+      defaults.
+    sk: ''
+- id: anthropics-internal-comms
+  name: internal-comms
+  author: Anthropic
+  license: Apache-2.0 / source-available (see repo)
+  repo: https://github.com/anthropics/skills
+  path: skills/internal-comms
+  branch: main
+  category: writing
+  tags: []
+  lang: en
+  summary:
+    en: A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal
+      communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident rep
+    sk: ''
+- id: anthropics-mcp-builder
+  name: mcp-builder
+  author: Anthropic
+  license: Apache-2.0 / source-available (see repo)
+  repo: https://github.com/anthropics/skills
+  path: skills/mcp-builder
+  branch: main
+  category: ai-agents
+  tags: []
+  lang: en
+  summary:
+    en: Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external
+      APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).
+    sk: ''
+- id: anthropics-pdf
+  name: pdf
+  author: Anthropic
+  license: Apache-2.0 / source-available (see repo)
+  repo: https://github.com/anthropics/skills
+  path: skills/pdf
+  branch: main
+  category: documents
+  tags: []
+  lang: en
+  summary:
+    en: Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart,
+      rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, ext
+    sk: ''
+- id: anthropics-pptx
+  name: pptx
+  author: Anthropic
+  license: Apache-2.0 / source-available (see repo)
+  repo: https://github.com/anthropics/skills
+  path: skills/pptx
+  branch: main
+  category: documents
+  tags: []
+  lang: en
+  summary:
+    en: 'Use this skill any time a .pptx or .potx file is involved in any way — as input, output, or both. This includes: creating slide decks, pitch decks, or presentations; reading, parsing, or extracting
+      text from any .pptx or .potx file (even if the extracted content will be used elsewhere, like in an em'
+    sk: ''
+- id: anthropics-skill-creator
+  name: skill-creator
+  author: Anthropic
+  license: Apache-2.0 / source-available (see repo)
+  repo: https://github.com/anthropics/skills
+  path: skills/skill-creator
+  branch: main
+  category: meta
+  tags: []
+  lang: en
+  summary:
+    en: Create new skills, modify and improve existing skills, and measure skill performance. Use when users want to create a skill from scratch, edit, or optimize an existing skill, run evals to test a
+      skill, benchmark skill performance with variance analysis, or optimize a skill's description for better t
+    sk: ''
+- id: anthropics-slack-gif-creator
+  name: slack-gif-creator
+  author: Anthropic
+  license: Apache-2.0 / source-available (see repo)
+  repo: https://github.com/anthropics/skills
+  path: skills/slack-gif-creator
+  branch: main
+  category: design
+  tags: []
+  lang: en
+  summary:
+    en: Knowledge and utilities for creating animated GIFs optimized for Slack. Provides constraints, validation tools, and animation concepts. Use when users request animated GIFs for Slack like "make
+      me a GIF of X doing Y for Slack.
+    sk: ''
+- id: anthropics-theme-factory
+  name: theme-factory
+  author: Anthropic
+  license: Apache-2.0 / source-available (see repo)
+  repo: https://github.com/anthropics/skills
+  path: skills/theme-factory
+  branch: main
+  category: design
+  tags: []
+  lang: en
+  summary:
+    en: Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact
+      that has been creating, or can generate a new theme on-the-fly.
+    sk: ''
+- id: anthropics-web-artifacts-builder
+  name: web-artifacts-builder
+  author: Anthropic
+  license: Apache-2.0 / source-available (see repo)
+  repo: https://github.com/anthropics/skills
+  path: skills/web-artifacts-builder
+  branch: main
+  category: design
+  tags: []
+  lang: en
+  summary:
+    en: Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state
+      management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.
+    sk: ''
+- id: anthropics-webapp-testing
+  name: webapp-testing
+  author: Anthropic
+  license: Apache-2.0 / source-available (see repo)
+  repo: https://github.com/anthropics/skills
+  path: skills/webapp-testing
+  branch: main
+  category: testing
+  tags: []
+  lang: en
+  summary:
+    en: Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser
+      logs.
+    sk: ''
+- id: anthropics-xlsx
+  name: xlsx
+  author: Anthropic
+  license: Apache-2.0 / source-available (see repo)
+  repo: https://github.com/anthropics/skills
+  path: skills/xlsx
+  branch: main
+  category: documents
+  tags: []
+  lang: en
+  summary:
+    en: 'Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file
+      (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spr'
+    sk: ''
+- id: obra-brainstorming
+  name: brainstorming
+  author: Jesse Vincent (obra)
+  license: MIT
+  repo: https://github.com/obra/superpowers
+  path: skills/brainstorming
+  branch: main
+  category: dev-workflow
+  tags: []
+  lang: en
+  summary:
+    en: You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business,
+      a renovation).
+    sk: ''
+- id: obra-diagnosing-superpowers
+  name: diagnosing-superpowers
+  author: Jesse Vincent (obra)
+  license: MIT
+  repo: https://github.com/obra/superpowers
+  path: skills/diagnosing-superpowers
+  branch: main
+  category: meta
+  tags: []
+  lang: en
+  summary:
+    en: 'Use when a superpowers session went wrong and your human partner wants to know why — repeated work, ignored plans, stumbles, poor results, a skill that didn''t fire, "it took too long", "why is
+      it so expensive", "what is it doing" — or wants to build a bug report for the superpowers maintainers, for '
+    sk: ''
+- id: obra-dispatching-parallel-agents
+  name: dispatching-parallel-agents
+  author: Jesse Vincent (obra)
+  license: MIT
+  repo: https://github.com/obra/superpowers
+  path: skills/dispatching-parallel-agents
+  branch: main
+  category: ai-agents
+  tags: []
+  lang: en
+  summary:
+    en: Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies
+    sk: ''
+- id: obra-executing-plans
+  name: executing-plans
+  author: Jesse Vincent (obra)
+  license: MIT
+  repo: https://github.com/obra/superpowers
+  path: skills/executing-plans
+  branch: main
+  category: dev-workflow
+  tags: []
+  lang: en
+  summary:
+    en: Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available
+    sk: ''
+- id: obra-finishing-a-development-branch
+  name: finishing-a-development-branch
+  author: Jesse Vincent (obra)
+  license: MIT
+  repo: https://github.com/obra/superpowers
+  path: skills/finishing-a-development-branch
+  branch: main
+  category: dev-workflow
+  tags: []
+  lang: en
+  summary:
+    en: Use when implementation is complete, all tests pass, and you need to decide how to integrate the work
+    sk: ''
+- id: obra-receiving-code-review
+  name: receiving-code-review
+  author: Jesse Vincent (obra)
+  license: MIT
+  repo: https://github.com/obra/superpowers
+  path: skills/receiving-code-review
+  branch: main
+  category: dev-workflow
+  tags: []
+  lang: en
+  summary:
+    en: Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative
+      agreement or blind implementation
+    sk: ''
+- id: obra-requesting-code-review
+  name: requesting-code-review
+  author: Jesse Vincent (obra)
+  license: MIT
+  repo: https://github.com/obra/superpowers
+  path: skills/requesting-code-review
+  branch: main
+  category: dev-workflow
+  tags: []
+  lang: en
+  summary:
+    en: Use when completing tasks, implementing major features, or before merging to verify work meets requirements
+    sk: ''
+- id: obra-subagent-driven-development
+  name: subagent-driven-development
+  author: Jesse Vincent (obra)
+  license: MIT
+  repo: https://github.com/obra/superpowers
+  path: skills/subagent-driven-development
+  branch: main
+  category: ai-agents
+  tags: []
+  lang: en
+  summary:
+    en: Use when executing implementation plans with independent tasks in the current session
+    sk: ''
+- id: obra-systematic-debugging
+  name: systematic-debugging
+  author: Jesse Vincent (obra)
+  license: MIT
+  repo: https://github.com/obra/superpowers
+  path: skills/systematic-debugging
+  branch: main
+  category: dev-workflow
+  tags: []
+  lang: en
+  summary:
+    en: Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes
+    sk: ''
+- id: obra-test-driven-development
+  name: test-driven-development
+  author: Jesse Vincent (obra)
+  license: MIT
+  repo: https://github.com/obra/superpowers
+  path: skills/test-driven-development
+  branch: main
+  category: testing
+  tags: []
+  lang: en
+  summary:
+    en: Use when implementing any feature or bugfix, before writing implementation code
+    sk: ''
+- id: obra-using-git-worktrees
+  name: using-git-worktrees
+  author: Jesse Vincent (obra)
+  license: MIT
+  repo: https://github.com/obra/superpowers
+  path: skills/using-git-worktrees
+  branch: main
+  category: dev-workflow
+  tags: []
+  lang: en
+  summary:
+    en: Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated workspace exists via native tools or git worktree fallback
+    sk: ''
+- id: obra-using-superpowers
+  name: using-superpowers
+  author: Jesse Vincent (obra)
+  license: MIT
+  repo: https://github.com/obra/superpowers
+  path: skills/using-superpowers
+  branch: main
+  category: meta
+  tags: []
+  lang: en
+  summary:
+    en: Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions
+    sk: ''
+- id: obra-verification-before-completion
+  name: verification-before-completion
+  author: Jesse Vincent (obra)
+  license: MIT
+  repo: https://github.com/obra/superpowers
+  path: skills/verification-before-completion
+  branch: main
+  category: testing
+  tags: []
+  lang: en
+  summary:
+    en: Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence
+      before assertions always
+    sk: ''
+- id: obra-writing-plans
+  name: writing-plans
+  author: Jesse Vincent (obra)
+  license: MIT
+  repo: https://github.com/obra/superpowers
+  path: skills/writing-plans
+  branch: main
+  category: dev-workflow
+  tags: []
+  lang: en
+  summary:
+    en: Use when you have a spec or requirements for a multi-step task, before touching code
+    sk: ''
+- id: obra-writing-skills
+  name: writing-skills
+  author: Jesse Vincent (obra)
+  license: MIT
+  repo: https://github.com/obra/superpowers
+  path: skills/writing-skills
+  branch: main
+  category: meta
+  tags: []
+  lang: en
+  summary:
+    en: Use when creating new skills, editing existing skills, or verifying skills work before deployment
+    sk: ''
+collections:
+- id: awesome-claude-skills-composio
+  name: awesome-claude-skills (ComposioHQ)
+  url: https://github.com/ComposioHQ/awesome-claude-skills
+  summary:
+    en: Large curated list of Claude Skills, resources and tools.
+    sk: ''
+- id: awesome-claude-skills-travisvn
+  name: awesome-claude-skills (travisvn)
+  url: https://github.com/travisvn/awesome-claude-skills
+  summary:
+    en: Curated list of Claude Skills and tooling, focused on Claude Code workflows.
+    sk: ''
+- id: awesome-claude-code
+  name: awesome-claude-code
+  url: https://github.com/hesreallyhim/awesome-claude-code
+  summary:
+    en: 'Hand-picked Claude Code resources: skills, agents, status lines, plugins and tooling.'
+    sk: ''
+- id: claude-scientific-skills
+  name: claude-scientific-skills (K-Dense)
+  url: https://github.com/K-Dense-AI/claude-scientific-skills
+  summary:
+    en: 170+ validated scientific skills for biology, chemistry, medicine and drug discovery.
+    sk: ''
+- id: claude-plugins-official
+  name: claude-plugins-official
+  url: https://github.com/anthropics/claude-plugins-official
+  summary:
+    en: Official Anthropic-managed directory of Claude Code plugins (many bundle skills).
+    sk: ''
+- id: anthropics-skills
+  name: anthropics/skills
+  url: https://github.com/anthropics/skills
+  summary:
+    en: Anthropic's public Agent Skills repository – document, design and developer skills.
+    sk: ''
+- id: superpowers
+  name: obra/superpowers
+  url: https://github.com/obra/superpowers
+  summary:
+    en: Agentic skills framework and software-development methodology (TDD, planning, debugging, subagents).
+    sk: ''
