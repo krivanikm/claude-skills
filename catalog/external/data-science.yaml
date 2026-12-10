@@ -951,6 +951,23 @@ skills:
   summary:
     en: Captures a hard-won workflow from the current session as a reusable skill so future sessions start already knowing it.
     sk: Uloží náročne získaný postup z aktuálnej relácie ako opakovane použiteľný skill, aby ďalšie relácie začínali už so znalosťou.
+- id: zarazhangrui-codebase-to-course
+  name: codebase-to-course
+  author: zarazhangrui
+  license: see repo
+  repo: https://github.com/zarazhangrui/codebase-to-course
+  path: ''
+  branch: main
+  category: learning
+  tags:
+  - courses
+  - teaching
+  - html
+  lang: en
+  stars: 5878
+  summary:
+    en: Turns any codebase into an interactive single-page HTML course that explains how the code works to non-technical people.
+    sk: Premení ľubovoľný kód na interaktívny HTML kurz na jednej stránke, ktorý vysvetlí fungovanie kódu aj netechnickým ľuďom.
 collections:
 - id: posit-dev-skills
   name: Posit skills

@@ -566,12 +566,6 @@ collections:
   summary:
     en: 'Hand-picked Claude Code resources: skills, agents, status lines, plugins and tooling.'
     sk: 'Ručne vybrané zdroje pre Claude Code: skilly, agenti, stavové riadky, pluginy a nástroje.'
-- id: claude-scientific-skills
-  name: claude-scientific-skills (K-Dense)
-  url: https://github.com/K-Dense-AI/claude-scientific-skills
-  summary:
-    en: 170+ validated scientific skills for biology, chemistry, medicine and drug discovery.
-    sk: Viac ako 170 overených vedeckých skillov pre biológiu, chémiu, medicínu a objavovanie liekov.
 - id: claude-plugins-official
   name: claude-plugins-official
   url: https://github.com/anthropics/claude-plugins-official
