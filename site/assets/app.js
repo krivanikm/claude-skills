@@ -1,110 +1,10 @@
-const I18N = {
-  en: {
-    title: "Claude Skills Encyclopedia",
-    searchPlaceholder: "Search skills, tags, descriptions",
-    searchLabel: "Search skills",
-    heroTitle: "Teach Claude new tricks.",
-    heroText: "Original skills you can install in one line, plus a curated catalog of the best external ones.",
-    statSkills: "skills",
-    statExternal: "external",
-    statOurs: "original",
-    source: "Source",
-    all: "All",
-    ours: "Ours",
-    external: "External",
-    allCategories: "All categories",
-    results: (n) => (n === 1 ? "1 skill" : n + " skills"),
-    emptyTitle: "No skills match",
-    emptyText: "Try a different search or clear the filters.",
-    clearFilters: "Clear filters",
-    moreCategories: (n) => "More categories (" + n + ")",
-    fewerCategories: "Fewer categories",
-    showMore: (n) => "Show " + n + " more",
-    stars: "GitHub stars",
-    badgeOurs: "Ours",
-    badgeNew: "New",
-    badgeExternal: "External",
-    collectionsTitle: "Collections",
-    collectionsText: "Larger lists and hubs worth browsing.",
-    back: "Back to all skills",
-    install: "Install",
-    copy: "Copy",
-    copied: "Copied",
-    viewOnGithub: "View on GitHub",
-    category: "Category",
-    author: "Author",
-    license: "License",
-    requires: "Requires",
-    files: "Files",
-    sourceLabel: "Source",
-    none: "None",
-    documentation: "SKILL.md",
-    loading: "Loading SKILL.md",
-    loadError: "Could not load SKILL.md.",
-    openRaw: "Open SKILL.md on GitHub",
-    notFound: "Skill not found.",
-    footer: "An open catalog of Claude Agent Skills.",
-    footerRepo: "GitHub repository",
-    footerContribute: "Contribute",
-    langLabel: "Language"
-  },
-  sk: {
-    title: "Encyklopédia Claude skillov",
-    searchPlaceholder: "Hľadaj skilly, tagy, popisy",
-    searchLabel: "Hľadať skilly",
-    heroTitle: "Nauč Clauda nové triky.",
-    heroText: "Vlastné skilly na inštaláciu jedným riadkom a kurátorovaný katalóg tých najlepších externých.",
-    statSkills: "skillov",
-    statExternal: "externých",
-    statOurs: "vlastných",
-    source: "Zdroj",
-    all: "Všetky",
-    ours: "Naše",
-    external: "Externé",
-    allCategories: "Všetky kategórie",
-    results: (n) => (n === 1 ? "1 skill" : n >= 2 && n <= 4 ? n + " skilly" : n + " skillov"),
-    emptyTitle: "Nič sme nenašli",
-    emptyText: "Skús iné hľadanie alebo zruš filtre.",
-    clearFilters: "Zrušiť filtre",
-    moreCategories: (n) => "Ďalšie kategórie (" + n + ")",
-    fewerCategories: "Menej kategórií",
-    showMore: (n) => "Zobraziť ďalších " + n,
-    stars: "Hviezdičky na GitHube",
-    badgeOurs: "Naše",
-    badgeNew: "Nové",
-    badgeExternal: "Externé",
-    collectionsTitle: "Kolekcie",
-    collectionsText: "Väčšie zoznamy a rozcestníky, ktoré stoja za pozretie.",
-    back: "Späť na všetky skilly",
-    install: "Inštalácia",
-    copy: "Kopírovať",
-    copied: "Skopírované",
-    viewOnGithub: "Zobraziť na GitHube",
-    category: "Kategória",
-    author: "Autor",
-    license: "Licencia",
-    requires: "Vyžaduje",
-    files: "Súbory",
-    sourceLabel: "Zdroj",
-    none: "Nič",
-    documentation: "SKILL.md",
-    loading: "Načítavam SKILL.md",
-    loadError: "SKILL.md sa nepodarilo načítať.",
-    openRaw: "Otvoriť SKILL.md na GitHube",
-    notFound: "Skill sa nenašiel.",
-    footer: "Otvorený katalóg Claude Agent Skills.",
-    footerRepo: "Repozitár na GitHube",
-    footerContribute: "Prispieť",
-    langLabel: "Jazyk"
-  }
-};
-
 const PAGE_SIZE = 60;
 const VISIBLE_CHIPS = 8;
 
 const state = {
   data: null,
   lang: "en",
+  strings: {},
   query: "",
   source: "all",
   category: "all",
@@ -115,9 +15,44 @@ const state = {
 
 const app = document.getElementById("app");
 const searchInput = document.getElementById("search");
+const langSelect = document.getElementById("lang-select");
 
-function t(key) {
-  return I18N[state.lang][key];
+function t(key, n) {
+  const active = state.strings[state.lang] || {};
+  let value = active[key];
+  if (value === undefined) value = (state.strings.en || {})[key];
+  if (value === undefined) return key;
+  if (n === undefined) return value;
+  if (/^(zero|one|two|few|many|other)=/.test(value)) {
+    const forms = {};
+    value.split("|").forEach((part) => {
+      const at = part.indexOf("=");
+      forms[part.slice(0, at)] = part.slice(at + 1);
+    });
+    let category = "other";
+    try {
+      category = new Intl.PluralRules(state.lang).select(n);
+    } catch (error) {
+      category = "other";
+    }
+    value = forms[category] || forms.other || "";
+  }
+  return value.replace("{n}", String(n));
+}
+
+async function loadStrings(lang) {
+  if (state.strings[lang]) return;
+  try {
+    const response = await fetch("assets/i18n/" + lang + ".json");
+    if (!response.ok) throw new Error(String(response.status));
+    state.strings[lang] = await response.json();
+  } catch (error) {
+    state.strings[lang] = {};
+  }
+}
+
+function knownLang(code) {
+  return Boolean(code) && state.data.languages.some((l) => l.code === code);
 }
 
 function el(tag, props, ...children) {
@@ -140,12 +75,10 @@ function el(tag, props, ...children) {
 
 function readStoredLang() {
   try {
-    const stored = localStorage.getItem("skills-lang");
-    if (stored === "en" || stored === "sk") return stored;
+    return localStorage.getItem("skills-lang");
   } catch (error) {
     return null;
   }
-  return null;
 }
 
 function storeLang(lang) {
@@ -158,8 +91,19 @@ function storeLang(lang) {
 
 function detectLang() {
   const param = new URLSearchParams(location.search).get("lang");
-  if (param === "en" || param === "sk") return param;
-  return readStoredLang() || "en";
+  if (param) return knownLang(param) ? param : "en";
+  const stored = readStoredLang();
+  return knownLang(stored) ? stored : "en";
+}
+
+function syncUrl() {
+  try {
+    const url = new URL(location.href);
+    url.searchParams.set("lang", state.lang);
+    history.replaceState(null, "", url);
+  } catch (error) {
+    return;
+  }
 }
 
 function summaryOf(skill) {
@@ -195,7 +139,7 @@ function matches(skill) {
   const haystack = [
     skill.name,
     skill.summary.en,
-    skill.summary.sk,
+    skill.summary[state.lang],
     skill.description,
     skill.author,
     (skill.tags || []).join(" ")
@@ -209,10 +153,8 @@ function applyChrome() {
   document.getElementById("brand-text").textContent = t("title");
   searchInput.placeholder = t("searchPlaceholder");
   searchInput.setAttribute("aria-label", t("searchLabel"));
-  document.getElementById("lang-group").setAttribute("aria-label", t("langLabel"));
-  document.querySelectorAll("#lang-group button").forEach((button) => {
-    button.setAttribute("aria-pressed", String(button.dataset.lang === state.lang));
-  });
+  langSelect.setAttribute("aria-label", t("langLabel"));
+  langSelect.value = state.lang;
   document.getElementById("footer-text").textContent = t("footer");
   const repo = document.getElementById("footer-repo");
   repo.textContent = t("footerRepo");
@@ -320,7 +262,7 @@ function renderFilters() {
           type: "button",
           class: "chip chip-more",
           "aria-expanded": String(state.categoriesOpen),
-          text: state.categoriesOpen ? t("fewerCategories") : t("moreCategories")(hiddenCount),
+          text: state.categoriesOpen ? t("fewerCategories") : t("moreCategories", hiddenCount),
           onclick: () => {
             state.categoriesOpen = !state.categoriesOpen;
             renderFilters();
@@ -335,7 +277,7 @@ function renderGrid() {
   const host = document.getElementById("results");
   if (!host) return;
   const found = state.data.skills.filter(matches);
-  const count = el("p", { class: "result-count", "aria-live": "polite", text: t("results")(found.length) });
+  const count = el("p", { class: "result-count", "aria-live": "polite", text: t("results", found.length) });
   if (!found.length) {
     host.replaceChildren(
       count,
@@ -363,7 +305,7 @@ function renderGrid() {
           el("button", {
             type: "button",
             class: "btn",
-            text: t("showMore")(Math.min(remaining, PAGE_SIZE)),
+            text: t("showMore", Math.min(remaining, PAGE_SIZE)),
             onclick: () => {
               state.limit += PAGE_SIZE;
               renderGrid();
@@ -527,15 +469,17 @@ function route() {
   }
 }
 
-function setLang(lang) {
+async function setLang(lang) {
+  if (!knownLang(lang)) lang = "en";
+  await loadStrings(lang);
   state.lang = lang;
   storeLang(lang);
+  syncUrl();
   applyChrome();
   route();
 }
 
 async function init() {
-  state.lang = detectLang();
   try {
     const response = await fetch("data/skills.json");
     if (!response.ok) throw new Error(String(response.status));
@@ -544,6 +488,13 @@ async function init() {
     app.replaceChildren(el("p", { class: "status", text: "Could not load data/skills.json." }));
     return;
   }
+  state.lang = detectLang();
+  await loadStrings("en");
+  await loadStrings(state.lang);
+  if (location.search.includes("lang=")) syncUrl();
+  langSelect.replaceChildren(
+    ...state.data.languages.map((l) => el("option", { value: l.code, lang: l.code, text: l.name }))
+  );
   applyChrome();
   searchInput.addEventListener("input", () => {
     state.query = searchInput.value;
@@ -555,9 +506,7 @@ async function init() {
     }
     renderGrid();
   });
-  document.querySelectorAll("#lang-group button").forEach((button) => {
-    button.addEventListener("click", () => setLang(button.dataset.lang));
-  });
+  langSelect.addEventListener("change", () => setLang(langSelect.value));
   window.addEventListener("hashchange", route);
   route();
 }
