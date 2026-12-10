@@ -1,39 +1,39 @@
 ---
-name: aktualizuj-system
-description: Bezpečná aktualizácia Arch Linuxu. Pred aktualizáciou skontroluje novinky na archlinux.org (manuálne zásahy), zoznam aktualizácií vrátane kernelu, NVIDIA, mesa a systemd, AUR balíčky cez yay a miesto na disku. Potom pripraví príkazy, po aktualizácii vyrieši .pacnew a povie, či treba reštart. Použi vždy, keď používateľ napíše „aktualizuj“, „update“, „pacman -Syu“, „yay“, „sú nejaké aktualizácie“, „môžem aktualizovať?“, „niečo sa pokazilo po update“ alebo „treba reštart?“.
+name: arch-update
+description: Safe Arch Linux updates. Before updating, checks the news on archlinux.org (manual interventions), the list of pending updates including kernel, NVIDIA, mesa and systemd, AUR packages via yay, and free disk space. Then prepares the commands, resolves .pacnew files afterwards and says whether a reboot is needed. Use whenever the user says "update my system", "update", "pacman -Syu", "yay", "are there any updates", "is it safe to update", "something broke after the update" or "do I need to reboot".
 ---
 
-# Aktualizuj systém
+# Arch update
 
-Na Archu sa aktualizácia väčšinou nepokazí. Keď áno, dôvod býva zvyčajne v novinkách na archlinux.org, ktoré nikto nečítal. Tento skill ich teda prečíta za používateľa. Komunikuj po slovensky a stručne.
+An Arch update rarely breaks. When it does, the reason is usually a news item on archlinux.org that nobody read. This skill reads it for the user. Be concise.
 
-## 1. Kontrola pred aktualizáciou
+## 1. Pre-update check
 
-Spusti `scripts/pred-aktualizaciou.sh` (len číta). Potom:
-- **Novinky** novšie ako posledná aktualizácia (dátum je vo výpise) otvor cez WebFetch a over, či sa týkajú balíčkov, ktoré má používateľ nainštalované (`pacman -Q <balík>`). Ak áno, vysvetli presne, aký ručný zásah je potrebný a kedy (pred aktualizáciou alebo po nej).
-- **Dôležité balíčky:** pri kerneli a NVIDIA pripomeň, že bude treba reštart. Pri `nvidia` / `nvidia-dkms` skontroluj, či sa verzia ovládača zhoduje s `nvidia-utils`.
-- **AUR:** upozorni na balíčky, ktoré sa aktualizujú zriedka alebo majú nové PKGBUILD od iného maintainera. Novinka o škodlivých AUR balíčkoch je dôvod pozrieť diff (yay ho ukáže).
-- Ak je na disku menej ako 5 GB voľného miesta, odporuč najprv skill `uprac-pocitac`.
+Run `scripts/pre-update.sh` (read-only). Then:
+- **News** newer than the last update (the date is in the output): open them with WebFetch and check whether they concern installed packages (`pacman -Q <package>`). If so, explain exactly what manual intervention is needed and when (before or after the update).
+- **Important packages:** for the kernel and NVIDIA, remind the user that a reboot will be needed. For `nvidia` / `nvidia-dkms`, check that the driver version matches `nvidia-utils`.
+- **AUR:** warn about packages that are rarely updated or have a new PKGBUILD from a different maintainer. A news item about malicious AUR packages is a reason to review the diff (yay shows it).
+- If less than 5 GB of disk space is free, recommend the `system-cleanup` skill first.
 
-Výsledok zhrň do 3 až 6 riadkov: počet balíčkov, či je potrebný ručný zásah, či bude treba reštart a odporúčanie (aktualizovať teraz alebo počkať).
+Summarize the result in 3 to 6 lines: number of packages, whether manual intervention is needed, whether a reboot will be needed, and a recommendation (update now or wait).
 
-## 2. Aktualizácia
+## 2. Update
 
-Heslo pre sudo nevieš zadať a aktualizácia je interaktívna. Daj preto používateľovi príkaz, ktorý spustí v tomto okne:
+You cannot type the sudo password and the update is interactive, so give the user a command to run in this window:
 
 ```
 ! yay -Syu
 ```
 
-(alebo `! sudo pacman -Syu`, ak nechce aktualizovať AUR). Nikdy nenavrhuj `-Sy <balík>` bez `u`, lebo vznikne čiastočná aktualizácia a rozbité knižnice.
+(or `! sudo pacman -Syu` if they do not want to update AUR). Never suggest `-Sy <package>` without `u`, because it causes a partial upgrade and broken libraries.
 
-## 3. Po aktualizácii
+## 3. After the update
 
-- `tail -60 /var/log/pacman.log`: hľadaj `warning`, `error` a nové `.pacnew`.
-- `.pacnew`: pre každý ukáž `diff <súbor> <súbor>.pacnew` a navrhni zlúčenie. Pri `mirrorlist.pacnew` navrhni `! sudo reflector --country Slovakia,Czechia,Germany --protocol https --sort rate --latest 10 --save /etc/pacman.d/mirrorlist`. Na interaktívne zlúčenie slúži `! sudo DIFFPROG='nvim -d' pacdiff`.
-- **Reštart:** porovnaj `uname -r` s verziou balíka `linux` (balík `7.2.14.arch1-1` zodpovedá kernelu `7.2.14-arch1-1`). Ak sa líšia, alebo sa aktualizovali systemd, glibc či NVIDIA, odporuč reštart.
-- `systemctl --failed`: zlyhané služby po aktualizácii.
+- `tail -60 /var/log/pacman.log`: look for `warning`, `error` and new `.pacnew` files.
+- `.pacnew`: for each one show `diff <file> <file>.pacnew` and suggest a merge. For `mirrorlist.pacnew` suggest `! sudo reflector --country <your-country> --protocol https --sort rate --latest 10 --save /etc/pacman.d/mirrorlist`. For interactive merging use `! sudo DIFFPROG='nvim -d' pacdiff`.
+- **Reboot:** compare `uname -r` with the version of the `linux` package (package `7.2.14.arch1-1` corresponds to kernel `7.2.14-arch1-1`). If they differ, or systemd, glibc or NVIDIA were updated, recommend a reboot.
+- `systemctl --failed`: services that failed after the update.
 
-## Keď sa niečo pokazilo
+## When something broke
 
-Zisti z `pacman.log`, čo sa zmenilo, a ako prvé navrhni downgrade zo zachovanej cache: `! sudo pacman -U /var/cache/pacman/pkg/<balík>-<stará-verzia>*.pkg.tar.zst`. Ak nefunguje grafika, poraď, ako sa dostať na TTY (Ctrl+Alt+F3). Pri ďalšom hľadaní príčiny pomôže skill `diagnostika`.
+Find out from `pacman.log` what changed and suggest a downgrade from the kept cache first: `! sudo pacman -U /var/cache/pacman/pkg/<package>-<old-version>*.pkg.tar.zst`. If graphics do not work, explain how to reach a TTY (Ctrl+Alt+F3). For further root-cause hunting, the `linux-diagnose` skill helps.
