@@ -1,0 +1,397 @@
+categories:
+  dev-workflow: Vývojářský workflow
+  web-dev: Webový vývoj
+  mobile: Mobilní aplikace
+  game-dev: Vývoj her
+  testing: Testování a kvalita
+  devops-cloud: DevOps a cloud
+  databases: Databáze
+  linux: Linux a správa systémů
+  hardware: Hardware a embedded
+  security: Bezpečnost a soukromí
+  ai-agents: AI agenti a orchestrace
+  data-analytics: Data a analytika
+  science: Věda a výzkum
+  trading-finance: Obchodování a finance
+  business: Byznys a startupy
+  marketing: Marketing a SEO
+  legal: Právo a compliance
+  health: Zdraví a fitness
+  video: Video
+  audio: Audio a hudba
+  image: Obrázky a média
+  design: Design a frontend
+  writing: Psaní
+  documents: Dokumenty a kancelář
+  productivity: Produktivita
+  integrations: Aplikace a integrace
+  learning: Učení a vzdělávání
+  meta: Skilly o skillech
+summaries:
+  arch-update: Bezpečné aktualizace Arch Linuxu. Nejdřív přečte novinky Archu a čekající aktualizace, předá ti příkaz k aktualizaci, pak vyřeší soubory .pacnew a řekne, jestli je potřeba restart.
+  daily-plan: Vede denní plány a úkoly v jednoduchých souborech Markdown, včetně termínů a přehledů.
+  folder-tidy: Bezpečně zmapuje a uspořádá soubory, aniž by cokoli mazal.
+  linux-diagnose: Diagnostikuje problémy s Linuxem, jako jsou Wi-Fi, zvuk, Bluetooth, grafika, disk, přehřívání, USB a pády. Logy sbírá jen pro čtení, najde příčinu a navrhne opravy od nejméně invazivní.
+  repo-status: Shrne stav repozitářů Gitu, včetně lokálních změn a synchronizace se vzdáleným repozitářem.
+  study-buddy: 'Pomáhá s učením na střední i vysoké škole: vysvětlením látky, kvízy, poznámkami a vedeným procvičováním.'
+  system-cleanup: Uvolňuje místo na disku podle míry rizika. Provede analýzu jen pro čtení, navrhne bezpečné, ke kontrole i opatrné položky, uživatelské soubory přesune do ~/TO-DELETE místo mazání a napíše závěrečnou zprávu.
+  worker-router: Rozděluje programátorské úkoly mezi externí CLI agenty nebo subagenty Clauda a ověřuje výsledky.
+  arduino-dev: Bezobrazovkový vývoj pro Arduino s arduino-cli. Rozpozná desku, nainstaluje jádra a knihovny, zkompiluje a nahraje s správným FQBN, čte sériový port s timeoutem a vysvětluje běžné chyby. PlatformIO jako alternativa.
+  commit-craft: Promění nepořádek v pracovním stromu v čisté atomické commity ve stylu zpráv repozitáře, bez commitování tajemství a výstupů buildu.
+  dependency-audit: Spustí nativní nástroje každého ekosystému pro zastaralé a zranitelné závislosti, seřadí nálezy podle rizika a navrhne minimální bezpečné aktualizace bez zásahu do hlavních verzí.
+  esp32-dev: Vývoj pro ESP32, S3, C3 a C6 s ESP-IDF, Arduino-ESP32, PlatformIO nebo MicroPythonem. Pokrývá flashování a režim bootloaderu, oddíly, menuconfig, úskalí Wi-Fi a BLE, deep sleep, dekódování panic a držení přihlašovacích údajů mimo git.
+  fpga-dev: Open-source workflow pro FPGA. Lintuje Verilog ve Verilatoru, simuluje samokontrolní testbenche v Icarusu a GTKWave, syntetizuje v Yosysu, provádí place and route v nextpnr a programuje desky přes openFPGALoader. Jako alternativa nástroje výrobců v dávkovém režimu.
+  privacy-scrub: Odhalí osobní údaje a citlivá metadata před zveřejněním souborů, repozitářů nebo dokumentů.
+  readme-refresh: Zkontroluje README proti skutečnému kódu a skriptům, kde je to bezpečné, otestuje příkazy z quickstartu a zastaralé části přepíše autorovým vlastním stylem.
+  release-notes: Z commitů od posledního tagu sestaví záznam ve stylu Keep a Changelog a další sémantickou verzi a navrhne příkaz pro tag, aniž by pushoval.
+  secret-scan: Prohledá pracovní stromy a historii Gitu kvůli odhaleným přihlašovacím údajům před zveřejněním nebo pushem.
+  skill-auditor: 'Zkontroluje Agent Skills: platnou strukturu, jasné spouštěče, bezpečné postupy, skripty a metadata připravená k publikaci.'
+  addyosmani-browser-testing-with-devtools: 'Testuje v reálných prohlížečích přes Chrome DevTools MCP: zkoumá DOM, chyby v konzoli, síťové požadavky a výkon.'
+  addyosmani-ci-cd-and-automation: Nastavuje CI/CD pipeline s automatickými kontrolami kvality, spouštěči testů a strategiemi nasazení.
+  addyosmani-git-workflow-and-versioning: 'Strukturuje workflow v gitu: větvení, atomické commity z nepořádku, řešení konfliktů a otevírání či review PR.'
+  addyosmani-spec-driven-development: 'Před kódováním napíše specifikaci: PRD, cíle a rozsah pro nové projekty nebo při nejasných požadavcích.'
+  aklofas-emc: 'Analyzuje rizika předběžné EMC shody u desek KiCad: zemnicí plochy, blokování napájení, vedení hodin, diferenciální páry, zpětné cesty, ESD a stínění.'
+  aklofas-jlcpcb: 'Provází výrobou a osazením desek u JLCPCB: generování BOM a CPL, základní vs. rozšířené součástky, návrhová pravidla a postup objednávky pro desky z KiCadu.'
+  aklofas-kicad: 'Analyzuje schémata a layouty desek v KiCadu: sleduje sítě, kontroluje DRC/ERC a DFM, prověřuje regulátory a napájecí stromy a získává data BOM s nálezy označenými mírou jistoty.'
+  aklofas-spice: Spouští automatické simulace SPICE (ngspice, LTspice, Xyce) na podobvodech ze schémat KiCadu a ověřuje filtry, děliče, zesílení operačních zesilovačů a zatížení krystalu.
+  alirezarezvani-contract-and-proposal-writer: Připravuje freelance smlouvy, nabídky, SOW, NDA a MSA pro jurisdikce USA, EU, Velké Británie nebo DACH jako strukturovaný Markdown. Nejde o právní poradenství.
+  alirezarezvani-customer-success-manager: Prověřuje zákaznické účty z hlediska zdraví, rizika odchodu a příležitostí k růstu pomocí skórovacích skriptů.
+  alirezarezvani-month-end-close: 'Vede a urychluje měsíční či kvartální uzávěrku: kontrolní seznamy, odsouhlasení banky a podúčtů a vysvětlení odchylek.'
+  alirezarezvani-revenue-operations: 'Kontroluje zdraví obchodního pipeline a předpovědi: pokrytí pipeline, přesnost forecastu, magic number a návratnost CAC.'
+  alirezarezvani-saas-metrics-coach: Z tvých čísel o tržbách a zákaznících spočítá metriky SaaS, jako jsou ARR, MRR, churn, LTV, CAC a NRR, a také quick ratio a jednotkovou ekonomiku.
+  alirezarezvani-stock-analysis: Analyzuje, zkoumá a oceňuje veřejně obchodovanou akcii či společnost (USA, svět, NSE nebo BSE) na základě ověřených dat, poměrových ukazatelů, skóre a valuace.
+  android-jetpack-compose-performance: Diagnostikuje a optimalizuje kód UI v Jetpack Compose, aby snížil režii rekompozice, zahozené snímky a lagy.
+  android-migrate-xml-views-to-jetpack-compose: Strukturovaný postup migrace Android XML View na Jetpack Compose, od plánování a témat až po úklid XML.
+  android-navigation-3: Nainstaluje Jetpack Navigation 3, provede migraci na něj a implementuje deep linky, více backstacků, scény a podmíněnou navigaci.
+  android-testing-setup: Vytvoří strategii testování pro aplikace pro Android a nastaví knihovny a testovací prostředí pro unit, UI, screenshotové a end-to-end testy.
+  anthropics-academy-guide: Doporučí vhodné kurzy, tutoriály a případy užití z Claude Academy, když se otázka týká toho, jak používat Clauda nebo produkt Claude.
+  anthropics-account-research: 'Zkoumá cílovou firmu a kontakt: přehled, nedávné zprávy, pravděpodobné priority a shodu s ICP, vše křížově ověřené se záznamy v CRM.'
+  anthropics-algorithmic-art: Vytváří generativní umění v p5.js s řízenou náhodností a interaktivním laděním parametrů, například flow fieldy a částicové systémy.
+  anthropics-analyze: Odpovídá na datové otázky od rychlých dotazů na metriky až po kompletní analýzy trendů, poklesů a srovnání segmentů připravené pro management.
+  anthropics-brand-guidelines: Použije oficiální barvy a typografii Anthropicu na artefakty, které mají odpovídat jeho vzhledu.
+  anthropics-brand-review: Posoudí obsah podle hlasu značky, stylového průvodce a klíčových sdělení a odchylky označí podle závažnosti, včetně oprav před/po.
+  anthropics-build-dashboard: Z výsledků dotazů vytvoří samostatný interaktivní HTML dashboard s KPI kartami, grafy, filtry a tabulkami.
+  anthropics-call-prep: 'Připraví brief před hovorem: účastníky, historii účtu, kontext předchozích hovorů, stav otevřené příležitosti a návrhy objevných otázek.'
+  anthropics-campaign-plan: Vytvoří kompletní brief kampaně s cíli, publikem, sdělením, strategií kanálů, obsahovým kalendářem a metrikami úspěchu.
+  anthropics-canvas-design: Vytváří originální vizuální umění a plakáty jako soubory .png a .pdf na základě designové filozofie.
+  anthropics-cash-flow-snapshot: Z dat účetní knihy, platebních platforem nebo CSV vytvoří 30/60/90denní předpověď cash flow s pásmy jistoty a příznaky rizik.
+  anthropics-claude-api: 'Reference k Claude API a Anthropic SDK: ID modelů, ceny, parametry, streaming, tool use, MCP, agenti, cachování a migrace modelů.'
+  anthropics-clinical-trial-protocol-skill: Generuje protokoly klinických studií pro zdravotnické prostředky nebo léčiva a pro návrh studie zkoumá podobné studie.
+  anthropics-compliance-check: Provede kontrolu souladu navrhované akce nebo funkce a upozorní na platné předpisy, potřebná schválení a rizikové oblasti.
+  anthropics-comps-analysis: Vytváří analýzy srovnatelných společností s provozními metrikami, valuačními násobky a statistickým benchmarkingem v tabulce.
+  anthropics-create-cowork-plugin: Provází tvorbou nového pluginu od nuly v relaci Cowork a odevzdá hotový soubor .plugin.
+  anthropics-dcf-model: Staví modely DCF pro ocenění akcií z podání SEC a analytických zpráv s projekcemi cash flow, WACC a analýzou citlivosti.
+  anthropics-discernment-nudge: Po věcné odpovědi nebo konceptu postrčí uživatele, aby kriticky ověřil rady, plány, odhady a faktická tvrzení dřív, než se na ně spolehne.
+  anthropics-doc-coauthoring: 'Vede strukturovaný postup společného psaní dokumentace, návrhů a technických specifikací: sběr kontextu, iterativní zpřesňování, ověření výsledku.'
+  anthropics-docx: Vytváří, čte a upravuje dokumenty Wordu (.docx) a šablony (.dotx), včetně formátování, obsahů a sledovaných změn.
+  anthropics-earnings-analysis: Vytváří zprávy equity research o čtvrtletních výsledcích s analýzou překonání či zmeškání odhadů, klíčovými metrikami, aktualizovanými odhady a revidovanou tezí.
+  anthropics-explore-data: 'Profiluje novou tabulku nebo soubor: tvar, podíl null hodnot, rozdělení, duplicity a podezřelé hodnoty, a navrhne, co analyzovat.'
+  anthropics-fhir-developer-skill: Průvodce tvorbou REST endpointů FHIR, například Patient, Observation, Encounter, Condition a MedicationRequest.
+  anthropics-frontend-design: 'Rady pro výrazný, promyšlený vizuální design při tvorbě nebo předělávání UI: estetický směr, typografie a vyhýbání se šablonovitým výchozím řešením.'
+  anthropics-icd10-cm-skill: Z klinického záznamu vytěží fakturovatelné diagnostické kódy ICD-10-CM tak, jak je sestavuje profesionální kodér při přípravě nároku.
+  anthropics-internal-comms: Pomáhá psát interní komunikaci, jako jsou stavové zprávy, aktualizace pro vedení, newslettery, FAQ a hlášení o incidentech, v běžných firemních formátech.
+  anthropics-launch-your-agent: Pomáhá zakladateli vytvořit, spustit, ohodnotit a iterativně vylepšovat agenta na Claude Managed Agents, včetně plánovaných nasazení.
+  anthropics-legal-risk-assessment: Klasifikuje právní rizika podle matice závažnosti a pravděpodobnosti a s kritérii eskalace na seniorní nebo externí právníky.
+  anthropics-mcp-builder: Průvodce tvorbou kvalitních MCP serverů, které umožňují LLM používat externí služby přes dobře navržené nástroje, v Pythonu (FastMCP) nebo TypeScriptu.
+  anthropics-memory-management: 'Dvouúrovňový systém paměti: CLAUDE.md jako pracovní paměť a adresář paměti jako znalostní báze, s dekódováním zkratek a vnitřního žargonu.'
+  anthropics-pdf: Čte, extrahuje, spojuje, rozděluje, otáčí, opatřuje vodoznakem, vyplňuje, šifruje a vytváří soubory PDF, včetně OCR skenovaných dokumentů.
+  anthropics-pptx: Vytváří, čte, upravuje a extrahuje text z prezentací PowerPointu (.pptx a .potx), včetně slajdů a pitch decků.
+  anthropics-prior-auth-review-skill: Automatizuje posuzování žádostí o předběžné schválení péče ze strany plátce, hodnotí zdravotní nezbytnost a vytváří rozhodnutí.
+  anthropics-proposal-builder: Z poznámek z discovery, přepisů nebo RFP vytvoří značkovou nabídku s cenami, odhad nebo SOW na základě tvých vlastních šablon.
+  anthropics-reconciliation: Odsouhlasuje účty porovnáním zůstatků hlavní knihy s podúčty, bankovními výpisy nebo daty třetích stran a třídí rozdílové položky.
+  anthropics-review-contract: Posoudí smlouvu podle tvého vyjednávacího playbooku, označí odchylky, vytvoří redliny a vyhodnotí dopad na byznys.
+  anthropics-scientific-problem-selection: Pomáhá vědcům vybrat výzkumné problémy, prezentovat nápady, posoudit rizika projektu a vyřešit zásadní rozhodnutí, když se zaseknou.
+  anthropics-skill-creator: 'Vytváří, vylepšuje a vyhodnocuje skilly: spouští evaly, měří výkon a optimalizuje popisy skillů, aby se lépe spouštěly.'
+  anthropics-slack-gif-creator: Poskytuje omezení, validační nástroje a animační koncepty pro tvorbu animovaných GIFů optimalizovaných pro Slack.
+  anthropics-sql-queries: Píše správné a výkonné SQL pro různé dialekty skladů (Snowflake, BigQuery, PostgreSQL), včetně CTE a okenních funkcí, a překládá mezi dialekty.
+  anthropics-statistical-analysis: Používá popisnou statistiku, analýzu trendů, detekci odlehlých hodnot a testování hypotéz a pomáhá s interpretací výsledků.
+  anthropics-task-management: Jednoduchá správa úkolů se sdíleným souborem TASKS.md pro přidávání, dokončování a sledování závazků.
+  anthropics-theme-factory: Stylizuje slajdy, dokumenty a HTML stránky jedním z 10 přednastavených témat barev a písem, nebo vygeneruje nové téma za chodu.
+  anthropics-thesis-tracker: Udržuje investiční teze pro pozice v portfoliu a tituly ve sledovaných seznamech a sleduje datové body, katalyzátory a milníky v čase.
+  anthropics-triage-nda: Třídí příchozí NDA na ZELENÉ, ŽLUTÉ nebo ČERVENÉ a hlídá zákazy lákání zaměstnanců, konkurenční doložky a chybějící výjimky.
+  anthropics-validate-data: 'Provede QA analýzy před sdílením: metodiku, přesnost výpočtů, logiku agregací a zda data závěry podporují.'
+  anthropics-variance-analysis: Rozloží finanční odchylky na jejich příčiny s vysvětlujícím komentářem a waterfall analýzou pro rozpočet vs. skutečnost a změny mezi obdobími.
+  anthropics-web-artifacts-builder: Nástroje pro tvorbu rozsáhlých vícekomponentových HTML artefaktů s Reactem, Tailwind CSS a shadcn/ui pro případy, kdy je potřeba stav, routování nebo sdílené komponenty.
+  anthropics-webapp-testing: 'Testuje lokální webové aplikace v Playwrightu: ověřuje chování frontendu, ladí UI, pořizuje screenshoty a čte logy prohlížeče.'
+  anthropics-xlsx: Vytváří, čte, upravuje a čistí soubory tabulek (.xlsx, .csv, .tsv), včetně vzorců, formátování a grafů.
+  avatarsd-kicad-schematic: Programově generuje a upravuje schémata a desky KiCadu s geometrickým ověřením, bezobrazovkovým ERC a vizuální kontrolou vykreslení.
+  avdlee-swift-concurrency: Diagnostikuje problémy se Swift Concurrency, refaktoruje callbacky na async/await a provází migrací na Swift 6 (aktory, Sendable, data races).
+  avdlee-swiftui-expert-skill: 'Pomáhá psát, kontrolovat a refaktorovat SwiftUI pro iOS a macOS: stav a datový tok s @Observable, layouty, výkon a Liquid Glass.'
+  awslabs-aws-lambda: Navrhuje, staví, nasazuje, testuje a ladí serverless aplikace s AWS Lambda a zdroji událostí.
+  awslabs-deploy: Analyzuje kódovou základnu a nasadí ji na nejvhodnější služby AWS, s návrhy architektury a odhady nákladů.
+  awslabs-dsql: 'Pracuje s Aurora DSQL: schémata, dotazy, migrace, diagnostika plánů dotazů a převod schémat z PostgreSQL do DSQL.'
+  ayghri-i-have-adhd: 'Upravuje výstup pro čtenáře s ADHD: začíná dalším krokem, čísluje kroky, připomíná aktuální stav, potlačuje odbočky a uvádí odhady času.'
+  blader-humanizer: Přepisuje texty, které zní jako od AI, aby působily jako od lidského autora, beze změny obsahu.
+  browserbase-browser: Automatizuje procházení webu z CLI v přirozeném jazyce se vzdálenými relacemi Browserbase, řešením CAPTCHA a proxy.
+  cloudflare-nextjs-on-cloudflare: Staví, migruje a nasazuje aplikace Next.js na Cloudflare Workers s vinext a pomáhá vybrat mezi vinext a OpenNext.
+  cloudflare-web-perf: Audituje a optimalizuje rychlost načítání a odezvy webu, Core Web Vitals a skóre Lighthouse.
+  cloudflare-workers-best-practices: Oficiální osvědčené postupy Cloudflare pro psaní, kontrolu a konfiguraci produkčních Workerů.
+  cloudflare-wrangler: Spouští příkazy Wrangler CLI a řeší s nimi problémy při lokálním vývoji, náhledech, nasazení a správě zdrojů.
+  coreyhaines31-ai-seo: 'Pomáhá dostat obsah do citací a doporučení v odpovědích AI, jako jsou ChatGPT, Perplexity a AI Overviews: AEO, GEO a viditelnost v AI.'
+  coreyhaines31-cold-email: 'Píše a provozuje B2B cold outbound: e-maily, follow-upy, odesílací domény, doručitelnost, LinkedIn a kadence.'
+  coreyhaines31-copy-editing: Upravuje, zhušťuje a koriguje existující texty, aniž by je psal od nuly, a odstraňuje znaky psaní AI.
+  coreyhaines31-copywriting: Píše a přepisuje texty stránek pro homepage, landing a ceníky a radí, s jakým nadpisem nebo sdělením začít.
+  coreyhaines31-launch: 'Plánuje spuštění produktů nebo funkcí: Product Hunt, beta a early access, waitlisty, go-to-market, kontrolní seznamy spuštění a poznámky k vydání.'
+  coreyhaines31-pricing: 'Pomáhá nastavit ceny a balíčky: úrovně, hodnotové metriky, za uživatele vs. podle využití, freemium a zkušební verze, ochotu platit a ceníky.'
+  coreyhaines31-seo-audit: 'Audituje a diagnostikuje SEO: technické problémy, indexaci, on-page a titulky, Core Web Vitals a proč klesla návštěvnost nebo stránka nejde nahoru.'
+  dbt-labs-using-dbt-for-analytics-engineering: Vytváří a upravuje modely dbt s ref() a source(), píše testy a ověřuje výsledky pomocí dbt show.
+  dimillian-swiftui-performance-audit: 'Audituje výkon SwiftUI za běhu na základě kódu a architektury: pomalé vykreslování, trhané posouvání, nadbytečné aktualizace view.'
+  dreambigou-eli5: Vysvětlí jakékoli téma, kód nebo chybu na úrovni zvoleného publika, od pětiletého dítěte po manažera.
+  duckdb-query: Spouští SQL nebo dotazy v přirozeném jazyce nad připojenou databází DuckDB nebo přímo nad datovými soubory pomocí DuckDB Friendly SQL.
+  duckdb-read-file: Čte a zobrazuje náhled libovolného datového souboru (CSV, JSON, Parquet, Excel, SQLite, vzdálené S3 nebo HTTPS) a profiluje datovou sadu.
+  el4cteo-godot-architecture: 'Strukturuje škálovatelné projekty v Godotu 4.7: kompozice scén, autoloady, event bus, vlastní Resources, stavové automaty a ukládání/načítání.'
+  el4cteo-godot-core: 'Vstupní bod pro úlohy v Godotu 4.7 (GDScript nebo C#): přesné dohledání API, běh bez okna, bezpečná úprava scén a směrování na specializované skilly.'
+  elevenlabs-dubbing: Dabuje audio a video do jiných jazyků pomocí ElevenLabs se zachováním hlasů původních mluvčích.
+  elevenlabs-music: Generuje instrumentální skladby, písně s texty a znělky přes ElevenLabs Music API.
+  elevenlabs-sound-effects: Generuje zvukové efekty, ambientní zvuky a zvuky rozhraní z textových popisů pomocí ElevenLabs.
+  elevenlabs-speech-to-text: Přepisuje audio a video do textu pomocí ElevenLabs Scribe v3, včetně titulků a přepisů schůzek.
+  elevenlabs-text-to-speech: 'Oficiální skill ElevenLabs pro převod textu na řeč: komentáře a hlasové aplikace ve více než 90 jazycích.'
+  esphome-component-codegen: 'Oficiální průvodce ESPHome k pythonové části komponenty: __init__.py, soubory platforem, to_code, podřízené entity hubu, piny a helpery pro uart/i2c/spi.'
+  esphome-embedded-memory: Oficiální doporučení ESPHome k výběru kontejnerů C++ a úložiště, které na mikrokontrolérech zabrání fragmentaci haldy (std::array, StaticVector, FixedVector, RAMAllocator).
+  expo-eas-update: 'Nastavuje EAS Update pro přenos aktualizací JavaScriptu a assetů po vzduchu: větve, kanály, runtime verze a ladění starých buildů.'
+  expo-expo-router: 'Oficiální průvodce Expo Router: trasy podle souborů, dynamické trasy, nativní stacky a taby, modály, form sheety a hlavičky.'
+  expo-expo-upgrade: Pokyny k povyšování verzí Expo SDK a řešení problémů se závislostmi, které z toho vyplynou.
+  figma-figma-code-connect: Vytváří a udržuje soubory Figma Code Connect, které mapují komponenty z Figmy na úryvky kódu.
+  figma-figma-design-to-code: Oficiální skill Figmy pro implementaci návrhu z Figmy jako kódu pomocí designového kontextu Figma MCP.
+  figma-figma-generate-design: Oficiální skill Figmy, který ve Figmě staví stránky aplikací a vícesekční layouty z kódu nebo popisů.
+  figma-figma-generate-library: 'Oficiální skill Figmy, který z kódové základny vytvoří nebo aktualizuje design systém ve Figmě: proměnné, komponenty a témata.'
+  figma-figma-use: 'Oficiální předpoklad pro zápis do Figmy přes nástroj MCP use_figma: pravidla Plugin API a běžné záludnosti.'
+  firebase-firebase-firestore: 'Nastavuje a dotazuje Cloud Firestore: datové modelování, bezpečnostní pravidla, indexy a integrace SDK pro web, mobil i admin.'
+  firebase-firebase-security-rules-auditor: Audituje bezpečnostní pravidla Firestore a Cloud Storage kvůli eskalaci oprávnění, obejití rolí a mezerám v kontrole vlastnictví.
+  flutter-flutter-add-widget-test: Píše widgetové testy na úrovni komponent s WidgetTester a ověřuje vykreslení, klepnutí, posouvání a zadávání textu.
+  flutter-flutter-apply-architecture-best-practices: Strukturuje aplikaci ve Flutteru doporučeným vrstveným přístupem (UI, logika, data) pro nové projekty nebo škálovatelné refaktory.
+  getsentry-commit: Vytváří konvenční commity ve stylu Sentry s odkazy na issue, kdykoli commituješ nebo píšeš zprávu commitu.
+  getsentry-find-bugs: Hledá chyby, bezpečnostní zranitelnosti a problémy s kvalitou kódu ve změnách lokální větve.
+  getsentry-iterate-pr: Iteruje nad PR, dokud neprojde použitelné CI a nejsou vyřízeny vysoké a střední připomínky z review.
+  getsentry-security-review: Systematické bezpečnostní review kódu na injection, XSS, autentizaci, autorizaci a kryptografii, s hodnocením jistoty.
+  getsentry-skill-scanner: Před instalací skenuje agentní skilly kvůli prompt injection, škodlivým skriptům, nadměrným oprávněním a úniku tajemství.
+  getsentry-skill-writer: Vytváří, syntetizuje a vylepšuje agentní skilly podle specifikace Agent Skills, se zachycením zdrojů a validací.
+  googleworkspace-gws-calendar: Oficiální skill CLI Google Workspace pro správu kalendářů a událostí v Kalendáři Google.
+  googleworkspace-gws-drive: Oficiální skill CLI Google Workspace pro správu souborů, složek a sdílených disků na Disku.
+  googleworkspace-gws-gmail: Oficiální skill CLI Google Workspace pro odesílání, čtení a správu Gmailu.
+  googleworkspace-gws-sheets: Oficiální skill CLI Google Workspace pro čtení a zápis do tabulek Google Sheets.
+  hashicorp-refactor-module: Mění monolitické konfigurace Terraformu na znovupoužitelné moduly podle principů návrhu modulů HashiCorp.
+  hashicorp-terraform-style-guide: Generuje Terraform HCL podle oficiálních stylových konvencí a osvědčených postupů HashiCorp.
+  hashicorp-terraform-test: 'Průvodce psaním a spouštěním testů Terraformu: soubory .tftest.hcl, bloky run, aserce a mockování providerů.'
+  haxqer-godot: 'Staví a opravuje hry v Godotu 4: bez okna zkoumá a upravuje scény, zdroje a shadery, lintuje GDScript, spouští smoke testy a exportuje.'
+  hdl-tools-fpga-emulation: 'Prototypování na FPGA: úprava ASIC RTL, rozdělení na více FPGA, syntéza a uzavření časování, oživení hardwaru a validace softwaru na prototypu.'
+  hdl-tools-functional-verification: 'Funkční verifikace založená na UVM: architektura testbenche, plánování testů, constrained-random stimuly, uzavření coverage a schválení regresí.'
+  hdl-tools-logic-synthesis: 'Logická syntéza od RTL po netlist na úrovni hradel: omezení SDC, strategie kompilace pro časování, plochu a spotřebu, kontroly kvality netlistu a LEC.'
+  hdl-tools-rtl-design: 'Návrh RTL v SystemVerilogu: plánování modulů, kódovací standardy, lint, analýza CDC/RDC a kontroly připravenosti na syntézu pro cíle ASIC nebo FPGA.'
+  heygen-com-heygen-translate: Překládá a dabuje existující video do jiných jazyků s klonováním hlasu a synchronizací rtů přes HeyGen.
+  heygen-com-heygen-video: Oficiální skill HeyGen, který přes pipeline Video Agent v3 generuje videa s avatarem prezentujícího a řeší prompty a výběr avatara a hlasu.
+  huggingface-huggingface-papers: Čte stránky článků na Hugging Face a články z arXiv jako markdown a získává metadata, propojené modely, datasety a repozitáře, aby shrnul výzkum.
+  imbad0202-deep-research: 'Víceagentní výzkumný pipeline pro akademickou práci: formulace otázky, metodika, rešerše literatury, ověřování faktů a systematický přehled.'
+  jakeschincariol-trader-alerts: Zazvoní, když cena, stop nebo otevírací zvonek dosáhnou své hodnoty, a promění obchodní plán v alerty na stop, cíl a uzavření pozice do konce dne s využitím bezplatných zpožděných kotací.
+  jakeschincariol-trader-analyst: Čte vykázaná čísla přímo ze SEC EDGAR a shrnuje, co se změnilo v tržbách, maržích, čistém zisku a EPS oproti stejnému čtvrtletí před rokem.
+  jakeschincariol-trader-broker: Odesílá schválené příkazy tvému brokerovi, ve výchozím stavu paper trading a nikdy bez tvého výslovného ano. Každý příkaz ukáže jako přehledný tiket a pokrývá nastavení Alpaca MCP.
+  jakeschincariol-trader-budget: Dimenzuje každou pozici podle tvého rozpočtu a maximální ztráty na obchod a zapíše jeden bracket příkaz se vstupem, stop-lossem a take-profitem. Nic nezadává.
+  jakeschincariol-trader-entry: Sleduje setup svíčku po svíčce a vyhlásí vstup na první dokončené svíčce, která zavře nad maximem otevíracího rozpětí, s bezplatnými svíčkami z Yahoo. Nikdy nezadává příkaz.
+  jakeschincariol-trader-exit: Nastaví stop a cíl před vstupem, ve výchozím stavu na střed otevíracího rozpětí a cíl 2R, a odmítne neplatné nebo příliš těsné stopy.
+  jakeschincariol-trader-news: Sleduje aktuální zprávy o každé sledované akcii z titulků Yahoo Finance a podání SEC 8-K a ukazuje a označuje jen to, co je nové od poslední kontroly.
+  jakeschincariol-trader-pelosi: Sleduje zveřejněné obchody podle STOCK Act podané u House Clerk, upozorní jednou na každé nové podání a každé PDF převede na čisté řádky, přičemž označí obchody s akciemi, které držíš.
+  jakeschincariol-trader-risk: Kontroluje každý obchod proti tvým limitům (maximální ztráta, reward:risk, denní ztráta, počet obchodů, okno pro vstup) a vypíše PASS nebo BLOCK dřív, než se dostane k brokerovi.
+  jakeschincariol-trader-scanner: Skenuje akcie kótované v USA kvůli setupům, jako jsou 20denní průrazy, bull flagy, odrazy z přeprodanosti a průrazy otevíracího rozpětí, s bezplatnými daty z Yahoo, a zapíše watchlist.
+  jakeschincariol-trader-timemachine: Přehraje obchodní plán 10 000krát z vlastních pětiminutových svíček akcie a ze všech minulých spuštění setupu a vrátí pravděpodobnost cíle, stopu nebo ani jednoho.
+  jeffallan-atlassian-mcp: 'Integruje Jiru a Confluence přes MCP: dotazy JQL, aktualizace ticketů, hledání stránek přes CQL, sprinty a backlogy.'
+  jeffallan-devops-engineer: Vytváří Dockerfily, CI/CD pipeline, manifesty Kubernetes a šablony Terraform/Pulumi, plus GitOps a runbooky.
+  jeffallan-embedded-systems: 'Vyvíjí firmware pro mikrokontroléry: STM32, FreeRTOS, bare-metal, periferie, přerušení, DMA a optimalizaci spotřeby.'
+  jeffallan-game-developer: 'Staví herní systémy pro Unity/Unreal: ECS, fyziku, síťový multiplayer, shadery a optimalizaci snímkové frekvence.'
+  jeffallan-kubernetes-specialist: Vytváří manifesty Kubernetes, konfiguruje zabezpečení podů a síťovou izolaci, ladí pády podů a správně dimenzuje zátěže.
+  jeffallan-mcp-developer: 'Staví, ladí a rozšiřuje MCP servery a klienty pomocí SDK pro TypeScript nebo Python: handlery nástrojů, transporty a validace schémat.'
+  jeffallan-nextjs-developer: Staví aplikace v Next.js 15+ s App Routerem, server komponentami a akcemi, route handlery, middlewarem, streamovaným SSR a metadaty.
+  jeffallan-pandas-pro: 'Pracuje s pandas DataFrame: čištění, spojování, pivotování, agregace groupby, převzorkování časových řad a práce s chybějícími hodnotami.'
+  jeffallan-playwright-expert: Píše E2E testy v Playwrightu, page objecty a fixtury, opravuje nestabilní testy a přidává integraci do CI a vizuální regresi.
+  jeffallan-postgres-pro: 'Optimalizuje PostgreSQL: analýzu EXPLAIN, JSONB, rozšíření, replikaci, ladění VACUUM a monitoring.'
+  jeffallan-prompt-engineer: 'Píše, refaktoruje a vyhodnocuje prompty pro LLM: šablony, strukturované výstupy, hodnoticí rubriky a testovací sady.'
+  jeffallan-react-expert: 'Staví aplikace v Reactu 18+: komponenty, vlastní hooky, správu stavu, Server Components, Suspense a migraci třídních komponent.'
+  jeffallan-secure-code-guardian: 'Bezpečně implementuje autentizaci a autorizaci a chrání před OWASP Top 10: hashování, parametrizované SQL, CORS a CSP.'
+  jeffallan-sql-pro: Optimalizuje pomalé SQL dotazy, píše složité joiny a okenní funkce a navrhuje či migruje databázová schémata.
+  jeffallan-test-master: Generuje testy, strategie mockování a testovací plány napříč unit, integračním, E2E, výkonnostním a bezpečnostním testováním.
+  jeffallan-vue-expert: Staví komponenty Vue 3 s Composition API, stores v Pinia, composables, funkcemi PWA a optimalizovanými buildy ve Vite.
+  jeffli1993-seo-audit: Rychlé a lehké SEO audity jedné stránky, vhodné pro začátečníky, s jasnými nálezy a opravami.
+  jezweb-ai-image-generator: Generuje AI obrázky přes API Gemini nebo GPT image a pokrývá výběr modelu, prompting a víceetapové úpravy.
+  jezweb-image-processing: Mění velikost, ořezává, převádí a optimalizuje obrázky pro web a vytváří náhledy a karty OG pomocí Pillow.
+  jimliu-baoyu-diagram: Vytváří profesionální technické a konceptuální diagramy s nastavitelným tmavým a světlým motivem přes vlastní CSS proměnné.
+  jimliu-baoyu-image-gen: Generování obrázků pomocí AI u mnoha poskytovatelů (OpenAI, Google, DashScope, Replicate a další) s referenčními obrázky, poměry stran a dávkovým režimem.
+  jimliu-baoyu-infographic: Z obsahu generuje infografiky připravené k publikaci s využitím 21 typů layoutu a 22 vizuálních stylů.
+  jimliu-baoyu-markdown-to-html: Převádí Markdown na stylizované HTML s motivy, zvýrazněním kódu, matematikou, Mermaid, PlantUML a poznámkami pod čarou.
+  jimliu-baoyu-slide-deck: 'Z obsahu vytvoří prezentaci: sestaví osnovu se stylovými pokyny a pak vytvoří každý slajd jako obrázek.'
+  jimliu-baoyu-translate: Překládá články, soubory a adresy URL v rychlém, běžném nebo vybroušeném režimu s podporou vlastního glosáře.
+  jimliu-baoyu-youtube-transcript: Stahuje přepisy, titulky a náhledové obrázky z YouTube podle URL, s podporou jazyků, překladu a kapitol.
+  jl-codes-pio-manager: Spouští buildy PlatformIO, nahrávání, správu knihoven, testy a sériové logy jedním CLI a opravuje chyby PORT_BUSY a posun portu u ESP32.
+  jl-codes-platformio-debug: 'Diagnostikuje selhání buildu, nahrávání a konfigurace PlatformIO: chyby kompilátoru, chybějící knihovny, problémy s platformio.ini, přetečení paměti a backtrace pádů.'
+  k-dense-ai-hypothesis-generation: Mění pozorování na testovatelné hypotézy, konkurenční vysvětlení, rozlišující predikce a analytické plány připravené k preregistraci.
+  k-dense-ai-literature-review: Provádí systematické, mapující i narativní literární rešerše v PubMed, arXiv, bioRxiv a Semantic Scholar se sledovaným pokrytím vyhledávání.
+  k-dense-ai-paper-lookup: Prohledává 18 vědeckých API (PubMed, arXiv, OpenAlex, Crossref, Unpaywall a další) kvůli článkům, citacím a open-access plným textům.
+  k-dense-ai-peer-review: Připravuje konstruktivní koncepty recenzí podložené důkazy, s kontrolou tvrzení a důkazů, statistiky, reprodukovatelnosti a citací.
+  k-dense-ai-scientific-writing: Píše, upravuje a audituje vědecké rukopisy s původem důkazů, pokrytím reportovacích směrnic a kontrolami konzistence.
+  k-dense-ai-statistical-analysis: 'Provází statistickou analýzou výzkumných dat: výběr testu, kontrola předpokladů, velikosti efektu, analýza síly a reportování ve stylu APA.'
+  kepano-obsidian-cli: Používá Obsidian CLI ke čtení, vytváření, hledání a správě poznámek, úkolů a vlastností a k vývoji pluginů a motivů.
+  kepano-obsidian-markdown: Vytváří a upravuje Obsidian Flavored Markdown s wikilinky, vloženým obsahem, calloutty a vlastnostmi.
+  kukucaicndy-esp32-dev-idf: 'Vývojový workflow ESP-IDF pro ESP32: příprava prostředí, vytvoření projektu, kompilace, flashování, monitor a ladění přes JTAG ve Windows, Linuxu a macOS.'
+  kulaxyz-self-learning: Zachytí těžce vydobytý postup z aktuální relace jako znovupoužitelný skill, aby budoucí relace začínaly se znalostí navíc.
+  lackeyjb-playwright-skill: 'Automatizace prohlížeče s Playwrightem: sama rozpozná vývojové servery, píše testovací skripty, pořizuje screenshoty a kontroluje responzivní layouty a přihlašovací toky.'
+  langchain-ai-langchain-build-agent: Oficiální postup LangChain pro tvorbu aplikací a agentů s LLM pomocí Deep Agents, LangGraph a LangChain.
+  leokemp223-build-idf: Konfiguruje a sestavuje firmwarové projekty ESP-IDF pomocí idf.py build přes přibalené skripty a najde výsledné soubory firmwaru.
+  leokemp223-debug-gdb-openocd: Spustí nebo připojí relaci GDB přes OpenOCD pro nahrání firmwaru, živé ladění a prohlídku stavu po pádu pomocí přibalených skriptů.
+  lilithsemi-fpga-bringup: Nahraje bitstream do fyzického FPGA a ovládá či sleduje ho přes JTAG nebo GPIO, včetně bit-bang JTAG z Raspberry Pi a tichých selhání konfigurace.
+  lilithsemi-fpga-synthesis-fit: 'Syntetizuje RTL pomocí yosys a nextpnr pro ECP5 a podobná FPGA: řeší zahlcení plochy a routování, měří Fmax a instancuje blokovou RAM.'
+  luyanfcp-kicad-drc-triage: Vysvětluje, jak číst výsledky DRC v KiCadu (vůle, courtyardy, nepropojené položky, šířka spoje) a jaké úpravy desky opraví každé porušení.
+  luyanfcp-kicad-mcu-check: Kontroluje zapojení mikrokontroléru v návrhu KiCadu (strapping piny, rezervované piny flash, GPIO jen pro vstup, blokování napájení) a simuluje firmware na ATtiny a klasickém ESP32.
+  makenotion-notion-cli: Používá oficiální Notion CLI (ntn) k volání Notion API, vytváření stránek, dotazování databází, nahrávání souborů a nasazování workerů.
+  makenotion-notion-knowledge-capture: Zachycuje konverzace a poznámky jako wiki stránky v Notionu, návody, FAQ a záznamy rozhodnutí.
+  makenotion-notion-meeting-prep: Připravuje agendy schůzek, podklady k přečtení předem a briefy pro rozhodnutí s využitím kontextu a rešerší z Notionu.
+  mattpocock-diagnosing-bugs: Diagnostická smyčka pro těžké chyby a výkonnostní regrese, když něco nefunguje, vyhazuje výjimky, selhává nebo je pomalé.
+  mattpocock-tdd: 'Test-driven development: funkce nebo opravy chyb vytváří nejdřív testem s cyklem red-green-refactor a integračními testy.'
+  microsoft-aks-troubleshooting: 'Ladění živých incidentů v Azure Kubernetes Service jen pro čtení a podle důkazů: CrashLoopBackOff, uzel NotReady, selhání DNS a ingressu.'
+  microsoft-playwright-cli: Oficiální skill Playwright CLI pro automatizaci interakcí v prohlížeči, testování webových stránek a práci s testy Playwrightu.
+  milind220-ki-stack-orient: 'První zastávka pro orientaci v KiCadu: najde soubory projektu, zkontroluje kicad-cli a Python IPC a vybere správný způsob práce na návrhu.'
+  milind220-ki-stack-pcb: 'Workflow na úrovni desky v KiCadu: prohlídka footprintů, spojů a zón, vykreslení desky, spuštění DRC a výstupy pro výrobu.'
+  muratcankoylan-context-compression: Komprimuje dlouhé relace agentů pomocí strukturovaných shrnutí a předání, která zachovají rozhodnutí, soubory, rizika a další kroky.
+  muratcankoylan-context-fundamentals: 'Vysvětluje základy context engineeringu: anatomii kontextového okna, mechaniku pozornosti a proč kvalita kontextu přebíjí množství.'
+  muratcankoylan-memory-systems: 'Navrhuje trvalou paměť pro agenty: uchování napříč relacemi, sledování entit, grafové či vektorové vyhledávání a konsolidaci.'
+  muratcankoylan-multi-agent-patterns: 'Provází návrhem multiagentních systémů: izolace kontextu, koordinace supervisorem či rojem, předávání práce a kdy je více agentů opodstatněných.'
+  muratcankoylan-tool-design: 'Navrhuje nástroje pro agenty: popisy, podle kterých jde směrovat, schémata, formáty odpovědí, chybové zprávy a návrh MCP serveru.'
+  neondatabase-neon-postgres: 'Průvodce Neon Postgres: připojení, pooling, migrace, workflow s větvením, autoškálování a read repliky.'
+  nextlevelbuilder-design-system: 'Architektura tokenů a specifikace komponent: třívrstvé designové tokeny, CSS proměnné a škály mezer a typografie.'
+  nextlevelbuilder-ui-ux-pro-max: 'UI/UX designová inteligence pro web, mobil a desktop: komponenty, přístupnost, layout, typografie, barvy a tipy pro konkrétní stack.'
+  nice-wolf-studio-unity-foundations: 'Základní koncepty Unity 6: GameObjecty, Components, Scény, Prefaby, ScriptableObjecty a konvence projektu.'
+  nice-wolf-studio-unity-game-architecture: 'Rozhodovací vzory pro architekturu Unity: Service Locator vs. Singleton vs. DI, event bus vs. kanály ScriptableObject, kompozice.'
+  obra-brainstorming: Prozkoumá záměr a návrh před jakoukoli tvůrčí prací, například novými funkcemi, komponentami nebo změnami chování, v softwaru i mimo něj.
+  obra-diagnosing-superpowers: Diagnostikuje relaci Superpowers, která se pokazila, například opakovanou práci, ignorované plány nebo skilly, které se nespustily, a pomáhá připravit hlášení chyby.
+  obra-dispatching-parallel-agents: Rozdělí dva či více nezávislých úkolů, které nesdílejí žádný stav, mezi paralelní agenty.
+  obra-executing-plans: Provádí implementační plán přímo v aktuální relaci, když se nepoužívají subagenti.
+  obra-finishing-a-development-branch: Rozhodne, jak začlenit hotovou práci, například merge, pull request nebo úklid, jakmile je implementace dokončena a testy projdou.
+  obra-receiving-code-review: 'Zpracovává zpětnou vazbu z code review s technickou přísností: návrhy před implementací ověřuje místo slepého souhlasu.'
+  obra-requesting-code-review: Po dokončení úkolů nebo velkých funkcí a před mergem požádá o code review, aby ověřil, že práce splňuje požadavky.
+  obra-subagent-driven-development: Provádí implementační plány s nezávislými úkoly v aktuální relaci tak, že každý úkol deleguje subagentovi.
+  obra-systematic-debugging: Před návrhem oprav uplatní systematický postup na jakoukoli chybu, selhání testu nebo neočekávané chování.
+  obra-test-driven-development: Uplatňuje test-driven development u každé funkce nebo opravy tím, že píše testy dřív než implementační kód.
+  obra-using-git-worktrees: Zajistí izolovaný pracovní prostor pro práci na funkcích, přičemž použije nativní nástroje nebo jako záložní řešení git worktrees.
+  obra-using-superpowers: Určuje, jak na začátku konverzace najít a používat skilly, a vyžaduje vyvolání skillu před jakoukoli odpovědí.
+  obra-verification-before-completion: Vyžaduje spustit ověřovací příkazy a potvrdit jejich výstup dřív, než se práce prohlásí za hotovou, opravenou nebo procházející.
+  obra-writing-plans: Z specifikace nebo požadavků na vícekrokový úkol vytvoří implementační plán dřív, než se sáhne na kód.
+  obra-writing-skills: Provází vytvářením a úpravou skillů a ověřením, že fungují, před nasazením.
+  obsidianmd-json-canvas: Vytváří a upravuje soubory JSON Canvas (.canvas) s uzly, hranami a skupinami pro myšlenkové mapy a vývojové diagramy.
+  obsidianmd-obsidian-bases: Vytváří a upravuje Obsidian Bases (soubory .base) s pohledy, filtry, vzorci a souhrny.
+  obsidianmd-obsidian-cli: Čte, vytváří, vyhledává a spravuje poznámky a úkoly v trezoru Obsidianu přes Obsidian CLI a podporuje vývoj pluginů.
+  obsidianmd-obsidian-markdown: 'Vytváří a upravuje Obsidian Flavored Markdown: wikilinky, vložený obsah, calloutty a vlastnosti.'
+  openai-imagegen: Generuje nebo upravuje rastrové obrázky, jako jsou fotografie, ilustrace, textury, spritey a výřezy s průhledností.
+  openai-screenshot: Pořizuje screenshoty plochy nebo oken aplikací, celé obrazovky nebo podle oblasti v pixelech, když není dostupné snímání specifické pro nástroj.
+  openai-speech: 'Skill OpenAI pro převod textu na řeč: vyprávění, komentáře a dávkové generování řeči přes OpenAI Audio API.'
+  openai-transcribe: Přepisuje audio a video do textu, volitelně s rozlišením mluvčích a nápovědami o známých mluvčích.
+  orchestra-research-ml-paper-writing: Píše články o ML/AI připravené k publikaci pro NeurIPS, ICML, ICLR, ACL a AAAI, se strukturou argumentace a ověřením citací.
+  othmanadi-planning-with-files: Trvalé plánování v souborech pro vícekrokovou práci agentů, které drží task_plan.md, findings.md a progress.md na disku a umožňuje obnovu po přerušení.
+  phuryn-ab-test-analysis: Analyzuje výsledky A/B testů se signifikancí, kontrolou velikosti vzorku a intervaly spolehlivosti a končí doporučením nasadit, prodloužit nebo zastavit.
+  phuryn-cohort-analysis: 'Provádí kohortovou analýzu dat o zapojení: křivky retence, trendy přijetí funkcí a vzorce odchodů.'
+  posit-dev-ggsql: Píše dotazy ggsql, gramatiku grafiky pro SQL, k vytváření a úpravám vizualizací.
+  prisma-prisma-orm-setup: Nastavuje Prisma ORM, připojuje jeho databázi a řeší chybějící nebo rozbitý DATABASE_URL v aplikacích s Prisma 6, 7 nebo 8.
+  remotion-dev-remotion-best-practices: 'Směrovací skill pro oficiální skilly Remotion: programová tvorba videa v Reactu, s odkazy na titulky, renderování a studio.'
+  remotion-dev-remotion-captions: Přepisuje řeč a zobrazuje a animuje titulky ve videích Remotion.
+  remotion-dev-remotion-create: Vytvoří nový projekt videa v Remotionu od nuly.
+  rnjn-excalidraw: Vytváří a upravuje diagramy Excalidraw – vývojové diagramy, diagramy architektury a wireframy – jako soubory .excalidraw.
+  robonuggets-excalidraw: Kreslí diagramy architektury a vývojové diagramy na živém plátně Excalidraw přes MCP, s postupem screenshot a iterace.
+  sanjay3290-outline: Hledá, čte a spravuje dokumenty ve wiki Outline (vlastní hosting nebo cloud), včetně exportu do markdownu.
+  stripe-stripe-best-practices: 'Provází rozhodnutími při integraci Stripe: Checkout Sessions vs. PaymentIntents, nastavení Connect, fakturace a předplatná a testovací prostředí.'
+  supabase-supabase: 'Oficiální skill pro jakýkoli úkol v Supabase: Database, Auth, Edge Functions, Realtime, Storage a klientské knihovny jako supabase-js a @supabase/ssr.'
+  supabase-supabase-postgres-best-practices: Osvědčené postupy pro Postgres spravované Supabase pro návrh schématu, typy sloupců, migrace a výkon, použitelné na jakémkoli Postgresu.
+  tradermonty-backtest-expert: 'Pomáhá systematicky backtestovat obchodní strategie: robustnost parametrů, modelování slippage a prevence zkreslení.'
+  tradermonty-canslim-screener: Prověřuje americké akcie podle růstové metodiky CANSLIM Williama O'Neila a hledá tituly se silnými zisky a cenovým momentem.
+  tradermonty-crypto-regime-analyzer: Ohodnotí režim kryptotrhu od 0 do 100 podle šesti složek z bezplatných dat CoinGecko a Binance funding bez klíče a doporučí postoj.
+  tradermonty-options-strategy-advisor: 'Analýza a simulace opčních strategií: ocenění Black-Scholes, Greeks, simulace P/L strategií a rady k riziku pro covered cally, put opce a spready.'
+  tradermonty-position-sizer: Počítá velikosti pozic podle rizika pro dlouhé akciové obchody, včetně vzdálenosti stop-lossu, Kellyho kritéria a dimenzování podle ATR.
+  tradermonty-technical-analyst: 'Analyzuje týdenní cenové grafy akcií, indexů, kryptoměn nebo forexu z obrázků grafů: trendy, support a resistance a plánování scénářů.'
+  tradermonty-trader-memory-core: Sleduje investiční teze od nápadu ze screeningu po uzavřenou pozici, se stavovými přechody, dimenzováním, termíny revizí a postmortemy P&L.
+  tradermonty-vcp-screener: Prověřuje akcie z S&P 500 nebo všechny americké akcie na Minerviniho Volatility Contraction Pattern, s širší kandidátskou úrovní a seznamem k pozornosti.
+  trailofbits-audit-context-building: 'Před hledáním chyb si vytvoří hluboké porozumění neznámému kódu: co každá funkce předpokládá, zaručuje a na čem závisí.'
+  trailofbits-codeql: Skenuje kódovou základnu pomocí CodeQL s interprocedurálním tokem dat a sledováním taint, aby našel zranitelnosti.
+  trailofbits-differential-review: Bezpečnostně zaměřené review změn kódu s analýzou dosahu dopadu, kontextem z git blame a kontrolou pokrytí testy.
+  trailofbits-gh-cli: Vynucuje ověřené workflow s gh CLI místo neověřeného curl nebo fetch pro URL GitHubu, přístup k API, PR a issue.
+  trailofbits-mutation-testing: Nastavuje kampaně mutačního testování, analyzuje přeživší mutanty a hledá chyby odhalené mezerami v testech.
+  trailofbits-property-based-testing: Píše a ladí property-based testy s Hypothesis, fast-check, proptest a dalšími, aby pokryl celé vstupní domény.
+  trailofbits-semgrep-rule-creator: Vytváří vlastní pravidla Semgrep pro detekci bezpečnostních zranitelností a vzorů chyb.
+  trailofbits-sharp-edges: Hledá API náchylná k chybám, nebezpečné konfigurace a návrhy typu footgun, které svádějí k bezpečnostním chybám.
+  trailofbits-supply-chain-risk-auditor: 'Audituje závislosti z hlediska rizik dodavatelského řetězce: advisories, opuštěné upstreamy, koncentraci vydavatelů a skripty při instalaci.'
+  twostraws-swiftui-pro: Kontroluje kód SwiftUI z hlediska moderních API, udržovatelnosti a výkonu při psaní nebo review projektů SwiftUI.
+  vercel-labs-deploy-to-vercel: Nasazuje aplikace a weby na Vercel, včetně preview nasazení, když požádáš o jejich zveřejnění.
+  vercel-labs-find-skills: Pomáhá objevovat a instalovat agentní skilly, když se zeptáš, jak něco udělat a může to pokrýt instalovatelný skill.
+  vercel-labs-vercel-composition-patterns: 'Škálovatelné kompoziční vzory v Reactu: compound komponenty, render props a context providery místo bující booleovské props.'
+  vercel-labs-vercel-react-best-practices: Zásady výkonu pro React a Next.js od Vercel Engineering pro psaní, review a refaktoring komponent, načítání dat a bundlů.
+  vercel-labs-vercel-react-native-skills: 'Osvědčené postupy pro React Native a Expo pro výkonné mobilní aplikace: výkon seznamů, animace a nativní moduly.'
+  vercel-labs-web-design-guidelines: 'Kontroluje kód UI vůči Web Interface Guidelines od Vercelu: přístupnost, UX a osvědčené postupy.'
+  vercel-labs-writing-guidelines: Kontroluje dokumentaci a texty podle Writing Guidelines od Vercelu z hlediska hlasu, tónu a stylu.
+  wedsamuel1230-arduino-cli-skill: Příkazy Arduino CLI pro vyhledání desek, instalaci knihoven, kompilaci, nahrávání a řešení problémů se sériovým portem.
+  wedsamuel1230-micropython-development: 'Vyvíjí a ladí firmware v MicroPythonu pomocí mpremote a REPL: selhání bootu, limity haldy a přenos souborů do zařízení.'
+  wedsamuel1230-stm32-development: 'Staví a diagnostikuje projekty STM32Cube HAL/LL: hodiny, startup a linker soubory, generovaný kód a nastavení SWD.'
+  wshobson-data-storytelling: Mění data na příběhy s vizualizací, kontextem a přesvědčivou strukturou pro zprávy pro stakeholdery a prezentace pro vedení.
+  wshobson-prompt-engineering-patterns: Uplatňuje pokročilé vzory promptování, jako chain-of-thought, few-shot a strukturované promptování, na produkční šablony promptů.
+  wshobson-team-composition-patterns: 'Navrhuje složení týmů agentů: kolik agentů spustit, týmy pro review, funkce a ladění a správné typy subagentů.'
+  zarazhangrui-codebase-to-course: Promění libovolnou kódovou základnu v interaktivní jednostránkový HTML kurz, který netechnickým lidem vysvětlí, jak kód funguje.
+  awesome-claude-skills-composio: Rozsáhlý kurátorovaný seznam Claude Skills, zdrojů a nástrojů.
+  awesome-claude-skills-travisvn: Kurátorovaný seznam Claude Skills a nástrojů se zaměřením na workflow s Claude Code.
+  awesome-claude-code: 'Ručně vybrané zdroje pro Claude Code: skilly, agenti, stavové řádky, pluginy a nástroje.'
+  claude-plugins-official: Oficiální adresář pluginů Claude Code spravovaný Anthropicem, z nichž mnohé obsahují skilly.
+  anthropics-skills: Veřejný repozitář Agent Skills od Anthropicu se skilly pro dokumenty, design a vývoj.
+  superpowers: Framework agentních skillů a metodika vývoje softwaru zahrnující TDD, plánování, ladění a subagenty.
+  posit-dev-skills: Skilly pro R, Shiny, Quarto, tidyverse a nástroje Posit od týmu Posit.
+  dbt-labs-dbt-agent-skills: Oficiální skilly dbt Labs pro analytické inženýrství, migrace, sémantickou vrstvu a řešení problémů.
+  duckdb-duckdb-skills: Oficiální skilly DuckDB pro dotazování databází a souborů, připojování databází a práci s daty na S3.
+  phuryn-pm-skills: 'Skilly pro produktový management: analytika, discovery, exekuce a go-to-market.'
+  k-dense-ai-scientific-agent-skills: 'Rozsáhlá kolekce vědeckých skillů: bioinformatika, chemie, statistika, literatura a psaní.'
+  orchestra-research-ai-research-skills: 'Skilly pro inženýrství AI výzkumu: fine-tuning, trénink, inference, evaluace, MLOps a psaní článků.'
+  imbad0202-academic-research-skills: 'Pipeline akademického výzkumu: hloubkový výzkum, psaní článků, peer review a screening systematických přehledů.'
+  huggingface-skills: Oficiální skilly Hugging Face pro datasety, Spaces, články, trénink a CLI.
+  obsidianmd-obsidian-skills: Oficiální skilly Obsidianu pro Markdown, Bases, Canvas, CLI a ukládání webu.
+  makenotion-claude-code-notion-plugin: Oficiální plugin Notion se skilly pro wiki, plánování, přípravu schůzek a zakládání projektů.
+  googleworkspace-cli: Skilly pro Gmail, Disk, Kalendář, Dokumenty, Tabulky a workflow recepty přes gws CLI.
+  browserbase-skills: Skilly od Browserbase pro automatizaci prohlížeče, stahování webu a vyhledávání.
+  muratcankoylan-agent-skills-for-context-engineering: Skilly pro context engineering, paměť, multiagentní systémy a evaluaci pro tvůrce agentů.
+  wshobson-agents: Velký marketplace pluginů se skilly pro agenty, LLM, datové inženýrství a DevOps.
+  jeffallan-claude-skills: Mnoho skillů pro vývojářské role pokrývajících jazyky, frameworky, data a MCP.
+  getsentry-skills: Skilly inženýrského týmu Sentry včetně tvorby skillů a bezpečnostního skenování.
+  vercel-labs-skills: CLI skills pro instalaci agentních skillů se skillem find-skills pro jejich objevování.
+  yusufkaraaslan-skill-seekers: Nástroj, který převádí weby s dokumentací, repozitáře a PDF na skilly pro Clauda.
+  vercel-labs-agent-skills: Oficiální skilly Vercelu pro React, Next.js, React Native, nasazení a zásady webového designu.
+  cloudflare-skills: Oficiální skilly Cloudflare pokrývající Workers, Durable Objects, Wrangler, výkon webu a Agents SDK.
+  supabase-agent-skills: Oficiální skilly Supabase pro platformu a osvědčené postupy pro Postgres.
+  stripe-ai: Oficiální plugin a skilly Stripe pro platby, fakturaci, Connect a aplikace Stripe napříč kódovacími agenty.
+  expo-skills: Oficiální skilly Expo pro Expo Router, buildy a aktualizace EAS, nativní UI, upgrady a moduly.
+  flutter-skills: Oficiální skilly Flutter a Dart pro architekturu, testování, layouty, routování, lokalizaci a statickou analýzu.
+  android-skills: Oficiální skilly Androidu od Googlu pro Jetpack Compose, navigaci, výkon, testování, bezpečnost a Play.
+  dimillian-skills: 'Kolekce skillů pro Swift a SwiftUI: audity výkonu, Liquid Glass, refaktoring view, souběžnost a balení pro macOS.'
+  hashicorp-agent-skills: Oficiální skilly HashiCorp pro Terraform (styl, testy, moduly, providery) a tvorbu image v Packeru.
+  awslabs-agent-plugins: Oficiální pluginy a skilly AWS Labs pro nasazení na AWS, serverless, databáze, Amplify a SageMaker.
+  microsoft-skills: Velká kolekce skillů Microsoftu pro Azure, AKS, správu nákladů, observabilitu a Azure SDK.
+  firebase-agent-skills: Oficiální skilly Firebase pro Auth, Firestore, Hosting, App Hosting, Crashlytics a bezpečnostní pravidla.
+  trailofbits-skills: 'Skilly pro bezpečnostní výzkum a audity od Trail of Bits: statická analýza, fuzzing, code review a kontroly dodavatelského řetězce.'
+  addyosmani-agent-skills: 'Skilly pro inženýrské procesy: spec-driven development, TDD, CI/CD, code review, výkon a zpevňování bezpečnosti.'
+  mattpocock-skills: Oblíbená kolekce inženýrských skillů pro TDD, diagnostiku chyb, code review, plánování a zlepšování architektury.
+  el4cteo-godot-skills: Sada skillů godot-* pro Godot 4.7 pokrývající 2D, 3D, animace, zvuk, UI, architekturu a CI exportu.
+  nice-wolf-studio-unity-claude-skills: '20 skillů pokrývajících dokumentaci Unity 6.3 LTS: 2D, animace, zvuk, ECS/DOTS, nástroje editoru a architekturu.'
+  milind220-ki-stack: 'Hluboké skilly pro KiCad pro kódovací agenty: schémata, layout desek, footprinty, symboly, DRC a verifikace.'
+  wedsamuel1230-embedded-engineering-skills: 'Skilly pro firmwarové a hardwarové inženýry: Arduino, STM32, Zephyr, Pico SDK, návrh napájení a oživení desek.'
+  day-trader-skill: Jedenáct navazujících daytradingových skillů od scanneru po brokera s kontrolami rizika, ve výchozím stavu paper trading.
+  claude-trading-skills: 'Velká knihovna skillů pro trading a investování: screenery, analýza trhu, dimenzování pozic, backtesting a deníky.'
+  anthropics-financial-services: 'Pluginy Anthropicu pro finanční služby: finanční analýza, equity research, investiční bankovnictví, private equity a správa fondů.'
+  knowledge-work-plugins: Pluginy Anthropicu podle rolí pro finance, právo, marketing, prodej, produktivitu, HR a malé firmy.
+  marketingskills: 'Marketingové skilly pro agenty: CRO, copywriting, SEO, analytika, ceny, spuštění produktů a růst.'
+  alirezarezvani-claude-skills: Stovky skillů pro inženýrství, marketing, finance, růst byznysu a produktivitu.
+  anthropics-healthcare: 'Plugin Anthropicu pro zdravotnictví: FHIR, kódování ICD-10, předběžné schvalování péče a protokoly klinických studií.'
+  obsidian-skills: 'Skilly pro práci s trezory Obsidianu: Markdown, Bases, Canvas a CLI.'
+  aklofas-kicad-happy: 'Sada skillů pro KiCad: analýza návrhu, SPICE, EMC a pomocníci pro BOM a objednávky u DigiKey, Mouser, LCSC, JLCPCB a PCBWay.'
+  hdl-tools-digital-chip-design-agents: 'Skilly pro celý digitální čipový flow: RTL, verifikace, syntéza, STA, DFT, fyzický návrh, emulace na FPGA a firmware.'
+  leokemp223-embed-ai-tool: 'Skilly toolchainu pro embedded: build, flashování a ladění pro Keil, IAR, CMake, ESP-IDF, PlatformIO, J-Link a OpenOCD, plus nástroje pro sériový port a logické analyzátory.'
+  esphome-esphome-skills: 'Oficiální skilly pro přispěvatele ESPHome: generování kódu komponent, validace konfigurace, automatizace, využití paměti a code review.'
+  jl-codes-platformio-mcp: Agentní plugin PlatformIO se skilly pro build, flashování, sériovou diagnostiku, testy hardware-in-the-loop a oživení firmwaru.
+  lilithsemi-claude-for-hardware: Hardwarové skilly pro oživení FPGA, syntézu a fit, plochu a časování RTL, integraci SoC a předběžné kontroly před tapeoutem.
+  luyanfcp-dsh-kicad: 'Agentní skilly pro KiCad: zadání návrhu, návrh schématu, layout desky, třídění ERC/DRC, kontroly datasheetů a simulace.'
+  remotion-skills: 'Oficiální skilly Remotion pro programovou tvorbu videa: vytváření, renderování, titulky, mapy, studio a upgrady.'
+  elevenlabs-skills: Oficiální skilly ElevenLabs pro řeč, hudbu, zvukové efekty, dabing, změnu hlasu a realtime agenty.
+  heygen-skills: Oficiální skilly HeyGen pro videa s avatary, překlad videí a dabing se synchronizací rtů.
+  figma-mcp-server-guide: 'Oficiální skilly Figmy pro server Figma MCP: z designu do kódu, z kódu do designu, Code Connect, design systémy a FigJam.'
+  openai-skills: Katalog skillů OpenAI včetně generování obrázků, řeči, přepisu, PDF, screenshotů a skillů pro Figmu.
+  baoyu-skills: 'Skilly pro tvorbu obsahu: generování obrázků, infografiky, diagramy, komiksy, prezentace, překlad a nástroje pro Markdown.'
+  ui-ux-pro-max-skills: Skilly pro UI/UX design pokrývající design systémy, branding, bannery, slajdy a stylování UI.
+  jezweb-claude-skills: 'Kolekce pluginů včetně designových podkladů: generování a zpracování obrázků, favicony, ikony a barevné palety.'
+  inference-sh-skills: 'Skilly pro AI mediální nástroje a návody: generování obrázků, videa a zvuku, avatary, design a psaní.'
