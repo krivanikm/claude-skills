@@ -1,0 +1,397 @@
+categories:
+  dev-workflow: 開発ワークフロー
+  web-dev: Web 開発
+  mobile: モバイルアプリ
+  game-dev: ゲーム開発
+  testing: テストと品質
+  devops-cloud: DevOps とクラウド
+  databases: データベース
+  linux: Linux とシステム管理
+  hardware: ハードウェアと組み込み
+  security: セキュリティとプライバシー
+  ai-agents: AI エージェントとオーケストレーション
+  data-analytics: データと分析
+  science: 科学と研究
+  trading-finance: トレードと金融
+  business: ビジネスとスタートアップ
+  marketing: マーケティングと SEO
+  legal: 法務とコンプライアンス
+  health: 健康とフィットネス
+  video: 動画
+  audio: 音声と音楽
+  image: 画像とメディア
+  design: デザインとフロントエンド
+  writing: ライティング
+  documents: ドキュメントとオフィス
+  productivity: 生産性
+  integrations: アプリと連携
+  learning: 学習と教育
+  meta: スキルのためのスキル
+summaries:
+  arch-update: Arch Linux を安全にアップデート。先に Arch のニュースと保留中の更新を確認し、更新コマンドを案内。更新後は .pacnew を処理し、再起動が必要かどうかも教えます。
+  daily-plan: 日々の計画とタスクをシンプルな Markdown ファイルで管理。期限の確認や振り返りにも対応します。
+  folder-tidy: ファイルを削除せずに、安全に棚卸しして整理します。
+  linux-diagnose: Wi-Fi、音声、Bluetooth、グラフィックス、ディスク、過熱、USB、クラッシュなど Linux の不具合を診断。ログは読み取り専用で収集し、原因を特定して影響の小さい順に対処法を提案します。
+  repo-status: ローカルの変更やリモートとの同期状況を含め、Git リポジトリの状態をまとめます。
+  study-buddy: 高校・大学の学習を、解説、クイズ、ノート作成、ガイド付き演習でサポートします。
+  system-cleanup: リスクレベル別にディスク容量を確保。まず読み取り専用で分析し、安全なもの・要確認・慎重に扱うものに分けて提案します。ユーザーのファイルは削除せず ~/TO-DELETE へ移動し、最後にレポートを出力します。
+  worker-router: コーディングタスクを外部 CLI エージェントや Claude のサブエージェントに振り分け、結果を検証します。
+  arduino-dev: arduino-cli によるヘッドレスの Arduino 開発。ボードの検出、コアとライブラリのインストール、正しい FQBN でのコンパイルと書き込み、タイムアウト付きのシリアル読み取り、よくあるエラーの解説に対応。代替として PlatformIO も扱えます。
+  commit-craft: 散らかった作業ツリーを、リポジトリのコミットメッセージ規約に沿ったきれいなアトミックコミットに整理します。シークレットやビルド成果物はコミットしません。
+  dependency-audit: 各エコシステム標準の outdated・脆弱性チェックツールを実行し、結果をリスク順に並べて、メジャーバージョンを変えない最小限の安全なアップグレードを提案します。
+  esp32-dev: ESP-IDF、Arduino-ESP32、PlatformIO、MicroPython による ESP32、S3、C3、C6 の開発。書き込みとブートローダーモード、パーティション、menuconfig、Wi-Fi と BLE の落とし穴、ディープスリープ、パニックのデコード、認証情報を git に入れない方法まで扱います。
+  fpga-dev: オープンソースの FPGA ワークフロー。Verilator で Verilog を lint し、Icarus と GTKWave で自己検証型テストベンチをシミュレーション、Yosys で合成、nextpnr で配置配線、openFPGALoader でボードに書き込みます。代替としてベンダーツールのバッチモードも利用可能。
+  privacy-scrub: ファイル、リポジトリ、ドキュメントを公開する前に、個人情報や機微なメタデータを検出します。
+  readme-refresh: README を実際のコードやスクリプトと突き合わせて点検し、安全な範囲でクイックスタートのコマンドを試し、古くなった部分を著者の文体で書き直します。
+  release-notes: 前回のタグ以降のコミットから Keep a Changelog 形式のエントリと次のセマンティックバージョンを作成し、push せずにタグ付けコマンドを提案します。
+  secret-scan: 公開や push の前に、作業ツリーと Git 履歴から漏えいした認証情報をスキャンします。
+  skill-auditor: Agent Skills の構造の妥当性、トリガーの明確さ、手順の安全性、スクリプト、公開に適したメタデータを監査します。
+  addyosmani-browser-testing-with-devtools: Chrome DevTools MCP を使って実ブラウザーでテスト。DOM、コンソールエラー、ネットワークリクエスト、パフォーマンスを調べます。
+  addyosmani-ci-cd-and-automation: 自動品質ゲート、テストランナー、デプロイ戦略を備えた CI/CD パイプラインを構築します。
+  addyosmani-git-workflow-and-versioning: Git ワークフローを整えます。ブランチ運用、散らかったツリーからのアトミックコミット、コンフリクト解消、PR の作成とレビューまで対応。
+  addyosmani-spec-driven-development: コーディングの前に仕様を書きます。新規プロジェクトや要件が曖昧なときに、PRD、目標、スコープを整理します。
+  aklofas-emc: KiCad 基板の EMC 事前コンプライアンスのリスクを分析。グランドプレーン、デカップリング、クロック配線、差動ペア、リターンパス、ESD、シールドを対象にします。
+  aklofas-jlcpcb: JLCPCB での基板製造と実装をガイド。BOM と CPL の生成、基本部品と拡張部品の違い、設計ルール、KiCad 基板の発注フローを扱います。
+  aklofas-kicad: KiCad の回路図と PCB レイアウトを解析。ネットのトレース、DRC/ERC と DFM のチェック、レギュレーターと電源ツリーのレビュー、BOM データの抽出を行い、確度ラベル付きで結果を示します。
+  aklofas-spice: KiCad 回路図内のサブ回路で SPICE シミュレーション(ngspice、LTspice、Xyce)を自動実行し、フィルター、分圧、オペアンプのゲイン、水晶の負荷容量を検証します。
+  alirezarezvani-contract-and-proposal-writer: 米国、EU、英国、DACH 向けのフリーランス契約書、提案書、SOW、NDA、MSA を構造化された Markdown で作成します。法的助言ではありません。
+  alirezarezvani-customer-success-manager: スコアリングスクリプトで顧客アカウントの健全性、解約リスク、拡大機会をレビューします。
+  alirezarezvani-month-end-close: 月次・四半期の決算プロセスを実行し、効率化します。チェックリスト、銀行・補助元帳の突合、変動差異の説明に対応。
+  alirezarezvani-revenue-operations: 営業パイプラインと予測の健全性をチェック。パイプラインカバレッジ、予測精度、マジックナンバー、CAC 回収期間を確認します。
+  alirezarezvani-saas-metrics-coach: 売上と顧客の数値から、ARR、MRR、チャーン、LTV、CAC、NRR のほか、クイックレシオやユニットエコノミクスを算出します。
+  alirezarezvani-stock-analysis: 検証済みのデータ、財務比率、スコア、バリュエーションで、上場株式や企業(米国、グローバル、NSE、BSE)を分析、調査、評価します。
+  android-jetpack-compose-performance: Jetpack Compose の UI コードを診断・最適化し、再コンポジションのオーバーヘッド、フレーム落ち、ラグを削減します。
+  android-migrate-xml-views-to-jetpack-compose: Android の XML View を Jetpack Compose へ移行する手順を、計画やテーマ設定から XML の後片付けまで体系的にガイドします。
+  android-navigation-3: Jetpack Navigation 3 の導入と移行を行い、ディープリンク、複数のバックスタック、シーン、条件付きナビゲーションを実装します。
+  android-testing-setup: Android アプリのテスト戦略を立て、ユニット、UI、スクリーンショット、E2E テスト用のライブラリとハーネスをセットアップします。
+  anthropics-academy-guide: Claude や Claude 製品の使い方に関する質問に対して、Claude Academy から合ったコース、チュートリアル、ユースケースを案内します。
+  anthropics-account-research: 対象企業と担当者を調査します。概要、最新ニュース、想定される優先事項、ICP 適合度をまとめ、CRM のレコードと照合します。
+  anthropics-algorithmic-art: p5.js でジェネレーティブアートを制作。シード付き乱数とインタラクティブなパラメータ探索で、フローフィールドやパーティクルシステムなどを作れます。
+  anthropics-analyze: 簡単な指標の確認から、トレンド、減少要因、セグメント比較まで関係者向けの本格的な分析まで、データに関する質問に答えます。
+  anthropics-brand-guidelines: Anthropic 公式のブランドカラーとタイポグラフィを適用し、アーティファクトをそのルック&フィールに合わせます。
+  anthropics-brand-review: ブランドボイス、スタイルガイド、メッセージングの柱に照らしてコンテンツをレビュー。逸脱を重要度別に指摘し、修正前後の例を示します。
+  anthropics-build-dashboard: クエリ結果から、KPI カード、グラフ、フィルター、テーブルを備えた自己完結型のインタラクティブ HTML ダッシュボードを作成します。
+  anthropics-call-prep: 商談前のブリーフを作成。参加者、アカウントの履歴、過去の通話の文脈、進行中の案件の状況、ディスカバリー質問の提案をまとめます。
+  anthropics-campaign-plan: 目標、オーディエンス、メッセージ、チャネル戦略、コンテンツカレンダー、成功指標を含む完全なキャンペーンブリーフを作成します。
+  anthropics-canvas-design: デザイン哲学に基づき、オリジナルのビジュアルアートやポスターを .png と .pdf で制作します。
+  anthropics-cash-flow-snapshot: 会計元帳、決済プラットフォーム、CSV から、信頼区間とリスクフラグ付きの 30/60/90 日キャッシュフロー予測を作成します。
+  anthropics-claude-api: Claude API と Anthropic SDK のリファレンス。モデル ID、料金、パラメーター、ストリーミング、ツール利用、MCP、エージェント、キャッシュ、モデル移行を扱います。
+  anthropics-clinical-trial-protocol-skill: 医療機器や医薬品の臨床試験プロトコルを作成。類似の試験を調べて試験デザインに反映します。
+  anthropics-compliance-check: 提案された施策や機能のコンプライアンスをチェックし、適用される規制、必要な承認、リスク領域を洗い出します。
+  anthropics-comps-analysis: 事業指標、バリュエーション倍率、統計的ベンチマークを含む類似企業分析を、スプレッドシート形式で作成します。
+  anthropics-create-cowork-plugin: Cowork セッションで新しいプラグインをゼロから作る手順をガイドし、完成した .plugin ファイルを納品します。
+  anthropics-dcf-model: SEC 提出書類とアナリストレポートから、キャッシュフロー予測、WACC、感応度分析を備えた DCF 株式価値評価モデルを構築します。
+  anthropics-discernment-nudge: 内容のある回答や下書きのあとに、助言、計画、見積もり、事実に関する主張を鵜呑みにせず批判的に確認するよう促します。
+  anthropics-doc-coauthoring: ドキュメント、提案書、技術仕様の共同執筆を、文脈の収集、反復による洗練、結果の検証という流れでガイドします。
+  anthropics-docx: Word 文書(.docx)とテンプレート(.dotx)の作成、読み取り、編集を行います。書式設定、目次、変更履歴にも対応。
+  anthropics-earnings-analysis: 四半期決算について、予想との比較(ビート/ミス)、主要指標、更新後の予想、見直した投資仮説を含むエクイティリサーチの決算レポートを作成します。
+  anthropics-explore-data: 新しいテーブルやファイルをプロファイリング。形状、欠損率、分布、重複、不審な値を調べ、分析の方向性を提案します。
+  anthropics-fhir-developer-skill: Patient、Observation、Encounter、Condition、MedicationRequest などの FHIR REST エンドポイントを構築するためのガイドです。
+  anthropics-frontend-design: UI の構築や刷新で、個性と意図のあるビジュアルデザインを実現するための指針。美的方向性、タイポグラフィ、テンプレート的な既定値の回避を扱います。
+  anthropics-icd10-cm-skill: プロのコーダーがレセプトを作る要領で、診療記録から請求可能な ICD-10-CM 診断コードを抽出します。
+  anthropics-internal-comms: 状況報告、経営陣向けアップデート、ニュースレター、FAQ、インシデントレポートなど、社内コミュニケーションを一般的な社内フォーマットで作成します。
+  anthropics-launch-your-agent: 創業者が Claude Managed Agents 上でエージェントを構築、公開、評価、改善するのを支援します。スケジュール実行のデプロイにも対応。
+  anthropics-legal-risk-assessment: 重大度と発生可能性のフレームワークで法的リスクを分類し、上級弁護士や外部弁護士へのエスカレーション基準を示します。
+  anthropics-mcp-builder: LLM が外部サービスを利用できるようにする高品質な MCP サーバーを、設計の良いツールで Python(FastMCP)または TypeScript で構築するためのガイドです。
+  anthropics-memory-management: CLAUDE.md を作業メモリ、メモリディレクトリを知識ベースとする二層のメモリシステム。略語や社内用語も解読します。
+  anthropics-pdf: PDF の読み取り、抽出、結合、分割、回転、透かし、フォーム入力、暗号化、作成を行います。スキャン文書の OCR にも対応。
+  anthropics-pptx: PowerPoint プレゼンテーション(.pptx、.potx)の作成、読み取り、編集、テキスト抽出を行います。スライド資料やピッチデックにも対応。
+  anthropics-prior-auth-review-skill: 事前承認申請に対する保険者の審査を自動化し、医学的必要性を評価して判定を作成します。
+  anthropics-proposal-builder: ヒアリングメモ、議事録、RFP から、自社テンプレートに基づくブランド準拠の見積付き提案書、見積書、作業範囲記述書を作成します。
+  anthropics-reconciliation: 総勘定元帳の残高を補助元帳、銀行明細、第三者データと突合して勘定を照合し、差異項目を分類します。
+  anthropics-review-contract: 交渉プレイブックに照らして契約書をレビューし、逸脱を指摘してレッドラインを作成、ビジネスへの影響を分析します。
+  anthropics-scientific-problem-selection: 研究者が研究課題を選び、アイデアを売り込み、プロジェクトのリスクを評価し、戦略的な意思決定で行き詰まったときの突破口を見つけるのを支援します。
+  anthropics-skill-creator: スキルの作成、改善、評価を行います。評価の実行、性能のベンチマーク、トリガー精度向上のための説明文の最適化に対応。
+  anthropics-slack-gif-creator: Slack 向けに最適化したアニメーション GIF を作るための制約、検証ツール、アニメーションの考え方を提供します。
+  anthropics-sql-queries: ウェアハウスの各方言(Snowflake、BigQuery、PostgreSQL)で、CTE やウィンドウ関数を含む正確で高性能な SQL を書き、方言間の変換も行います。
+  anthropics-statistical-analysis: 記述統計、トレンド分析、外れ値検出、仮説検定を適用し、結果の解釈を支援します。
+  anthropics-task-management: 共有の TASKS.md ファイルを使ったシンプルなタスク管理。コミットメントの追加、完了、追跡ができます。
+  anthropics-theme-factory: 色とフォントの 10 種類のプリセットテーマのいずれかをスライド、ドキュメント、HTML ページに適用します。新しいテーマをその場で生成することも可能です。
+  anthropics-thesis-tracker: ポートフォリオの保有銘柄やウォッチリスト銘柄の投資仮説を管理し、データポイント、カタリスト、マイルストーンを継続的に追跡します。
+  anthropics-triage-nda: 受領した NDA を GREEN、YELLOW、RED に分類。勧誘禁止、競業避止、例外規定の欠落をスクリーニングします。
+  anthropics-validate-data: 共有前の分析を QA。手法、計算の正確さ、集計ロジック、結論がデータで裏付けられているかを確認します。
+  anthropics-variance-analysis: 財務差異を要因に分解し、説明文とウォーターフォール分析を作成。予算対実績や前期比の変動に使えます。
+  anthropics-web-artifacts-builder: React、Tailwind CSS、shadcn/ui を使って、状態管理、ルーティング、共有コンポーネントが必要な高度なマルチコンポーネント HTML アーティファクトを作るためのツールです。
+  anthropics-webapp-testing: Playwright でローカルの Web アプリをテスト。フロントエンドの動作検証、UI のデバッグ、スクリーンショットの取得、ブラウザーログの読み取りを行います。
+  anthropics-xlsx: スプレッドシートファイル(.xlsx、.csv、.tsv)の作成、読み取り、編集、クリーニングを行います。数式、書式、グラフにも対応。
+  avatarsd-kicad-schematic: KiCad の回路図と PCB をプログラムで生成・変更します。幾何学的な検証、ヘッドレス ERC、レンダリングによる目視確認付き。
+  avdlee-swift-concurrency: Swift Concurrency の問題を診断し、コールバックを async/await にリファクタリング、Swift 6 への移行(アクター、Sendable、データ競合)をガイドします。
+  avdlee-swiftui-expert-skill: iOS と macOS 向けの SwiftUI の記述、レビュー、リファクタリングを支援。状態と @Observable のデータフロー、レイアウト、パフォーマンス、Liquid Glass を扱います。
+  awslabs-aws-lambda: AWS Lambda とイベントソースを使ったサーバーレスアプリケーションを設計、構築、デプロイ、テスト、デバッグします。
+  awslabs-deploy: コードベースを分析し、最適な AWS サービスにデプロイします。アーキテクチャの提案とコスト見積もり付き。
+  awslabs-dsql: Aurora DSQL での開発を支援。スキーマ、クエリ、マイグレーション、クエリプランの診断、PostgreSQL から DSQL へのスキーマ変換に対応します。
+  ayghri-i-have-adhd: ADHD のある読み手向けに出力を整えます。次の行動を先頭に置き、手順に番号を振り、現在の状態を言い直し、脱線を抑え、所要時間の目安を示します。
+  blader-humanizer: AI っぽい文章を、内容は変えずに人間の書き手が書いたような文章に書き直します。
+  browserbase-browser: CLI から自然言語で Web ブラウジングを自動化。Browserbase のリモートセッション、CAPTCHA 解決、プロキシに対応します。
+  cloudflare-nextjs-on-cloudflare: vinext で Next.js アプリを Cloudflare Workers 上に構築、移行、デプロイし、vinext と OpenNext の選択も支援します。
+  cloudflare-web-perf: Web サイトの読み込みとインタラクションのパフォーマンス、Core Web Vitals、Lighthouse スコアを監査し、最適化します。
+  cloudflare-workers-best-practices: 本番向け Workers の作成、レビュー、設定に関する Cloudflare 公式のベストプラクティス。
+  cloudflare-wrangler: ローカル開発、プレビュー、デプロイ、リソース管理のための Wrangler CLI コマンドを実行し、トラブルシューティングします。
+  coreyhaines31-ai-seo: ChatGPT、Perplexity、AI Overviews などの AI 回答でコンテンツが引用・推奨されるようにします。AEO、GEO、AI 可視性を扱います。
+  coreyhaines31-cold-email: B2B のコールドアウトバウンドを作成・運用します。メール、フォローアップ、送信ドメイン、到達率、LinkedIn、ケイデンスを扱います。
+  coreyhaines31-copy-editing: 既存のコピーをゼロから書き直さずに、編集、引き締め、校正します。AI らしさも取り除きます。
+  coreyhaines31-copywriting: ホームページ、ランディングページ、料金ページのコピーを書き、書き直します。どの見出しやメッセージを前面に出すかも助言します。
+  coreyhaines31-launch: 製品や機能のローンチを計画します。Product Hunt、ベータと早期アクセス、ウェイトリスト、GTM、ローンチチェックリスト、リリースノートを扱います。
+  coreyhaines31-pricing: 価格とパッケージングの設定を支援。ティア、価値指標、席数課金と従量課金、フリーミアムとトライアル、支払意思額、料金ページを扱います。
+  coreyhaines31-seo-audit: SEO を監査・診断します。技術的な問題、インデックス、オンページとタイトル、Core Web Vitals、トラフィックが落ちた理由やページが上位に出ない理由を調べます。
+  dbt-labs-using-dbt-for-analytics-engineering: ref() と source() を使って dbt モデルを構築・変更し、テストを書いて dbt show で結果を検証します。
+  dimillian-swiftui-performance-audit: コードとアーキテクチャから SwiftUI の実行時パフォーマンスを監査します。描画の遅さ、スクロールのカクつき、余分なビュー更新を調べます。
+  dreambigou-eli5: あらゆるトピック、コード、エラーを、5 歳の子どもからマネージャーまで、相手に合わせたレベルで説明します。
+  duckdb-query: アタッチした DuckDB データベース、またはデータファイルに直接、DuckDB の Friendly SQL で SQL や自然言語の質問を実行します。
+  duckdb-read-file: あらゆるデータファイル(CSV、JSON、Parquet、Excel、SQLite、リモートの S3 や HTTPS)を読み取ってプレビューし、データセットをプロファイリングします。
+  el4cteo-godot-architecture: スケーラブルな Godot 4.7 プロジェクトを構成します。シーン構成、オートロード、イベントバス、カスタム Resource、ステートマシン、セーブ/ロードを扱います。
+  el4cteo-godot-core: Godot 4.7(GDScript または C#)タスクの入口。正確な API 検索、ヘッドレス実行、安全なシーン編集、専門スキルへの振り分けを行います。
+  elevenlabs-dubbing: ElevenLabs で音声や動画を他言語に吹き替え。元の話者の声を保ちます。
+  elevenlabs-music: ElevenLabs Music API で、インストゥルメンタル曲、歌詞付きの曲、ジングルを生成します。
+  elevenlabs-sound-effects: ElevenLabs を使い、テキストの説明から効果音、環境音、UI サウンドを生成します。
+  elevenlabs-speech-to-text: ElevenLabs Scribe v3 で音声と動画をテキストに書き起こします。字幕や会議の文字起こしにも対応。
+  elevenlabs-text-to-speech: テキストを音声に変換する ElevenLabs 公式スキル。90 以上の言語でナレーションや音声アプリを作成できます。
+  esphome-component-codegen: ESPHome 公式による、コンポーネントの Python 側のガイド。__init__.py、プラットフォームファイル、to_code、ハブの子エンティティ、ピン、uart/i2c/spi ヘルパーを扱います。
+  esphome-embedded-memory: マイコンでヒープの断片化を避けるための C++ コンテナとストレージの選び方に関する ESPHome 公式ガイダンス(std::array、StaticVector、FixedVector、RAMAllocator)。
+  expo-eas-update: JavaScript とアセットの OTA 更新のために EAS Update を設定します。ブランチ、チャンネル、ランタイムバージョン、古いビルドのデバッグを扱います。
+  expo-expo-router: Expo Router 公式ガイド。ファイルベースのルート、動的ルート、ネイティブスタックとタブ、モーダル、フォームシート、ヘッダーを扱います。
+  expo-expo-upgrade: Expo SDK のバージョンアップと、それに伴う依存関係の問題の解決に関する指針です。
+  figma-figma-code-connect: Figma のコンポーネントをコードスニペットに対応付ける Figma Code Connect ファイルを作成・保守します。
+  figma-figma-design-to-code: Figma MCP のデザインコンテキストを使い、Figma のデザインをコードとして実装する Figma 公式スキルです。
+  figma-figma-generate-design: コードや説明文から、アプリのページや複数セクションのレイアウトを Figma 上に構築する Figma 公式スキルです。
+  figma-figma-generate-library: コードベースから Figma 上のデザインシステム(変数、コンポーネント、テーマ)を構築・更新する Figma 公式スキルです。
+  figma-figma-use: use_figma MCP ツールで Figma に書き込むための公式の前提スキル。Plugin API のルールとよくある落とし穴を扱います。
+  firebase-firebase-firestore: Cloud Firestore のセットアップとクエリ。データモデリング、セキュリティルール、インデックス、Web、モバイル、管理用 SDK との連携を扱います。
+  firebase-firebase-security-rules-auditor: Firestore と Cloud Storage のセキュリティルールを監査し、権限昇格、ロールの回避、所有者チェックの抜けを見つけます。
+  flutter-flutter-add-widget-test: WidgetTester を使って、描画、タップ、スクロール、テキスト入力を検証するコンポーネント単位のウィジェットテストを書きます。
+  flutter-flutter-apply-architecture-best-practices: 新規プロジェクトやスケーラブルなリファクタリングで、推奨されるレイヤー構成(UI、ロジック、データ)で Flutter アプリを構成します。
+  getsentry-commit: コミットするとき、またはコミットメッセージを下書きするときに、課題への参照付きの Sentry 流のコンベンショナルコミットを作成します。
+  getsentry-find-bugs: ローカルブランチの変更に含まれるバグ、セキュリティ脆弱性、コード品質の問題を見つけます。
+  getsentry-iterate-pr: 対応が必要な CI が通り、重要度が高い・中程度のレビュー指摘に対応できるまで PR を反復して改善します。
+  getsentry-security-review: インジェクション、XSS、認証、認可、暗号の問題を対象に、確度評価付きで体系的にセキュリティコードレビューを行います。
+  getsentry-skill-scanner: インストール前に、エージェントスキルに含まれるプロンプトインジェクション、悪意のあるスクリプト、過剰な権限、シークレットの露出をスキャンします。
+  getsentry-skill-writer: Agent Skills 仕様に沿って、ソースの記録と検証を行いながらエージェントスキルを作成、統合、改善します。
+  googleworkspace-gws-calendar: Google カレンダーのカレンダーと予定を管理する Google Workspace CLI 公式スキルです。
+  googleworkspace-gws-drive: ドライブのファイル、フォルダ、共有ドライブを管理する Google Workspace CLI 公式スキルです。
+  googleworkspace-gws-gmail: Gmail の送信、閲覧、管理を行う Google Workspace CLI 公式スキルです。
+  googleworkspace-gws-sheets: Google スプレッドシートの読み書きを行う Google Workspace CLI 公式スキルです。
+  hashicorp-refactor-module: HashiCorp のモジュール設計原則に従い、モノリシックな Terraform 構成を再利用可能なモジュールに変換します。
+  hashicorp-terraform-style-guide: HashiCorp 公式のスタイル規約とベストプラクティスに沿った Terraform HCL を生成します。
+  hashicorp-terraform-test: Terraform テストの書き方と実行のガイド。.tftest.hcl ファイル、run ブロック、アサーション、プロバイダーのモックを扱います。
+  haxqer-godot: Godot 4 のゲームを構築・修正します。シーン、リソース、シェーダーのヘッドレスでの確認と編集、GDScript の lint、スモークテスト、エクスポートを行います。
+  hdl-tools-fpga-emulation: FPGA プロトタイピング。ASIC の RTL の適応、マルチ FPGA 分割、合成とタイミングクロージャ、ハードウェアの立ち上げ、プロトタイプ上でのソフトウェア検証を扱います。
+  hdl-tools-functional-verification: UVM ベースの機能検証。テストベンチのアーキテクチャ、テスト計画、制約付きランダム刺激、カバレッジクロージャ、リグレッションのサインオフを扱います。
+  hdl-tools-logic-synthesis: RTL からゲートレベルネットリストへの論理合成。SDC 制約、タイミング/面積/電力に向けたコンパイル戦略、ネットリストの品質チェック、LEC を扱います。
+  hdl-tools-rtl-design: SystemVerilog の RTL 設計。モジュール計画、コーディング規約、lint、CDC/RDC 解析、ASIC や FPGA 向けの合成可否チェックを扱います。
+  heygen-com-heygen-translate: HeyGen の音声クローンとリップシンクで、既存の動画を他言語に翻訳・吹き替えします。
+  heygen-com-heygen-video: v3 Video Agent パイプラインでプレゼンター付きのアバター動画を生成する HeyGen 公式スキル。プロンプトとアバター・音声の選択を扱います。
+  huggingface-huggingface-papers: Hugging Face の論文ページと arXiv の論文を Markdown として読み込み、メタデータ、関連モデル、データセット、リポジトリを取得して研究内容を要約します。
+  imbad0202-deep-research: 学術研究向けのマルチエージェント調査パイプライン。問いの設定、方法論、文献探索、ファクトチェック、システマティックレビューを扱います。
+  jakeschincariol-trader-alerts: 価格、ストップ、取引開始のベルに達したら知らせます。無料の遅延相場を使い、トレードプランをストップ、ターゲット、引けまでの手仕舞いアラートに変換します。
+  jakeschincariol-trader-analyst: SEC EDGAR から報告数値を直接読み取り、前年同期と比べた売上、利益率、純利益、EPS の変化を要約します。
+  jakeschincariol-trader-broker: 承認済みの注文をブローカーに送信します。既定はペーパートレードで、明示的な了承なしには送りません。各注文を分かりやすいチケットで表示し、Alpaca MCP のセットアップも扱います。
+  jakeschincariol-trader-budget: 予算と 1 取引あたりの最大損失に合わせてポジションサイズを決め、エントリー、ストップロス、利確を含むブラケット注文を 1 件作成します。発注はしません。
+  jakeschincariol-trader-entry: 無料の Yahoo のバーを使い、セットアップをバーごとに監視して、寄り付き後のレンジ高値を上回って確定した最初のバーでエントリーを知らせます。注文は出しません。
+  jakeschincariol-trader-exit: エントリー前にストップとターゲットを設定します。既定はオープニングレンジの中間値と 2R のターゲットで、無効なストップや狭すぎるストップは却下します。
+  jakeschincariol-trader-news: Yahoo Finance の見出しと SEC の 8-K 提出書類から、ウォッチ中の全銘柄の速報を追跡し、前回確認以降の新着だけをタグ付きで表示します。
+  jakeschincariol-trader-pelosi: 下院書記官に提出された STOCK Act の取引開示を監視し、新しい提出があるたびに一度だけ通知します。各 PDF を整った表に変換し、保有銘柄の取引にはフラグを付けます。
+  jakeschincariol-trader-risk: すべての取引を上限(最大損失、リスクリワード、1 日の損失、取引回数、エントリー時間帯)に照らして確認し、ブローカーに届く前に PASS か BLOCK を出力します。
+  jakeschincariol-trader-scanner: 無料の Yahoo データで、米国上場株から 20 日ブレイクアウト、ブルフラッグ、売られすぎからの反発、オープニングレンジブレイクアウトなどのセットアップをスキャンし、ウォッチリストを作成します。
+  jakeschincariol-trader-timemachine: 銘柄自身の 5 分足と過去のセットアップ発生ごとの結果から、トレードプランを 1 万回リプレイし、ターゲット到達、ストップ到達、どちらでもない確率を示します。
+  jeffallan-atlassian-mcp: MCP 経由で Jira と Confluence を連携。JQL クエリ、チケット更新、CQL でのページ検索、スプリント、バックログを扱います。
+  jeffallan-devops-engineer: Dockerfile、CI/CD パイプライン、Kubernetes マニフェスト、Terraform/Pulumi テンプレートのほか、GitOps とランブックも作成します。
+  jeffallan-embedded-systems: マイコンのファームウェアを開発します。STM32、FreeRTOS、ベアメタル、周辺機能、割り込み、DMA、省電力化を扱います。
+  jeffallan-game-developer: Unity/Unreal 向けのゲームシステムを構築します。ECS、物理、マルチプレイのネットワーク、シェーダー、フレームレート最適化を扱います。
+  jeffallan-kubernetes-specialist: Kubernetes マニフェストを作成し、Pod のセキュリティとネットワーク分離を設定、Pod のクラッシュをデバッグし、ワークロードを適正サイズにします。
+  jeffallan-mcp-developer: TypeScript または Python の SDK で MCP のサーバーとクライアントを構築、デバッグ、拡張します。ツールハンドラー、トランスポート、スキーマ検証を扱います。
+  jeffallan-nextjs-developer: App Router、サーバーコンポーネントとアクション、ルートハンドラー、ミドルウェア、ストリーミング SSR、メタデータを備えた Next.js 15 以降のアプリを構築します。
+  jeffallan-pandas-pro: pandas の DataFrame 作業を行います。クレンジング、結合、ピボット、groupby 集計、時系列のリサンプリング、欠損値の処理を扱います。
+  jeffallan-playwright-expert: Playwright の E2E テスト、ページオブジェクト、フィクスチャを書き、不安定なテストを直し、CI 連携とビジュアルリグレッションを追加します。
+  jeffallan-postgres-pro: PostgreSQL を最適化します。EXPLAIN 分析、JSONB、拡張機能、レプリケーション、VACUUM のチューニング、監視を扱います。
+  jeffallan-prompt-engineer: LLM のプロンプトを書き、リファクタリングし、評価します。テンプレート、構造化出力、評価基準、テストスイートを扱います。
+  jeffallan-react-expert: React 18 以降のアプリを構築します。コンポーネント、カスタムフック、状態管理、Server Components、Suspense、クラスコンポーネントからの移行を扱います。
+  jeffallan-secure-code-guardian: 認証と認可を安全に実装し、OWASP Top 10 に備えます。ハッシュ化、パラメーター化 SQL、CORS、CSP を扱います。
+  jeffallan-sql-pro: 遅い SQL クエリを最適化し、複雑な結合やウィンドウ関数を書き、データベーススキーマを設計・移行します。
+  jeffallan-test-master: ユニット、結合、E2E、パフォーマンス、セキュリティの各テストにわたって、テスト、モック戦略、テスト計画を生成します。
+  jeffallan-vue-expert: Composition API、Pinia ストア、コンポーザブル、PWA 機能、最適化された Vite ビルドを用いて Vue 3 のコンポーネントを構築します。
+  jeffli1993-seo-audit: 単一ページを対象にした、初心者向けの手軽で軽量な SEO 監査。分かりやすい指摘と修正案を示します。
+  jezweb-ai-image-generator: Gemini や GPT の画像 API で AI 画像を生成します。モデルの選び方、プロンプトのフレームワーク、マルチターン編集を扱います。
+  jezweb-image-processing: Pillow を使って、Web 向けの画像のリサイズ、クロップ、変換、最適化を行い、サムネイルや OG カードを作成します。
+  jimliu-baoyu-diagram: CSS カスタムプロパティで切り替えられるダーク/ライトテーマ付きの、プロフェッショナルな技術図や概念図を作成します。
+  jimliu-baoyu-image-gen: 多数のプロバイダー(OpenAI、Google、DashScope、Replicate など)に対応した AI 画像生成。参照画像、アスペクト比、バッチモードに対応します。
+  jimliu-baoyu-infographic: 21 種類のレイアウトと 22 種類のビジュアルスタイルから、コンテンツをもとに公開品質のインフォグラフィックを生成します。
+  jimliu-baoyu-markdown-to-html: Markdown を、テーマ、コードハイライト、数式、Mermaid、PlantUML、脚注付きのスタイル済み HTML に変換します。
+  jimliu-baoyu-slide-deck: コンテンツからスライド資料を生成します。スタイル指定付きのアウトラインを作り、各スライドを画像として作成します。
+  jimliu-baoyu-translate: 記事、ファイル、URL をクイック、通常、高品質の各モードで翻訳します。独自の用語集にも対応。
+  jimliu-baoyu-youtube-transcript: URL から YouTube の文字起こし、字幕、サムネイル画像をダウンロードします。言語、翻訳、チャプターにも対応。
+  jl-codes-pio-manager: PlatformIO のビルド、アップロード、ライブラリ管理、テスト、シリアルログを 1 つの CLI で実行し、PORT_BUSY と ESP32 のポートずれのエラーを修正します。
+  jl-codes-platformio-debug: PlatformIO のビルド、アップロード、設定の失敗を診断します。コンパイラエラー、ライブラリ不足、platformio.ini の問題、メモリ超過、クラッシュ時のバックトレースを扱います。
+  k-dense-ai-hypothesis-generation: 観察結果を、検証可能な仮説、競合する説明、判別力のある予測、事前登録に使える分析計画に落とし込みます。
+  k-dense-ai-literature-review: PubMed、arXiv、bioRxiv、Semantic Scholar を横断して、体系的レビュー、スコーピングレビュー、ナラティブレビューを実施し、検索の網羅状況を記録します。
+  k-dense-ai-paper-lookup: 18 の学術 API(PubMed、arXiv、OpenAlex、Crossref、Unpaywall など)で、論文、引用、オープンアクセスの全文を検索します。
+  k-dense-ai-peer-review: 主張と根拠、統計、再現性、引用のチェックを備えた、建設的で根拠に基づく査読コメントの下書きを作成します。
+  k-dense-ai-scientific-writing: 科学論文の原稿を、根拠の出典管理、報告ガイドラインの網羅、整合性チェックを行いながら、執筆、改訂、監査します。
+  k-dense-ai-statistical-analysis: 研究データの統計分析をガイドします。検定の選択、前提条件の確認、効果量、検出力分析、APA 形式での報告を扱います。
+  kepano-obsidian-cli: Obsidian CLI を使って、ノート、タスク、プロパティの閲覧、作成、検索、管理を行い、プラグインやテーマも開発します。
+  kepano-obsidian-markdown: ウィキリンク、埋め込み、コールアウト、プロパティを含む Obsidian Flavored Markdown を作成・編集します。
+  kukucaicndy-esp32-dev-idf: ESP32 の ESP-IDF 開発ワークフロー。環境構築、プロジェクト作成、コンパイル、書き込み、モニター、JTAG デバッグを Windows、Linux、macOS で扱います。
+  kulaxyz-self-learning: 今のセッションで苦労して身につけたワークフローを再利用可能なスキルとして記録し、次回以降のセッションを最初から把握した状態で始められるようにします。
+  lackeyjb-playwright-skill: Playwright によるブラウザー自動化。開発サーバーの自動検出、テストスクリプトの作成、スクリーンショット、レスポンシブレイアウトとログインフローの確認を行います。
+  langchain-ai-langchain-build-agent: Deep Agents、LangGraph、LangChain で LLM アプリやエージェントを構築するための LangChain 公式ガイダンスです。
+  leokemp223-build-idf: 付属のスクリプトで ESP-IDF ファームウェアプロジェクトを設定し idf.py build でビルドして、生成されたファームウェア成果物の場所を特定します。
+  leokemp223-debug-gdb-openocd: 付属のスクリプトで OpenOCD 経由の GDB セッションを開始またはアタッチし、ファームウェアの書き込み、ライブデバッグ、クラッシュ状態の調査を行います。
+  lilithsemi-fpga-bringup: ビットストリームを実機の FPGA にロードし、JTAG や GPIO で駆動・観測します。Raspberry Pi からのビットバン JTAG や、気づきにくい書き込み失敗も扱います。
+  lilithsemi-fpga-synthesis-fit: ECP5 などの FPGA 向けに yosys と nextpnr で RTL を合成します。面積と配線混雑の改善、Fmax の測定、ブロック RAM のインスタンス化を行います。
+  luyanfcp-kicad-drc-triage: KiCad の DRC 結果(クリアランス、コートヤード、未接続、配線幅)の読み方と、各違反を解消する基板の修正方法を解説します。
+  luyanfcp-kicad-mcu-check: KiCad 設計のマイコン配線(ストラップピン、予約済みのフラッシュピン、入力専用 GPIO、デカップリング)をチェックし、ATtiny と従来の ESP32 でファームウェアをシミュレーションします。
+  makenotion-notion-cli: 公式の Notion CLI(ntn)で、Notion API の呼び出し、ページ作成、データベースのクエリ、ファイルのアップロード、ワーカーのデプロイを行います。
+  makenotion-notion-knowledge-capture: 会話やメモを、Notion のウィキページ、ハウツーガイド、FAQ、意思決定記録として残します。
+  makenotion-notion-meeting-prep: Notion のコンテキストとリサーチをもとに、会議のアジェンダ、事前資料、意思決定ブリーフを準備します。
+  mattpocock-diagnosing-bugs: 何かが壊れている、例外を投げる、失敗する、遅いといったときの、難しいバグやパフォーマンス劣化のための診断ループです。
+  mattpocock-tdd: テスト駆動開発。レッド・グリーン・リファクタリングと結合テストで、テストファーストに機能を作り、バグを直します。
+  microsoft-aks-troubleshooting: 稼働中の Azure Kubernetes Service のインシデント(CrashLoopBackOff、ノードの NotReady、DNS と Ingress の障害)を、読み取り専用で根拠を重視してデバッグします。
+  microsoft-playwright-cli: ブラウザー操作の自動化、Web ページのテスト、Playwright テストの扱いに関する Playwright CLI 公式スキルです。
+  milind220-ki-stack-orient: KiCad の最初の道しるべ。プロジェクトファイルの場所を特定し、kicad-cli と Python IPC を確認して、設計に取り組む最適な方法を選びます。
+  milind220-ki-stack-pcb: 基板レベルの KiCad ワークフロー。フットプリント、配線、ゾーンの確認、PCB のレンダリング、DRC の実行、製造用データの出力を行います。
+  muratcankoylan-context-compression: 長いエージェントセッションを、決定事項、ファイル、リスク、次のステップを残す構造化サマリーと引き継ぎで圧縮します。
+  muratcankoylan-context-fundamentals: コンテキストエンジニアリングの基礎を解説します。コンテキストウィンドウの構造、アテンションの仕組み、量より質が重要な理由。
+  muratcankoylan-memory-systems: エージェント向けの永続メモリを設計します。セッションをまたぐ保持、エンティティの追跡、グラフやベクトルによる検索、統合を扱います。
+  muratcankoylan-multi-agent-patterns: マルチエージェントシステムの設計をガイドします。コンテキストの分離、スーパーバイザーやスウォームによる調整、ハンドオフ、複数エージェントが妥当な場面。
+  muratcankoylan-tool-design: エージェントのツールを設計します。振り分けやすい説明、スキーマ、レスポンス形式、エラーメッセージ、MCP サーバーの設計を扱います。
+  neondatabase-neon-postgres: Neon Postgres のガイド。接続、プーリング、マイグレーション、ブランチのワークフロー、オートスケーリング、リードレプリカを扱います。
+  nextlevelbuilder-design-system: トークンアーキテクチャとコンポーネント仕様。3 層のデザイントークン、CSS 変数、余白とタイポグラフィのスケールを扱います。
+  nextlevelbuilder-ui-ux-pro-max: Web、モバイル、デスクトップ向けの UI/UX デザインインテリジェンス。コンポーネント、アクセシビリティ、レイアウト、タイポグラフィ、色、スタック別のヒントを扱います。
+  nice-wolf-studio-unity-foundations: Unity 6 の基本概念。GameObject、Component、Scene、Prefab、ScriptableObject、プロジェクトの規約を扱います。
+  nice-wolf-studio-unity-game-architecture: Unity のアーキテクチャにおける判断パターン。Service Locator と Singleton と DI の比較、イベントバスと ScriptableObject チャンネルの比較、コンポジション。
+  obra-brainstorming: 新機能、コンポーネント、動作変更など、ソフトウェア内外を問わずあらゆる創作的な作業の前に、意図と設計を掘り下げます。
+  obra-diagnosing-superpowers: 作業の繰り返し、無視された計画、発動しなかったスキルなど、うまくいかなかった Superpowers セッションを診断し、バグレポートの準備を支援します。
+  obra-dispatching-parallel-agents: 状態を共有しない 2 つ以上の独立したタスクを、並列のエージェントに振り分けます。
+  obra-executing-plans: サブエージェントを使わない場合に、実装計画を現在のセッション内でそのまま実行します。
+  obra-finishing-a-development-branch: 実装が完了してテストが通ったあと、マージ、プルリクエスト、後片付けなど、完成した作業をどう統合するかを判断します。
+  obra-receiving-code-review: コードレビューの指摘を技術的に厳密に扱います。鵜呑みにせず、提案を検証してから実装します。
+  obra-requesting-code-review: タスクや主要機能の完了後、マージの前にコードレビューを依頼し、要件を満たしているか確認します。
+  obra-subagent-driven-development: 独立したタスクからなる実装計画を、各タスクをサブエージェントに任せながら現在のセッションで実行します。
+  obra-systematic-debugging: 修正案を出す前に、あらゆるバグ、テスト失敗、想定外の挙動に体系的な手順を適用します。
+  obra-test-driven-development: 実装コードの前にテストを書くことで、あらゆる機能追加やバグ修正にテスト駆動開発を適用します。
+  obra-using-git-worktrees: 機能開発のための隔離された作業環境を確保します。ネイティブのツールを使い、代替として git worktree を使います。
+  obra-using-superpowers: 会話の開始時にスキルの探し方と使い方を定め、応答する前にスキルの呼び出しを必須にします。
+  obra-verification-before-completion: 作業が完了した、修正した、テストが通ったと報告する前に、検証コマンドを実行して出力を確認することを求めます。
+  obra-writing-plans: 複数ステップのタスクの仕様や要件を、コードに手を付ける前に実装計画に落とし込みます。
+  obra-writing-skills: スキルの作成と編集、デプロイ前に動作を確認するまでをガイドします。
+  obsidianmd-json-canvas: マインドマップやフローチャート用に、ノード、エッジ、グループを備えた JSON Canvas(.canvas)ファイルを作成・編集します。
+  obsidianmd-obsidian-bases: ビュー、フィルター、数式、サマリーを備えた Obsidian Bases(.base ファイル)を作成・編集します。
+  obsidianmd-obsidian-cli: Obsidian CLI を通じて Obsidian vault のノートとタスクの閲覧、作成、検索、管理を行い、プラグイン開発もサポートします。
+  obsidianmd-obsidian-markdown: ウィキリンク、埋め込み、コールアウト、プロパティを含む Obsidian Flavored Markdown を作成・編集します。
+  openai-imagegen: 写真、イラスト、テクスチャ、スプライト、透過の切り抜きなどのラスター画像を生成・編集します。
+  openai-screenshot: ツール固有のキャプチャが使えないときに、デスクトップやアプリウィンドウのスクリーンショットを、全画面またはピクセル範囲で取得します。
+  openai-speech: OpenAI Audio API による音声読み上げ、ナレーション、一括音声生成のための OpenAI スキルです。
+  openai-transcribe: 話者分離や既知の話者のヒントにも対応して、音声と動画をテキストに書き起こします。
+  orchestra-research-ml-paper-writing: NeurIPS、ICML、ICLR、ACL、AAAI 向けに、論理構成と引用の検証を伴う、投稿水準の ML/AI 論文を執筆します。
+  othmanadi-planning-with-files: 複数ステップのエージェント作業のための、ファイルベースの永続的な計画管理。task_plan.md、findings.md、progress.md をディスクに保持し、中断後も復旧できます。
+  phuryn-ab-test-analysis: 有意性、サンプルサイズの確認、信頼区間で A/B テストの結果を分析し、導入、延長、中止のいずれかの提言で締めくくります。
+  phuryn-cohort-analysis: エンゲージメントデータのコホート分析を行います。リテンションカーブ、機能の定着傾向、解約パターンを扱います。
+  posit-dev-ggsql: SQL 向けのグラフィックス文法である ggsql のクエリを書き、可視化を作成・修正します。
+  prisma-prisma-orm-setup: Prisma ORM をセットアップしてデータベースに接続し、Prisma 6、7、8 のアプリで DATABASE_URL が見つからない、または壊れている問題をトラブルシューティングします。
+  remotion-dev-remotion-best-practices: Remotion 公式スキルへの振り分けスキル。React によるプログラマティックな動画制作で、キャプション、レンダリング、スタジオの話題への案内付き。
+  remotion-dev-remotion-captions: 音声を書き起こし、Remotion の動画にキャプションを表示してアニメーションさせます。
+  remotion-dev-remotion-create: 新しい Remotion の動画プロジェクトをゼロから作成します。
+  rnjn-excalidraw: フローチャート、アーキテクチャ図、ワイヤーフレームなどの Excalidraw 図を .excalidraw ファイルとして作成・編集します。
+  robonuggets-excalidraw: MCP 経由でライブの Excalidraw キャンバスにアーキテクチャ図やフローチャートを描きます。スクリーンショットで確認しながら繰り返し改善するワークフローです。
+  sanjay3290-outline: Outline ウィキ(セルフホストまたはクラウド)のドキュメントを検索、閲覧、管理します。Markdown へのエクスポートにも対応。
+  stripe-stripe-best-practices: Stripe 連携の判断をガイドします。Checkout Sessions と PaymentIntents の使い分け、Connect のセットアップ、課金とサブスクリプション、テスト環境。
+  supabase-supabase: Supabase のあらゆる作業のための公式スキル。Database、Auth、Edge Functions、Realtime、Storage、supabase-js や @supabase/ssr などのクライアントライブラリを扱います。
+  supabase-supabase-postgres-best-practices: Supabase がメンテナンスする、スキーマ設計、カラム型、マイグレーション、パフォーマンスに関する Postgres のベストプラクティス。どの Postgres でも使えます。
+  tradermonty-backtest-expert: 取引戦略の体系的なバックテストの指針。パラメーターの頑健性、スリッページのモデル化、バイアスの防止を扱います。
+  tradermonty-canslim-screener: ウィリアム・オニールの CANSLIM 成長株手法で米国株をスクリーニングし、強い利益と値動きの勢いを持つ銘柄を見つけます。
+  tradermonty-crypto-regime-analyzer: 無料でキー不要の CoinGecko と Binance の資金調達率データを使い、6 つの要素から暗号資産市場のレジームを 0 から 100 でスコア化して、推奨スタンスを示します。
+  tradermonty-options-strategy-advisor: オプション戦略の分析とシミュレーション。Black-Scholes による価格計算、グリークス、戦略の損益シミュレーション、カバードコール、プット、スプレッドのリスクガイダンス。
+  tradermonty-position-sizer: 米国株ロングのリスクベースのポジションサイズを計算します。ストップロスの幅、ケリー基準、ATR ベースのサイジングを含みます。
+  tradermonty-technical-analyst: チャート画像から、株式、指数、暗号資産、為替の週足チャートを分析します。トレンド、サポートとレジスタンス、シナリオ策定を扱います。
+  tradermonty-trader-memory-core: スクリーニングのアイデアからポジション決済まで投資仮説を追跡します。状態遷移、サイジング、レビュー日、損益の事後検証を扱います。
+  tradermonty-vcp-screener: S&P 500 または全米国株から、ミネルヴィニの VCP(ボラティリティ収縮パターン)をスクリーニングします。広めの候補層と重点リスト付き。
+  trailofbits-audit-context-building: バグ探しの前に、不慣れなコードを深く理解します。各関数が何を前提とし、何を保証し、何に依存するかを把握します。
+  trailofbits-codeql: 手続き間のデータフローとテイント追跡を使い、CodeQL でコードベースをスキャンして脆弱性を見つけます。
+  trailofbits-differential-review: 影響範囲の分析、git blame の文脈、テストカバレッジの確認を伴う、セキュリティ重視のコード変更レビューです。
+  trailofbits-gh-cli: GitHub の URL、API アクセス、PR、issue に対して、認証なしの curl や fetch ではなく、認証済みの gh CLI を使うワークフローを徹底します。
+  trailofbits-mutation-testing: ミューテーションテストのキャンペーンを設定し、生き残ったミュータントを分析して、テストの抜けから見つかるバグを洗い出します。
+  trailofbits-property-based-testing: Hypothesis、fast-check、proptest などでプロパティベーステストを書いてデバッグし、入力領域全体をカバーします。
+  trailofbits-semgrep-rule-creator: セキュリティ脆弱性とバグのパターンを検出するカスタム Semgrep ルールを作成します。
+  trailofbits-sharp-edges: エラーを起こしやすい API、危険な設定、セキュリティ上のミスを誘う落とし穴のある設計を見つけます。
+  trailofbits-supply-chain-risk-auditor: 依存関係のサプライチェーンリスクを監査します。アドバイザリ、放棄された上流、パブリッシャーの集中、インストール時スクリプトを調べます。
+  twostraws-swiftui-pro: SwiftUI プロジェクトの作成やレビューの際に、モダンな API、保守性、パフォーマンスの観点で SwiftUI コードをレビューします。
+  vercel-labs-deploy-to-vercel: 公開を依頼されたときに、プレビューデプロイを含めて、アプリケーションや Web サイトを Vercel にデプロイします。
+  vercel-labs-find-skills: 「これはどうやるのか」と尋ねられ、インストール可能なスキルで対応できそうなときに、エージェントスキルの発見とインストールを支援します。
+  vercel-labs-vercel-composition-patterns: 真偽値の props を乱立させず、スケールする React のコンポジションパターン。複合コンポーネント、render props、コンテキストプロバイダー。
+  vercel-labs-vercel-react-best-practices: コンポーネント、データ取得、バンドルの作成、レビュー、リファクタリングのための、Vercel Engineering による React と Next.js のパフォーマンスガイドライン。
+  vercel-labs-vercel-react-native-skills: パフォーマンスの高いモバイルアプリのための React Native と Expo のベストプラクティス。リストのパフォーマンス、アニメーション、ネイティブモジュール。
+  vercel-labs-web-design-guidelines: Vercel の Web Interface Guidelines への準拠を、UI コードでレビューします。アクセシビリティ、UX、ベストプラクティス。
+  vercel-labs-writing-guidelines: Vercel の Writing Guidelines に沿って、ドキュメントや文章の声、トーン、スタイルをレビューします。
+  wedsamuel1230-arduino-cli-skill: ボードの検出、ライブラリのインストール、コンパイル、アップロード、シリアルポートのトラブルシューティングのための Arduino CLI コマンド。
+  wedsamuel1230-micropython-development: mpremote と REPL で MicroPython ファームウェアを開発・デバッグします。起動失敗、ヒープの制限、デバイスへのファイル転送を扱います。
+  wedsamuel1230-stm32-development: STM32Cube の HAL/LL プロジェクトを構築・診断します。クロック、スタートアップとリンカーファイル、生成コード、SWD のセットアップ。
+  wshobson-data-storytelling: ステークホルダー向けのレポートや経営層向け資料のために、可視化、文脈、説得力のある構成でデータをストーリーに変えます。
+  wshobson-prompt-engineering-patterns: chain-of-thought、few-shot、構造化プロンプトなどの高度なプロンプトパターンを、本番用のプロンプトテンプレートに適用します。
+  wshobson-team-composition-patterns: エージェントチームの構成を設計します。何体のエージェントを起動するか、レビュー、機能開発、デバッグの各チーム、適切なサブエージェントの種類。
+  zarazhangrui-codebase-to-course: あらゆるコードベースを、コードの仕組みを非エンジニアにも分かるように説明する、インタラクティブな単一ページの HTML コースに変えます。
+  awesome-claude-skills-composio: Claude Skills、リソース、ツールを集めた大規模なキュレーションリストです。
+  awesome-claude-skills-travisvn: Claude Code のワークフローを中心に、Claude Skills とツールをまとめたキュレーションリストです。
+  awesome-claude-code: 厳選した Claude Code のリソース集。スキル、エージェント、ステータスライン、プラグイン、ツール。
+  claude-plugins-official: Anthropic が管理する Claude Code プラグインの公式ディレクトリ。多くがスキルを同梱しています。
+  anthropics-skills: ドキュメント、デザイン、開発者向けスキルを集めた、Anthropic の公式 Agent Skills リポジトリです。
+  superpowers: TDD、計画、デバッグ、サブエージェントを網羅した、エージェント型スキルのフレームワークとソフトウェア開発手法です。
+  posit-dev-skills: Posit チームによる、R、Shiny、Quarto、tidyverse、Posit ツールのスキル集です。
+  dbt-labs-dbt-agent-skills: アナリティクスエンジニアリング、移行、セマンティックレイヤー、トラブルシューティングのための dbt Labs 公式スキルです。
+  duckdb-duckdb-skills: データベースやファイルへのクエリ、DB のアタッチ、S3 データの探索のための DuckDB 公式スキルです。
+  phuryn-pm-skills: プロダクトマネジメントのスキル。分析、ディスカバリー、実行、ゴー・トゥ・マーケット。
+  k-dense-ai-scientific-agent-skills: バイオインフォマティクス、化学、統計、文献、執筆にわたる、科学分野の大規模なスキル集です。
+  orchestra-research-ai-research-skills: AI 研究エンジニアリングのスキル。ファインチューニング、学習、推論、評価、MLOps、論文執筆。
+  imbad0202-academic-research-skills: 学術研究のパイプライン。ディープリサーチ、論文の下書き、査読、システマティックレビューのスクリーニング。
+  huggingface-skills: データセット、Spaces、論文、学習、CLI のための Hugging Face 公式スキルです。
+  obsidianmd-obsidian-skills: Markdown、Bases、Canvas、CLI、Web クリッピングのための Obsidian 公式スキルです。
+  makenotion-claude-code-notion-plugin: ウィキ、計画、会議の準備、プロジェクトのセットアップ用スキルを備えた、Notion 公式プラグインです。
+  googleworkspace-cli: gws CLI 経由で Gmail、ドライブ、カレンダー、ドキュメント、スプレッドシートを扱うスキルとワークフローのレシピ。
+  browserbase-skills: Browserbase によるブラウザー自動化、Web 取得、検索のスキルです。
+  muratcankoylan-agent-skills-for-context-engineering: エージェント開発者向けの、コンテキストエンジニアリング、メモリ、マルチエージェント、評価のスキルです。
+  wshobson-agents: エージェント、LLM、データエンジニアリング、DevOps のスキルを揃えた大規模なプラグインマーケットプレイスです。
+  jeffallan-claude-skills: 言語、フレームワーク、データ、MCP をカバーする、役割別の開発者向けスキル集です。
+  getsentry-skills: スキル作成やセキュリティスキャンを含む、Sentry のエンジニアリングチームによるスキル集です。
+  vercel-labs-skills: エージェントスキルをインストールするための skills CLI。find-skills という探索スキル付き。
+  yusufkaraaslan-skill-seekers: ドキュメントサイト、リポジトリ、PDF を Claude のスキルに変換するツールです。
+  vercel-labs-agent-skills: React、Next.js、React Native、デプロイ、Web デザインガイドラインのための Vercel 公式スキルです。
+  cloudflare-skills: Workers、Durable Objects、Wrangler、Web パフォーマンス、Agents SDK を扱う Cloudflare 公式スキルです。
+  supabase-agent-skills: プラットフォームと Postgres のベストプラクティスのための Supabase 公式スキルです。
+  stripe-ai: 決済、課金、Connect、Stripe アプリのための Stripe 公式プラグインとスキル。複数のコーディングエージェントに対応。
+  expo-skills: Expo Router、EAS ビルドと更新、ネイティブ UI、アップグレード、モジュールのための Expo 公式スキルです。
+  flutter-skills: アーキテクチャ、テスト、レイアウト、ルーティング、ローカライズ、静的解析のための Flutter と Dart の公式スキルです。
+  android-skills: Jetpack Compose、ナビゲーション、パフォーマンス、テスト、セキュリティ、Play に関する、Google による Android 公式スキルです。
+  dimillian-skills: Swift と SwiftUI のスキル集。パフォーマンス監査、Liquid Glass、ビューのリファクタリング、並行処理、macOS のパッケージング。
+  hashicorp-agent-skills: Terraform(スタイル、テスト、モジュール、プロバイダー)と Packer のイメージビルドのための HashiCorp 公式スキルです。
+  awslabs-agent-plugins: AWS へのデプロイ、サーバーレス、データベース、Amplify、SageMaker のための AWS Labs 公式プラグインとスキルです。
+  microsoft-skills: Azure、AKS、コスト管理、オブザーバビリティ、Azure SDK を扱う、Microsoft の大規模なスキル集です。
+  firebase-agent-skills: Auth、Firestore、Hosting、App Hosting、Crashlytics、セキュリティルールのための Firebase 公式スキルです。
+  trailofbits-skills: Trail of Bits によるセキュリティ研究と監査のスキル。静的解析、ファジング、コードレビュー、サプライチェーンのチェック。
+  addyosmani-agent-skills: エンジニアリングプロセスのスキル。仕様駆動開発、TDD、CI/CD、コードレビュー、パフォーマンスとセキュリティの強化。
+  mattpocock-skills: TDD、バグの診断、コードレビュー、計画、アーキテクチャ改善のための、人気のエンジニアリングスキル集です。
+  el4cteo-godot-skills: 2D、3D、アニメーション、オーディオ、UI、アーキテクチャ、エクスポート CI を扱う、Godot 4.7 向けの godot-* スキル群です。
+  nice-wolf-studio-unity-claude-skills: Unity 6.3 LTS のドキュメントを扱う 20 のスキル。2D、アニメーション、オーディオ、ECS/DOTS、エディターツール、アーキテクチャ。
+  milind220-ki-stack: コーディングエージェント向けの本格的な KiCad スキル。回路図、PCB レイアウト、フットプリント、シンボル、DRC、検証。
+  wedsamuel1230-embedded-engineering-skills: ファームウェアとハードウェアのエンジニア向けスキル。Arduino、STM32、Zephyr、Pico SDK、電源設計、基板の立ち上げ。
+  day-trader-skill: スキャナーからブローカーまで連鎖する 11 のデイトレードスキル。リスクチェック付きで、既定はペーパートレードです。
+  claude-trading-skills: スクリーナー、市場分析、サイジング、バックテスト、ジャーナリングなど、トレードと投資のスキルを集めた大規模ライブラリです。
+  anthropics-financial-services: Anthropic の金融サービス向けプラグイン。財務分析、エクイティリサーチ、投資銀行業務、プライベートエクイティ、ファンド管理。
+  knowledge-work-plugins: 財務、法務、マーケティング、営業、生産性、人事、小規模事業向けの、Anthropic による職種別プラグイン集です。
+  marketingskills: エージェント向けのマーケティングスキル。CRO、コピーライティング、SEO、アナリティクス、価格設定、ローンチ、グロース。
+  alirezarezvani-claude-skills: エンジニアリング、マーケティング、財務、事業成長、生産性にわたる数百のスキルです。
+  anthropics-healthcare: Anthropic のヘルスケア向けプラグイン。FHIR、ICD-10 コーディング、事前承認、臨床試験プロトコル。
+  obsidian-skills: Obsidian vault を扱うためのスキル。Markdown、Bases、Canvas、CLI。
+  aklofas-kicad-happy: KiCad スキルスイート。設計解析、SPICE、EMC、そして DigiKey、Mouser、LCSC、JLCPCB、PCBWay 向けの BOM と発注の補助。
+  hdl-tools-digital-chip-design-agents: デジタルチップ設計フロー全体のスキル。RTL、検証、合成、STA、DFT、物理設計、FPGA エミュレーション、ファームウェア。
+  leokemp223-embed-ai-tool: 組み込みツールチェーンのスキル。Keil、IAR、CMake、ESP-IDF、PlatformIO、J-Link、OpenOCD のビルド、書き込み、デバッグに加え、シリアルとロジックアナライザーのツール。
+  esphome-esphome-skills: ESPHome コントリビューター向けの公式スキル。コンポーネントのコード生成、設定の検証、オートメーション、メモリ使用量、コードレビュー。
+  jl-codes-platformio-mcp: ビルド、書き込み、シリアル診断、ハードウェア・イン・ザ・ループのテスト、ファームウェアの立ち上げのスキルを備えた PlatformIO エージェントプラグインです。
+  lilithsemi-claude-for-hardware: FPGA の立ち上げ、合成とフィット、RTL の面積/タイミング、SoC 統合、テープアウト前チェックのためのハードウェアスキルです。
+  luyanfcp-dsh-kicad: KiCad のエージェントスキル。設計概要、回路図設計、PCB レイアウト、ERC/DRC のトリアージ、データシートのチェック、シミュレーション。
+  remotion-skills: プログラマティックな動画のための Remotion 公式スキル。作成、レンダリング、キャプション、マップ、スタジオ、アップグレード。
+  elevenlabs-skills: 音声、音楽、効果音、吹き替え、ボイスチェンジャー、リアルタイムエージェントのための ElevenLabs 公式スキルです。
+  heygen-skills: アバター動画、動画翻訳、リップシンク付き吹き替えのための HeyGen 公式スキルです。
+  figma-mcp-server-guide: Figma MCP サーバー向けの Figma 公式スキル。デザインからコード、コードからデザイン、Code Connect、デザインシステム、FigJam。
+  openai-skills: 画像生成、音声、文字起こし、PDF、スクリーンショット、Figma のスキルを含む、OpenAI のスキルカタログです。
+  baoyu-skills: コンテンツ制作スキル。画像生成、インフォグラフィック、図、漫画、スライド資料、翻訳、Markdown ツール。
+  ui-ux-pro-max-skills: デザインシステム、ブランディング、バナー、スライド、UI のスタイリングを扱う UI/UX デザインスキルです。
+  jezweb-claude-skills: 画像の生成と加工、ファビコン、アイコン、カラーパレットなどのデザイン素材を含む、プラグイン集です。
+  inference-sh-skills: AI メディアツールとガイドのスキル。画像、動画、音声の生成、アバター、デザイン、ライティング。

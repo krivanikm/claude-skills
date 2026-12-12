@@ -1,0 +1,397 @@
+categories:
+  dev-workflow: Entwickler-Workflow
+  web-dev: Webentwicklung
+  mobile: Mobile Apps
+  game-dev: Spieleentwicklung
+  testing: Tests & Qualität
+  devops-cloud: DevOps & Cloud
+  databases: Datenbanken
+  linux: Linux & Administration
+  hardware: Hardware & Embedded
+  security: Sicherheit & Datenschutz
+  ai-agents: KI-Agenten & Orchestrierung
+  data-analytics: Daten & Analytics
+  science: Wissenschaft & Forschung
+  trading-finance: Trading & Finanzen
+  business: Business & Startups
+  marketing: Marketing & SEO
+  legal: Recht & Compliance
+  health: Gesundheit & Fitness
+  video: Video
+  audio: Audio & Musik
+  image: Bilder & Medien
+  design: Design & Frontend
+  writing: Schreiben
+  documents: Dokumente & Büro
+  productivity: Produktivität
+  integrations: Apps & Integrationen
+  learning: Lernen & Bildung
+  meta: Skills über Skills
+summaries:
+  arch-update: Sichere Updates für Arch Linux. Liest zuerst die Arch-News und die anstehenden Updates, liefert den Update-Befehl, kümmert sich um .pacnew-Dateien und sagt, ob ein Neustart nötig ist.
+  daily-plan: Führt Tagespläne und Aufgaben in einfachen Markdown-Dateien, mit Fristen und Rückblicken.
+  folder-tidy: Inventarisiert und ordnet Dateien sicher, ohne etwas zu löschen.
+  linux-diagnose: Diagnostiziert Linux-Probleme wie WLAN, Ton, Bluetooth, Grafik, Festplatte, Überhitzung, USB und Abstürze. Sammelt Logs nur lesend, findet die Ursache und schlägt Lösungen vor, beginnend mit den am wenigsten invasiven.
+  repo-status: Fasst den Zustand von Git-Repositories zusammen, einschließlich lokaler Änderungen und Abgleich mit dem Remote.
+  study-buddy: Unterstützt beim Lernen in Schule und Uni mit Erklärungen, Quizzen, Notizen und angeleiteten Übungen.
+  system-cleanup: Schafft Speicherplatz nach Risikostufe. Analysiert nur lesend, schlägt sichere, zu prüfende und heikle Posten vor, verschiebt Nutzerdateien nach ~/TO-DELETE statt sie zu löschen und schreibt einen Abschlussbericht.
+  worker-router: Verteilt Coding-Aufgaben an externe CLI-Agenten oder Claude-Subagenten und prüft die Ergebnisse.
+  arduino-dev: Headless-Arduino-Entwicklung mit arduino-cli. Erkennt das Board, installiert Cores und Bibliotheken, kompiliert und lädt mit dem richtigen FQBN hoch, liest die serielle Schnittstelle mit Timeout und erklärt häufige Fehler. PlatformIO als Alternative.
+  commit-craft: Macht aus einem unaufgeräumten Arbeitsverzeichnis saubere, atomare Commits im Stil des Repositorys, ohne Secrets oder Build-Ausgaben einzuchecken.
+  dependency-audit: Führt die nativen Outdated- und Schwachstellen-Tools jedes Ökosystems aus, ordnet die Funde nach Risiko und schlägt minimale, sichere Upgrades vor, ohne Major-Versionen anzufassen.
+  esp32-dev: Entwicklung für ESP32, S3, C3 und C6 mit ESP-IDF, Arduino-ESP32, PlatformIO oder MicroPython. Behandelt Flashen und Bootloader-Modus, Partitionen, menuconfig, WLAN- und BLE-Fallstricke, Deep Sleep, das Entschlüsseln von Panics und wie Zugangsdaten aus Git draußen bleiben.
+  fpga-dev: Open-Source-FPGA-Workflow. Lintet Verilog mit Verilator, simuliert selbstprüfende Testbenches mit Icarus und GTKWave, synthetisiert mit Yosys, platziert und routet mit nextpnr und programmiert Boards mit openFPGALoader. Herstellertools im Batch-Modus als Alternative.
+  privacy-scrub: Erkennt personenbezogene Daten und sensible Metadaten vor der Veröffentlichung von Dateien, Repositories oder Dokumenten.
+  readme-refresh: Prüft eine README gegen den echten Code und die Skripte, testet Quickstart-Befehle, wo es sicher ist, und schreibt veraltete Teile im Stil des Autors neu.
+  release-notes: Erstellt aus den Commits seit dem letzten Tag einen Keep-a-Changelog-Eintrag und die nächste Semantic Version und schlägt den Tag-Befehl vor, ohne zu pushen.
+  secret-scan: Durchsucht Arbeitsverzeichnisse und die Git-Historie nach offengelegten Zugangsdaten, bevor veröffentlicht oder gepusht wird.
+  skill-auditor: Prüft Agent Skills auf gültige Struktur, klare Trigger, sichere Abläufe, Skripte und veröffentlichungsreife Metadaten.
+  addyosmani-browser-testing-with-devtools: 'Testet in echten Browsern über Chrome DevTools MCP: untersucht das DOM, Konsolenfehler, Netzwerkanfragen und die Performance.'
+  addyosmani-ci-cd-and-automation: Richtet CI/CD-Pipelines mit automatisierten Qualitätsschranken, Test-Runnern und Deployment-Strategien ein.
+  addyosmani-git-workflow-and-versioning: 'Strukturiert den Git-Workflow: Branching, atomare Commits aus einem unordentlichen Arbeitsverzeichnis, Konfliktlösung sowie das Öffnen und Reviewen von PRs.'
+  addyosmani-spec-driven-development: 'Schreibt vor dem Coden eine Spezifikation: PRD, Ziele und Umfang für neue Projekte oder bei unklaren Anforderungen.'
+  aklofas-emc: EMV-Vorabprüfung von KiCad-Platinen auf Risiken bei Masseflächen, Entkopplung, Taktführung, Differenzpaaren, Rückstrompfaden, ESD und Schirmung.
+  aklofas-jlcpcb: 'Begleitet Platinenfertigung und Bestückung bei JLCPCB: BOM- und CPL-Erzeugung, Basic- vs. Extended-Bauteile, Designregeln und Bestellablauf für KiCad-Boards.'
+  aklofas-kicad: 'Analysiert KiCad-Schaltpläne und PCB-Layouts: verfolgt Netze, prüft DRC/ERC und DFM, begutachtet Regler und Spannungsbäume und extrahiert BOM-Daten, mit Konfidenzangaben zu den Ergebnissen.'
+  aklofas-spice: Führt automatische SPICE-Simulationen (ngspice, LTspice, Xyce) an Teilschaltungen aus KiCad-Schaltplänen durch, um Filter, Spannungsteiler, Opamp-Verstärkungen und Quarzlast zu prüfen.
+  alirezarezvani-contract-and-proposal-writer: Entwirft Freelance-Verträge, Angebote, SOWs, NDAs und MSAs für die Rechtsräume USA, EU, UK oder DACH als strukturiertes Markdown. Keine Rechtsberatung.
+  alirezarezvani-customer-success-manager: Prüft Kundenkonten auf Gesundheit, Abwanderungsrisiko und Ausbaupotenzial mit Scoring-Skripten.
+  alirezarezvani-month-end-close: 'Führt den Monats- oder Quartalsabschluss durch und beschleunigt ihn: Checklisten, Bank- und Nebenbuchabstimmung sowie Erklärungen für Abweichungen.'
+  alirezarezvani-revenue-operations: 'Prüft die Gesundheit von Vertriebspipeline und Forecast: Pipeline-Abdeckung, Forecast-Genauigkeit, Magic Number und CAC-Payback.'
+  alirezarezvani-saas-metrics-coach: Berechnet SaaS-Kennzahlen wie ARR, MRR, Churn, LTV, CAC und NRR sowie Quick Ratio und Unit Economics aus deinen Umsatz- und Kundenzahlen.
+  alirezarezvani-stock-analysis: Analysiert, recherchiert und bewertet eine börsennotierte Aktie oder ein Unternehmen (USA, global, NSE oder BSE) mit verifizierten Daten, Kennzahlen, Scores und Bewertung.
+  android-jetpack-compose-performance: Diagnostiziert und optimiert Jetpack-Compose-UI-Code, um Recomposition-Overhead, ausgelassene Frames und Ruckeln zu verringern.
+  android-migrate-xml-views-to-jetpack-compose: Strukturierter Ablauf für die Migration einer Android-XML-View zu Jetpack Compose, von Planung und Theming bis zum Aufräumen des XML.
+  android-navigation-3: Installiert und migriert auf Jetpack Navigation 3 und setzt Deep Links, mehrere Backstacks, Scenes und bedingte Navigation um.
+  android-testing-setup: Erstellt eine Teststrategie für Android-Apps und richtet Bibliotheken und Testumgebungen für Unit-, UI-, Screenshot- und End-to-End-Tests ein.
+  anthropics-academy-guide: Empfiehlt passende Kurse, Tutorials und Anwendungsfälle aus der Claude Academy, wenn eine Frage darum geht, wie man Claude oder ein Claude-Produkt nutzt.
+  anthropics-account-research: 'Recherchiert ein Zielunternehmen und einen Kontakt: Überblick, aktuelle News, wahrscheinliche Prioritäten und ICP-Fit, abgeglichen mit CRM-Einträgen.'
+  anthropics-algorithmic-art: Erzeugt generative Kunst mit p5.js durch Zufall mit festem Seed und interaktives Erkunden von Parametern, etwa Flow Fields und Partikelsysteme.
+  anthropics-analyze: Beantwortet Datenfragen vom schnellen Kennzahlen-Check bis zur vollständigen, für Stakeholder aufbereiteten Analyse von Trends, Einbrüchen und Segmentvergleichen.
+  anthropics-brand-guidelines: Wendet die offiziellen Markenfarben und die Typografie von Anthropic auf Artifacts an, die zu deren Look and Feel passen sollen.
+  anthropics-brand-review: Prüft Inhalte gegen deine Markenstimme, deinen Styleguide und deine Botschaftssäulen und markiert Abweichungen nach Schwere, mit Vorher-nachher-Korrekturen.
+  anthropics-build-dashboard: Baut ein eigenständiges interaktives HTML-Dashboard mit KPI-Karten, Diagrammen, Filtern und Tabellen aus Abfrageergebnissen.
+  anthropics-call-prep: Erstellt ein Briefing vor dem Gespräch mit Teilnehmenden, Kundenhistorie, Kontext früherer Gespräche, Stand der offenen Opportunity und Vorschlägen für Discovery-Fragen.
+  anthropics-campaign-plan: Erzeugt ein vollständiges Kampagnen-Briefing mit Zielen, Zielgruppe, Botschaften, Kanalstrategie, Redaktionskalender und Erfolgskennzahlen.
+  anthropics-canvas-design: Erschafft originelle visuelle Kunst und Poster als .png- und .pdf-Dateien auf Grundlage einer Designphilosophie.
+  anthropics-cash-flow-snapshot: Erstellt aus Buchhaltungsdaten, Zahlungsplattformen oder einer CSV eine 30/60/90-Tage-Cashflow-Prognose mit Konfidenzbändern und Risikohinweisen.
+  anthropics-claude-api: 'Referenz zur Claude API und zum Anthropic SDK: Modell-IDs, Preise, Parameter, Streaming, Tool Use, MCP, Agenten, Caching und Modellmigration.'
+  anthropics-clinical-trial-protocol-skill: Erstellt Prüfpläne für klinische Studien zu Medizinprodukten oder Arzneimitteln und recherchiert ähnliche Studien für das Studiendesign.
+  anthropics-compliance-check: Führt eine Compliance-Prüfung für eine geplante Maßnahme oder Funktion durch und zeigt anwendbare Vorschriften, nötige Freigaben und Risikobereiche auf.
+  anthropics-comps-analysis: Erstellt Vergleichsanalysen von Unternehmen mit operativen Kennzahlen, Bewertungsmultiplikatoren und statistischem Benchmarking als Tabelle.
+  anthropics-create-cowork-plugin: Begleitet die Erstellung eines neuen Plugins von Grund auf in einer Cowork-Sitzung und liefert die fertige .plugin-Datei.
+  anthropics-dcf-model: Baut DCF-Bewertungsmodelle aus SEC-Filings und Analystenberichten mit Cashflow-Prognosen, WACC und Sensitivitätsanalyse.
+  anthropics-discernment-nudge: Erinnert nach einer inhaltlich gewichtigen Antwort oder einem Entwurf daran, Ratschläge, Pläne, Schätzungen und Tatsachenbehauptungen kritisch zu prüfen, bevor man sich darauf verlässt.
+  anthropics-doc-coauthoring: 'Leitet einen strukturierten Ablauf zum gemeinsamen Verfassen von Dokumentation, Vorschlägen und technischen Specs an: Kontext sammeln, iterativ verfeinern, Ergebnis prüfen.'
+  anthropics-docx: Erstellt, liest und bearbeitet Word-Dokumente (.docx) und Vorlagen (.dotx), einschließlich Formatierung, Inhaltsverzeichnissen und Änderungsverfolgung.
+  anthropics-earnings-analysis: Erstellt Equity-Research-Berichte zu Quartalsergebnissen mit Beat/Miss-Analyse, Kernkennzahlen, aktualisierten Schätzungen und überarbeiteter These.
+  anthropics-explore-data: 'Erstellt ein Profil einer neuen Tabelle oder Datei: Form, Null-Anteile, Verteilungen, Duplikate und auffällige Werte, und schlägt vor, was sich zu analysieren lohnt.'
+  anthropics-fhir-developer-skill: Leitfaden zum Bau von FHIR-REST-Endpunkten wie Patient, Observation, Encounter, Condition und MedicationRequest.
+  anthropics-frontend-design: 'Anleitung für unverwechselbares, bewusstes visuelles Design beim Bauen oder Umgestalten einer Oberfläche: ästhetische Richtung, Typografie und Abkehr von Standardvorlagen.'
+  anthropics-icd10-cm-skill: Extrahiert abrechenbare ICD-10-CM-Diagnosecodes aus einer klinischen Notiz, so wie ein professioneller Kodierer die Abrechnung aufbaut.
+  anthropics-internal-comms: Hilft beim Schreiben interner Kommunikation wie Statusberichten, Updates fürs Management, Newslettern, FAQs und Incident-Berichten in gängigen Unternehmensformaten.
+  anthropics-launch-your-agent: Hilft Gründerinnen und Gründern, einen Agenten auf Claude Managed Agents zu bauen, zu starten, zu bewerten und zu verbessern, einschließlich geplanter Deployments.
+  anthropics-legal-risk-assessment: Klassifiziert Rechtsrisiken mit einem Raster aus Schwere und Wahrscheinlichkeit und liefert Eskalationskriterien für leitende oder externe Juristen.
+  anthropics-mcp-builder: Leitfaden zum Bau hochwertiger MCP-Server, über die LLMs mit gut gestalteten Tools externe Dienste nutzen, in Python (FastMCP) oder TypeScript.
+  anthropics-memory-management: Zweistufiges Gedächtnissystem mit CLAUDE.md als Arbeitsgedächtnis und einem Memory-Verzeichnis als Wissensbasis, das Kürzel und internen Jargon entschlüsselt.
+  anthropics-pdf: Liest, extrahiert, führt zusammen, teilt, dreht, versieht mit Wasserzeichen, füllt, verschlüsselt und erstellt PDF-Dateien, einschließlich OCR gescannter Dokumente.
+  anthropics-pptx: Erstellt, liest, bearbeitet und extrahiert Text aus PowerPoint-Präsentationen (.pptx und .potx), einschließlich Foliensätzen und Pitch Decks.
+  anthropics-prior-auth-review-skill: Automatisiert die Prüfung von Vorabgenehmigungsanträgen durch Kostenträger, bewertet die medizinische Notwendigkeit und erstellt eine Entscheidung.
+  anthropics-proposal-builder: Macht aus Discovery-Notizen, Transkripten oder Ausschreibungen ein gebrandetes, kalkuliertes Angebot, eine Schätzung oder ein Statement of Work auf Basis deiner eigenen Vorlagen.
+  anthropics-reconciliation: Stimmt Konten ab, indem Hauptbuchsalden mit Nebenbüchern, Kontoauszügen oder Daten Dritter verglichen werden, und kategorisiert die Abstimmungsposten.
+  anthropics-review-contract: Prüft einen Vertrag anhand deines Verhandlungs-Playbooks, markiert Abweichungen, erstellt Redlines und liefert eine Analyse der geschäftlichen Auswirkungen.
+  anthropics-scientific-problem-selection: Hilft Forschenden, Forschungsprobleme auszuwählen, Ideen zu pitchen, Projektrisiken einzuschätzen und bei strategischen Entscheidungen weiterzukommen.
+  anthropics-skill-creator: 'Erstellt, verbessert und bewertet Skills: führt Evals aus, vergleicht die Leistung und optimiert Skill-Beschreibungen für besseres Auslösen.'
+  anthropics-slack-gif-creator: Liefert Vorgaben, Prüfwerkzeuge und Animationskonzepte, um animierte GIFs für Slack zu erstellen.
+  anthropics-sql-queries: Schreibt korrektes, performantes SQL für verschiedene Warehouse-Dialekte (Snowflake, BigQuery, PostgreSQL), einschließlich CTEs und Fensterfunktionen, und übersetzt zwischen Dialekten.
+  anthropics-statistical-analysis: Wendet deskriptive Statistik, Trendanalyse, Ausreißererkennung und Hypothesentests an und hilft bei der Interpretation der Ergebnisse.
+  anthropics-task-management: Einfache Aufgabenverwaltung mit einer gemeinsamen TASKS.md-Datei zum Anlegen, Abhaken und Nachverfolgen von Zusagen.
+  anthropics-theme-factory: Gestaltet Folien, Dokumente und HTML-Seiten mit einem von 10 vorgefertigten Themes aus Farben und Schriften oder erzeugt spontan ein neues Theme.
+  anthropics-thesis-tracker: Pflegt Investmentthesen für Portfoliopositionen und Beobachtungswerte und verfolgt Datenpunkte, Katalysatoren und Meilensteine über die Zeit.
+  anthropics-triage-nda: Sichtet ein eingehendes NDA und stuft es als GRÜN, GELB oder ROT ein, mit Blick auf Abwerbeverbote, Wettbewerbsverbote und fehlende Ausnahmen.
+  anthropics-validate-data: 'Prüft eine Analyse vor dem Teilen auf Qualität: Methodik, Rechengenauigkeit, Aggregationslogik und ob die Schlussfolgerungen durch die Daten gedeckt sind.'
+  anthropics-variance-analysis: Zerlegt finanzielle Abweichungen in Treiber, mit erläuternden Texten und Wasserfallanalyse für Plan-Ist-Vergleiche und Veränderungen gegenüber der Vorperiode.
+  anthropics-web-artifacts-builder: Werkzeuge zum Bau aufwendiger HTML-Artifacts aus mehreren Komponenten mit React, Tailwind CSS und shadcn/ui, für Fälle mit State, Routing oder gemeinsamen Komponenten.
+  anthropics-webapp-testing: 'Testet lokale Web-Apps mit Playwright: prüft das Frontend-Verhalten, debuggt die Oberfläche, erstellt Screenshots und liest Browser-Logs.'
+  anthropics-xlsx: Erstellt, liest, bearbeitet und bereinigt Tabellendateien (.xlsx, .csv, .tsv), einschließlich Formeln, Formatierung und Diagrammen.
+  avatarsd-kicad-schematic: Erzeugt und ändert KiCad-Schaltpläne und -Platinen programmatisch, mit geometrischer Verifikation, Headless-ERC und visueller Prüfung am gerenderten Bild.
+  avdlee-swift-concurrency: Diagnostiziert Swift-Concurrency-Probleme, baut Callbacks auf async/await um und begleitet die Migration zu Swift 6 (Actors, Sendable, Data Races).
+  avdlee-swiftui-expert-skill: 'Hilft beim Schreiben, Reviewen und Refactoring von SwiftUI für iOS und macOS: State und @Observable-Datenfluss, Layouts, Performance und Liquid Glass.'
+  awslabs-aws-lambda: Entwirft, baut, deployt, testet und debuggt Serverless-Anwendungen mit AWS Lambda und Event-Quellen.
+  awslabs-deploy: Analysiert eine Codebasis und deployt sie auf die am besten passenden AWS-Dienste, mit Architekturvorschlägen und Kostenschätzungen.
+  awslabs-dsql: 'Entwickelt mit Aurora DSQL: Schemas, Abfragen, Migrationen, Abfrageplan-Diagnose und Schemakonvertierung von PostgreSQL zu DSQL.'
+  ayghri-i-have-adhd: 'Gestaltet Ausgaben für Lesende mit ADHS: beginnt mit dem nächsten Schritt, nummeriert Schritte, wiederholt den Stand, unterdrückt Abschweifungen und nennt Zeitschätzungen.'
+  blader-humanizer: Schreibt nach KI klingende Texte so um, dass sie wie von einem Menschen geschrieben wirken, ohne den Inhalt zu ändern.
+  browserbase-browser: Automatisiert das Surfen im Web per CLI in natürlicher Sprache, mit Remote-Sitzungen bei Browserbase, CAPTCHA-Lösung und Proxys.
+  cloudflare-nextjs-on-cloudflare: Baut, migriert und deployt Next.js-Apps auf Cloudflare Workers mit vinext und hilft bei der Wahl zwischen vinext und OpenNext.
+  cloudflare-web-perf: Prüft und optimiert Ladezeit und Interaktionsperformance von Websites, Core Web Vitals und Lighthouse-Werte.
+  cloudflare-workers-best-practices: Offizielle Cloudflare-Best-Practices zum Schreiben, Reviewen und Konfigurieren von Workern in Produktion.
+  cloudflare-wrangler: Führt Wrangler-CLI-Befehle aus und behebt Probleme damit, für lokale Entwicklung, Vorschauen, Deployment und Ressourcenverwaltung.
+  coreyhaines31-ai-seo: 'Sorgt dafür, dass Inhalte in KI-Antworten wie ChatGPT, Perplexity und AI Overviews zitiert und empfohlen werden: AEO, GEO und KI-Sichtbarkeit.'
+  coreyhaines31-cold-email: 'Schreibt und betreibt B2B-Kaltakquise: E-Mails, Follow-ups, Versanddomains, Zustellbarkeit, LinkedIn und Cadences.'
+  coreyhaines31-copy-editing: Redigiert, strafft und korrigiert bestehende Texte, ohne sie von Grund auf neu zu schreiben, und entfernt typische KI-Spuren.
+  coreyhaines31-copywriting: Schreibt und überarbeitet Seitentexte für Startseiten, Landing- und Preisseiten und rät, mit welcher Überschrift oder Botschaft man einsteigt.
+  coreyhaines31-launch: 'Plant Produkt- oder Feature-Launches: Product Hunt, Beta und Early Access, Wartelisten, Go-to-Market, Launch-Checklisten und Release Notes.'
+  coreyhaines31-pricing: 'Hilft bei Preisgestaltung und Paketierung: Stufen, Wertmetriken, pro Nutzer vs. nutzungsbasiert, Freemium und Testphasen, Zahlungsbereitschaft und Preisseiten.'
+  coreyhaines31-seo-audit: 'Prüft und diagnostiziert SEO: technische Probleme, Indexierung, Onpage und Titel, Core Web Vitals und warum der Traffic eingebrochen ist oder eine Seite nicht rankt.'
+  dbt-labs-using-dbt-for-analytics-engineering: Baut und ändert dbt-Modelle mit ref() und source(), schreibt Tests und validiert Ergebnisse mit dbt show.
+  dimillian-swiftui-performance-audit: 'Prüft die Laufzeit-Performance von SwiftUI anhand von Code und Architektur: langsames Rendering, ruckeliges Scrollen, zu viele View-Updates.'
+  dreambigou-eli5: Erklärt jedes Thema, jeden Code und jeden Fehler auf dem Niveau einer gewählten Zielgruppe, vom Fünfjährigen bis zur Managerin.
+  duckdb-query: Führt SQL oder Fragen in natürlicher Sprache gegen eine angehängte DuckDB-Datenbank oder direkt gegen Datendateien aus, mit DuckDB Friendly SQL.
+  duckdb-read-file: Liest und zeigt eine Vorschau jeder Datendatei (CSV, JSON, Parquet, Excel, SQLite, entferntes S3 oder HTTPS) und erstellt ein Profil des Datensatzes.
+  el4cteo-godot-architecture: 'Strukturiert skalierbare Godot-4.7-Projekte: Szenenkomposition, Autoloads, Event Bus, eigene Resources, Zustandsautomaten und Speichern/Laden.'
+  el4cteo-godot-core: 'Einstiegspunkt für Godot-4.7-Aufgaben (GDScript oder C#): exakte API-Suche, Headless-Läufe, sicheres Bearbeiten von Szenen und Weiterleitung an spezialisierte Skills.'
+  elevenlabs-dubbing: Synchronisiert Audio und Video mit ElevenLabs in andere Sprachen und bewahrt dabei die Stimmen der Originalsprecher.
+  elevenlabs-music: Erzeugt Instrumentalstücke, Songs mit Text und Jingles mit der ElevenLabs Music API.
+  elevenlabs-sound-effects: Erzeugt Soundeffekte, Umgebungsgeräusche und UI-Sounds aus Textbeschreibungen mit ElevenLabs.
+  elevenlabs-speech-to-text: Transkribiert Audio und Video mit ElevenLabs Scribe v3 in Text, einschließlich Untertiteln und Besprechungsprotokollen.
+  elevenlabs-text-to-speech: 'Offizieller ElevenLabs-Skill zur Umwandlung von Text in Sprache: Voiceovers und Sprach-Apps in über 90 Sprachen.'
+  esphome-component-codegen: 'Offizieller ESPHome-Leitfaden zur Python-Seite einer Komponente: __init__.py, Plattformdateien, to_code, untergeordnete Hub-Entitäten, Pins und uart/i2c/spi-Helfer.'
+  esphome-embedded-memory: Offizielle ESPHome-Hinweise zur Wahl von C++-Containern und Speicherstrategien, die Heap-Fragmentierung auf Mikrocontrollern vermeiden (std::array, StaticVector, FixedVector, RAMAllocator).
+  expo-eas-update: 'Konfiguriert EAS Update für Over-the-Air-Updates von JavaScript und Assets: Branches, Channels, Runtime-Versionen und das Debuggen alter Builds.'
+  expo-expo-router: 'Offizieller Expo-Router-Leitfaden: dateibasierte Routen, dynamische Routen, native Stacks und Tabs, Modals, Form Sheets und Header.'
+  expo-expo-upgrade: Richtlinien für das Upgrade von Expo-SDK-Versionen und das Beheben der danach auftretenden Abhängigkeitsprobleme.
+  figma-figma-code-connect: Erstellt und pflegt Figma-Code-Connect-Dateien, die Figma-Komponenten auf Code-Snippets abbilden.
+  figma-figma-design-to-code: Offizieller Figma-Skill, um ein Figma-Design mit dem Designkontext des Figma MCP als Code umzusetzen.
+  figma-figma-generate-design: Offizieller Figma-Skill, der aus Code oder Beschreibungen App-Seiten und mehrteilige Layouts in Figma aufbaut.
+  figma-figma-generate-library: 'Offizieller Figma-Skill, der aus einer Codebasis ein Designsystem in Figma aufbaut oder aktualisiert: Variablen, Komponenten und Theming.'
+  figma-figma-use: Offizieller Basis-Skill für das Schreiben nach Figma über das MCP-Tool use_figma, mit den Regeln der Plugin API und häufigen Stolperfallen.
+  firebase-firebase-firestore: 'Richtet Cloud Firestore ein und fragt es ab: Datenmodellierung, Sicherheitsregeln, Indizes und SDK-Integrationen für Web, Mobilgeräte und Admin.'
+  firebase-firebase-security-rules-auditor: Prüft Sicherheitsregeln von Firestore und Cloud Storage auf Rechteausweitung, umgangene Rollen und Lücken bei Besitzerprüfungen.
+  flutter-flutter-add-widget-test: Schreibt Widget-Tests auf Komponentenebene mit WidgetTester, um Darstellung, Taps, Scrollen und Texteingabe zu prüfen.
+  flutter-flutter-apply-architecture-best-practices: Strukturiert eine Flutter-App im empfohlenen Schichtenmodell (UI, Logik, Daten), für neue Projekte oder skalierbare Refactorings.
+  getsentry-commit: Erstellt Conventional Commits im Sentry-Stil mit Issue-Verweisen, wann immer du committest oder eine Commit-Nachricht entwirfst.
+  getsentry-find-bugs: Findet Bugs, Sicherheitslücken und Codequalitätsprobleme in den Änderungen des lokalen Branches.
+  getsentry-iterate-pr: Überarbeitet einen PR, bis die relevanten CI-Prüfungen bestehen und das Review-Feedback mit hoher und mittlerer Priorität umgesetzt ist.
+  getsentry-security-review: Systematisches Sicherheits-Code-Review auf Injection, XSS, Authentifizierung, Autorisierung und Krypto-Probleme, mit Konfidenzangaben.
+  getsentry-skill-scanner: Scannt Agent Skills vor der Installation auf Prompt Injection, schädliche Skripte, überzogene Berechtigungen und offengelegte Secrets.
+  getsentry-skill-writer: Erstellt, bündelt und verbessert Agent Skills nach der Agent-Skills-Spezifikation, mit Quellenerfassung und Validierung.
+  googleworkspace-gws-calendar: Offizieller Google-Workspace-CLI-Skill zur Verwaltung von Google-Kalendern und Terminen.
+  googleworkspace-gws-drive: Offizieller Google-Workspace-CLI-Skill zur Verwaltung von Drive-Dateien, Ordnern und geteilten Ablagen.
+  googleworkspace-gws-gmail: Offizieller Google-Workspace-CLI-Skill zum Senden, Lesen und Verwalten von Gmail.
+  googleworkspace-gws-sheets: Offizieller Google-Workspace-CLI-Skill zum Lesen und Schreiben von Google-Sheets-Tabellen.
+  hashicorp-refactor-module: Verwandelt monolithische Terraform-Konfigurationen in wiederverwendbare Module nach den Modul-Designprinzipien von HashiCorp.
+  hashicorp-terraform-style-guide: Erzeugt Terraform-HCL nach den offiziellen Stilkonventionen und Best Practices von HashiCorp.
+  hashicorp-terraform-test: 'Leitfaden zum Schreiben und Ausführen von Terraform-Tests: .tftest.hcl-Dateien, Run-Blöcke, Assertions und Provider-Mocking.'
+  haxqer-godot: 'Baut und repariert Godot-4-Spiele: untersucht und bearbeitet Szenen, Resources und Shader headless, lintet GDScript, führt Smoke-Tests aus und exportiert.'
+  hdl-tools-fpga-emulation: 'FPGA-Prototyping: Anpassung von ASIC-RTL, Multi-FPGA-Partitionierung, Synthese und Timing Closure, Hardware-Bring-up und Softwarevalidierung auf dem Prototyp.'
+  hdl-tools-functional-verification: 'UVM-basierte funktionale Verifikation: Testbench-Architektur, Testplanung, Constrained-Random-Stimuli, Coverage Closure und Regressions-Freigabe.'
+  hdl-tools-logic-synthesis: 'Logiksynthese von RTL zur Gatter-Netzliste: SDC-Constraints, Compile-Strategie für Timing, Fläche und Leistung, Netzlistenprüfungen und LEC.'
+  hdl-tools-rtl-design: 'SystemVerilog-RTL-Design: Modulplanung, Coding-Standards, Lint, CDC/RDC-Analyse und Synthesetauglichkeitsprüfungen für ASIC- oder FPGA-Ziele.'
+  heygen-com-heygen-translate: Übersetzt und synchronisiert ein vorhandenes Video mit HeyGen in andere Sprachen, mit Stimmklonierung und Lippensynchronisation.
+  heygen-com-heygen-video: Offizieller HeyGen-Skill, der über die v3-Video-Agent-Pipeline Avatar-Videos mit Moderator erzeugt und Prompts sowie Avatar- und Stimmauswahl übernimmt.
+  huggingface-huggingface-papers: Liest Hugging-Face-Paper-Seiten und arXiv-Paper als Markdown und holt Metadaten, verknüpfte Modelle, Datensätze und Repos, um Forschung zusammenzufassen.
+  imbad0202-deep-research: 'Multi-Agent-Recherche-Pipeline für wissenschaftliche Arbeiten: Fragestellung, Methodik, Literatursichtung, Faktencheck und systematisches Review.'
+  jakeschincariol-trader-alerts: Schlägt Alarm, wenn ein Kurs, ein Stop oder die Eröffnungsglocke erreicht ist, und macht aus einem Trade-Plan Alarme für Stop, Ziel und Glattstellung zum Handelsschluss, mit kostenlosen verzögerten Kursen.
+  jakeschincariol-trader-analyst: Liest berichtete Zahlen direkt von SEC EDGAR und fasst zusammen, was sich bei Umsatz, Margen, Nettogewinn und EPS gegenüber dem Vorjahresquartal verändert hat.
+  jakeschincariol-trader-broker: Sendet freigegebene Orders an deinen Broker, standardmäßig im Paper Trading und nie ohne dein ausdrückliches Ja. Zeigt jede Order als einfaches Ticket und erklärt die Einrichtung des Alpaca MCP.
+  jakeschincariol-trader-budget: Bemisst jede Position nach deinem Budget und dem maximalen Verlust pro Trade und schreibt eine Bracket-Order mit Einstieg, Stop-Loss und Take-Profit. Es wird nichts platziert.
+  jakeschincariol-trader-entry: Beobachtet ein Setup Bar für Bar und ruft den Einstieg bei der ersten abgeschlossenen Bar aus, die über dem Hoch der Opening Range schließt, mit kostenlosen Yahoo-Bars. Platziert nie eine Order.
+  jakeschincariol-trader-exit: Legt Stop und Ziel vor dem Einstieg fest, standardmäßig auf die Mitte der Opening Range und ein 2R-Ziel, und weist ungültige oder zu enge Stops zurück.
+  jakeschincariol-trader-news: Verfolgt aktuelle Nachrichten zu jeder beobachteten Aktie anhand von Yahoo-Finance-Schlagzeilen und SEC-8-K-Meldungen und zeigt und kennzeichnet nur, was seit der letzten Prüfung neu ist.
+  jakeschincariol-trader-pelosi: Beobachtet die beim House Clerk eingereichten STOCK-Act-Handelsmeldungen, schlägt bei jeder neuen Meldung einmal Alarm, macht aus jedem PDF saubere Zeilen und markiert Trades in Aktien, die du hältst.
+  jakeschincariol-trader-risk: Prüft jeden Trade gegen deine Limits (Maximalverlust, Chance-Risiko-Verhältnis, Tagesverlust, Trade-Anzahl, Einstiegsfenster) und gibt PASS oder BLOCK aus, bevor er den Broker erreichen kann.
+  jakeschincariol-trader-scanner: Durchsucht US-notierte Aktien nach Setups wie 20-Tage-Ausbrüchen, Bull Flags, Rebounds nach Überverkauf und Opening-Range-Ausbrüchen, mit kostenlosen Yahoo-Daten, und schreibt eine Watchlist.
+  jakeschincariol-trader-timemachine: Spielt einen Trade-Plan 10.000-mal auf Basis der 5-Minuten-Bars der Aktie sowie jedes früheren Auftretens des Setups durch und nennt die Wahrscheinlichkeiten für Ziel, Stop oder keines von beiden.
+  jeffallan-atlassian-mcp: 'Bindet Jira und Confluence per MCP ein: JQL-Abfragen, Ticket-Updates, CQL-Seitensuche, Sprints und Backlogs.'
+  jeffallan-devops-engineer: Erstellt Dockerfiles, CI/CD-Pipelines, Kubernetes-Manifeste und Terraform/Pulumi-Vorlagen, dazu GitOps und Runbooks.
+  jeffallan-embedded-systems: 'Entwickelt Mikrocontroller-Firmware: STM32, FreeRTOS, Bare-Metal, Peripherie, Interrupts, DMA und Energieoptimierung.'
+  jeffallan-game-developer: 'Baut Spielsysteme für Unity/Unreal: ECS, Physik, Multiplayer-Netzwerk, Shader und Framerate-Optimierung.'
+  jeffallan-kubernetes-specialist: Erstellt Kubernetes-Manifeste, konfiguriert Pod-Sicherheit und Netzwerkisolierung, debuggt Pod-Abstürze und dimensioniert Workloads passend.
+  jeffallan-mcp-developer: Baut, debuggt und erweitert MCP-Server und -Clients mit TypeScript- oder Python-SDKs, mit Tool-Handlern, Transports und Schema-Validierung.
+  jeffallan-nextjs-developer: Baut Next.js-15+-Apps mit App Router, Server Components und Actions, Route Handlern, Middleware, Streaming-SSR und Metadaten.
+  jeffallan-pandas-pro: 'Erledigt pandas-DataFrame-Arbeit: Bereinigen, Zusammenführen, Pivotieren, Groupby-Aggregationen, Resampling von Zeitreihen und Umgang mit fehlenden Werten.'
+  jeffallan-playwright-expert: Schreibt Playwright-E2E-Tests, Page Objects und Fixtures, behebt flaky Tests und ergänzt CI-Integration und visuelle Regression.
+  jeffallan-postgres-pro: 'Optimiert PostgreSQL: EXPLAIN-Analyse, JSONB, Erweiterungen, Replikation, VACUUM-Tuning und Monitoring.'
+  jeffallan-prompt-engineer: 'Schreibt, überarbeitet und bewertet LLM-Prompts: Vorlagen, strukturierte Ausgaben, Bewertungsraster und Testsuiten.'
+  jeffallan-react-expert: 'Baut React-18+-Apps: Komponenten, eigene Hooks, State-Management, Server Components, Suspense und die Migration von Klassenkomponenten.'
+  jeffallan-secure-code-guardian: 'Setzt Authentifizierung und Autorisierung sicher um und schützt vor den OWASP Top 10: Hashing, parametrisiertes SQL, CORS und CSP.'
+  jeffallan-sql-pro: Optimiert langsame SQL-Abfragen, schreibt komplexe Joins und Fensterfunktionen und entwirft oder migriert Datenbankschemas.
+  jeffallan-test-master: Erzeugt Tests, Mocking-Strategien und Testpläne für Unit-, Integrations-, E2E-, Performance- und Sicherheitstests.
+  jeffallan-vue-expert: Baut Vue-3-Komponenten mit Composition API, Pinia-Stores, Composables, PWA-Funktionen und optimierten Vite-Builds.
+  jeffli1993-seo-audit: Schnelle, schlanke SEO-Audits einer einzelnen Seite, geeignet für Einsteiger, mit klaren Befunden und Korrekturen.
+  jezweb-ai-image-generator: Erzeugt KI-Bilder mit Gemini- oder GPT-Image-APIs, mit Modellwahl, Prompting-Framework und mehrstufiger Bearbeitung.
+  jezweb-image-processing: Skaliert, beschneidet, konvertiert und optimiert Bilder fürs Web und erstellt mit Pillow Vorschaubilder und OG-Karten.
+  jimliu-baoyu-diagram: Erstellt professionelle technische und konzeptionelle Diagramme mit konfigurierbaren dunklen und hellen Themes über CSS Custom Properties.
+  jimliu-baoyu-image-gen: KI-Bilderzeugung über viele Anbieter (OpenAI, Google, DashScope, Replicate und mehr) mit Referenzbildern, Seitenverhältnissen und Batch-Modus.
+  jimliu-baoyu-infographic: Erzeugt aus Inhalten veröffentlichungsreife Infografiken mit 21 Layout-Typen und 22 visuellen Stilen.
+  jimliu-baoyu-markdown-to-html: Wandelt Markdown in gestaltetes HTML um, mit Themes, Code-Hervorhebung, Formeln, Mermaid, PlantUML und Fußnoten.
+  jimliu-baoyu-slide-deck: 'Erzeugt aus Inhalten einen Foliensatz: erstellt eine Gliederung mit Stilvorgaben und dann jede Folie als Bild.'
+  jimliu-baoyu-translate: Übersetzt Artikel, Dateien und URLs im schnellen, normalen oder verfeinerten Modus, mit Unterstützung für eigene Glossare.
+  jimliu-baoyu-youtube-transcript: Lädt YouTube-Transkripte, Untertitel und Titelbilder per URL herunter, mit Unterstützung für Sprachen, Übersetzung und Kapitel.
+  jl-codes-pio-manager: Führt PlatformIO-Builds, Uploads, Bibliotheksverwaltung, Tests und serielle Logs über eine CLI aus und behebt PORT_BUSY- und ESP32-Port-Drift-Fehler.
+  jl-codes-platformio-debug: 'Diagnostiziert Fehler bei PlatformIO-Build, Upload und Konfiguration: Compilerfehler, fehlende Bibliotheken, platformio.ini-Probleme, Speicherüberläufe und Crash-Backtraces.'
+  k-dense-ai-hypothesis-generation: Macht aus Beobachtungen prüfbare Hypothesen, konkurrierende Erklärungen, unterscheidende Vorhersagen und präregistrierungsreife Analysepläne.
+  k-dense-ai-literature-review: Führt systematische, Scoping- und narrative Literaturübersichten über PubMed, arXiv, bioRxiv und Semantic Scholar durch, mit dokumentierter Suchabdeckung.
+  k-dense-ai-paper-lookup: Durchsucht 18 wissenschaftliche APIs (PubMed, arXiv, OpenAlex, Crossref, Unpaywall und mehr) nach Papern, Zitaten und Open-Access-Volltexten.
+  k-dense-ai-peer-review: Bereitet konstruktive, belegbasierte Peer-Review-Entwürfe vor, mit Prüfungen von Aussage-Beleg-Bezug, Statistik, Reproduzierbarkeit und Zitaten.
+  k-dense-ai-scientific-writing: Verfasst, überarbeitet und prüft wissenschaftliche Manuskripte mit Belegherkunft, Abdeckung von Reporting-Richtlinien und Konsistenzprüfungen.
+  k-dense-ai-statistical-analysis: 'Leitet die statistische Auswertung von Forschungsdaten an: Testauswahl, Prüfung von Voraussetzungen, Effektstärken, Poweranalyse und Berichte im APA-Stil.'
+  kepano-obsidian-cli: Nutzt die Obsidian CLI zum Lesen, Erstellen, Suchen und Verwalten von Notizen, Aufgaben und Eigenschaften sowie zur Entwicklung von Plugins und Themes.
+  kepano-obsidian-markdown: Erstellt und bearbeitet Obsidian Flavored Markdown mit Wikilinks, Einbettungen, Callouts und Eigenschaften.
+  kukucaicndy-esp32-dev-idf: 'ESP-IDF-Entwicklungsablauf für ESP32: Umgebungseinrichtung, Projekterstellung, Kompilieren, Flashen, Monitor und JTAG-Debugging unter Windows, Linux und macOS.'
+  kulaxyz-self-learning: Hält einen mühsam erarbeiteten Ablauf aus der aktuellen Sitzung als wiederverwendbaren Skill fest, damit künftige Sitzungen ihn schon kennen.
+  lackeyjb-playwright-skill: 'Browser-Automatisierung mit Playwright: erkennt Dev-Server automatisch, schreibt Testskripte, macht Screenshots und prüft responsive Layouts und Login-Abläufe.'
+  langchain-ai-langchain-build-agent: Offizielle LangChain-Anleitung zum Bau von LLM-Apps und Agenten mit Deep Agents, LangGraph und LangChain.
+  leokemp223-build-idf: Konfiguriert und baut ESP-IDF-Firmware-Projekte mit idf.py build über mitgelieferte Skripte und findet die erzeugten Firmware-Artefakte.
+  leokemp223-debug-gdb-openocd: Startet oder hängt sich an eine GDB-Sitzung über OpenOCD an, für Firmware-Download, Live-Debugging und die Untersuchung von Absturzzuständen mit mitgelieferten Skripten.
+  lilithsemi-fpga-bringup: Lädt einen Bitstream auf einen physischen FPGA und steuert oder beobachtet ihn über JTAG oder GPIO, einschließlich Bit-Banged-JTAG von einem Raspberry Pi und stiller Konfigurationsfehler.
+  lilithsemi-fpga-synthesis-fit: 'Synthetisiert RTL mit yosys und nextpnr für ECP5 und ähnliche FPGAs: behebt Flächen- und Routing-Engpässe, misst Fmax und instanziiert Block-RAM.'
+  luyanfcp-kicad-drc-triage: Erklärt, wie man KiCad-DRC-Ergebnisse liest (Abstand, Courtyards, nicht verbundene Elemente, Leiterbahnbreite), und welche Änderungen an der Platine jede Verletzung beheben.
+  luyanfcp-kicad-mcu-check: Prüft die Mikrocontroller-Beschaltung in einem KiCad-Design (Strapping-Pins, reservierte Flash-Pins, reine Eingangs-GPIOs, Entkopplung) und simuliert Firmware auf ATtiny und klassischem ESP32.
+  makenotion-notion-cli: Nutzt die offizielle Notion CLI (ntn), um die Notion API aufzurufen, Seiten zu erstellen, Datenbanken abzufragen, Dateien hochzuladen und Worker zu deployen.
+  makenotion-notion-knowledge-capture: Hält Gespräche und Notizen als Notion-Wiki-Seiten, Anleitungen, FAQs und Entscheidungsprotokolle fest.
+  makenotion-notion-meeting-prep: Bereitet Besprechungsagenden, Vorab-Lektüre und Entscheidungsvorlagen mit Notion-Kontext und Recherche vor.
+  mattpocock-diagnosing-bugs: Diagnoseschleife für schwer zu fassende Bugs und Performance-Regressionen, wenn etwas kaputt ist, Fehler wirft, fehlschlägt oder langsam ist.
+  mattpocock-tdd: 'Testgetriebene Entwicklung: baut Features oder behebt Bugs zuerst mit Tests, mit Red-Green-Refactor und Integrationstests.'
+  microsoft-aks-troubleshooting: 'Lesendes, belegbasiertes Debugging von Live-Störungen im Azure Kubernetes Service: CrashLoopBackOff, Node NotReady, DNS- und Ingress-Ausfälle.'
+  microsoft-playwright-cli: Offizieller Playwright-CLI-Skill zur Automatisierung von Browser-Interaktionen, zum Testen von Webseiten und zur Arbeit mit Playwright-Tests.
+  milind220-ki-stack-orient: 'Erste Anlaufstelle für KiCad: findet Projektdateien, prüft kicad-cli und Python IPC und wählt den passenden Weg, an einem Design zu arbeiten.'
+  milind220-ki-stack-pcb: 'KiCad-Workflow auf Platinenebene: Footprints, Leiterbahnen und Zonen untersuchen, die Platine rendern, DRC ausführen und Fertigungsdaten exportieren.'
+  muratcankoylan-context-compression: Komprimiert lange Agent-Sitzungen mit strukturierten Zusammenfassungen und Übergaben, die Entscheidungen, Dateien, Risiken und nächste Schritte erhalten.
+  muratcankoylan-context-fundamentals: 'Erklärt die Grundlagen des Context Engineering: den Aufbau eines Kontextfensters, die Mechanik der Aufmerksamkeit und warum Kontextqualität Menge schlägt.'
+  muratcankoylan-memory-systems: 'Entwirft dauerhaftes Gedächtnis für Agenten: sitzungsübergreifende Speicherung, Entitätenverfolgung, Graph- oder Vektorabruf und Konsolidierung.'
+  muratcankoylan-multi-agent-patterns: 'Leitet den Entwurf von Multi-Agent-Systemen an: Kontextisolierung, Supervisor- oder Schwarm-Koordination, Übergaben und wann mehrere Agenten gerechtfertigt sind.'
+  muratcankoylan-tool-design: 'Entwirft Agent-Tools: routbare Beschreibungen, Schemas, Antwortformate, Fehlermeldungen und MCP-Server-Design.'
+  neondatabase-neon-postgres: 'Neon-Postgres-Leitfaden: Verbindungen, Pooling, Migrationen, Branching-Workflows, Autoscaling und Read Replicas.'
+  nextlevelbuilder-design-system: 'Token-Architektur und Komponentenspezifikationen: dreischichtige Design Tokens, CSS-Variablen sowie Abstands- und Typografieskalen.'
+  nextlevelbuilder-ui-ux-pro-max: 'UI/UX-Designwissen für Web, Mobil und Desktop: Komponenten, Barrierefreiheit, Layout, Typografie, Farbe und stackspezifische Tipps.'
+  nice-wolf-studio-unity-foundations: 'Kernkonzepte von Unity 6: GameObjects, Components, Scenes, Prefabs, ScriptableObjects und Projektkonventionen.'
+  nice-wolf-studio-unity-game-architecture: 'Entscheidungsmuster für die Unity-Architektur: Service Locator vs. Singleton vs. DI, Event Bus vs. ScriptableObject-Channels, Komposition.'
+  obra-brainstorming: Klärt Absicht und Design, bevor kreative Arbeit beginnt, etwa neue Features, Komponenten oder Verhaltensänderungen, in Software und darüber hinaus.
+  obra-diagnosing-superpowers: Diagnostiziert eine schiefgelaufene Superpowers-Sitzung, etwa mit wiederholter Arbeit, ignorierten Plänen oder Skills, die nicht ausgelöst wurden, und hilft bei der Vorbereitung eines Bug-Reports.
+  obra-dispatching-parallel-agents: Verteilt zwei oder mehr unabhängige Aufgaben ohne gemeinsamen Zustand auf parallele Agenten.
+  obra-executing-plans: Führt einen Implementierungsplan direkt in der aktuellen Sitzung aus, wenn keine Subagenten verwendet werden.
+  obra-finishing-a-development-branch: Entscheidet, wie fertige Arbeit integriert wird, etwa per Merge, Pull Request oder Aufräumen, sobald die Umsetzung abgeschlossen ist und die Tests bestehen.
+  obra-receiving-code-review: 'Geht mit Code-Review-Feedback technisch gründlich um: prüft Vorschläge, bevor sie umgesetzt werden, statt blind zuzustimmen.'
+  obra-requesting-code-review: Fordert nach abgeschlossenen Aufgaben oder größeren Features vor dem Merge ein Code-Review an, um zu prüfen, ob die Arbeit die Anforderungen erfüllt.
+  obra-subagent-driven-development: Führt Implementierungspläne mit unabhängigen Aufgaben in der aktuellen Sitzung aus, indem jede Aufgabe an einen Subagenten delegiert wird.
+  obra-systematic-debugging: Wendet bei jedem Bug, Testfehler oder unerwarteten Verhalten ein systematisches Vorgehen an, bevor Lösungen vorgeschlagen werden.
+  obra-test-driven-development: Wendet testgetriebene Entwicklung auf jedes Feature und jeden Bugfix an, indem Tests vor dem Implementierungscode geschrieben werden.
+  obra-using-git-worktrees: Sorgt für eine isolierte Arbeitsumgebung bei Feature-Arbeit, mit nativen Tools oder ersatzweise Git-Worktrees.
+  obra-using-superpowers: Legt fest, wie zu Beginn einer Unterhaltung Skills gefunden und genutzt werden, und verlangt den Skill-Aufruf vor jeder Antwort.
+  obra-verification-before-completion: Verlangt, Prüfbefehle auszuführen und ihre Ausgabe zu bestätigen, bevor behauptet wird, die Arbeit sei fertig, behoben oder bestehe.
+  obra-writing-plans: Macht aus einer Spezifikation oder den Anforderungen einer mehrstufigen Aufgabe einen Implementierungsplan, bevor Code angefasst wird.
+  obra-writing-skills: Leitet beim Erstellen und Bearbeiten von Skills an und prüft vor dem Einsatz, dass sie funktionieren.
+  obsidianmd-json-canvas: Erstellt und bearbeitet JSON-Canvas-Dateien (.canvas) mit Knoten, Kanten und Gruppen für Mindmaps und Flussdiagramme.
+  obsidianmd-obsidian-bases: Erstellt und bearbeitet Obsidian Bases (.base-Dateien) mit Ansichten, Filtern, Formeln und Zusammenfassungen.
+  obsidianmd-obsidian-cli: Liest, erstellt, durchsucht und verwaltet Notizen und Aufgaben in einem Obsidian-Vault über die Obsidian CLI und unterstützt die Plugin-Entwicklung.
+  obsidianmd-obsidian-markdown: 'Erstellt und bearbeitet Obsidian Flavored Markdown: Wikilinks, Einbettungen, Callouts und Eigenschaften.'
+  openai-imagegen: Erzeugt oder bearbeitet Rasterbilder wie Fotos, Illustrationen, Texturen, Sprites und Freisteller mit transparentem Hintergrund.
+  openai-screenshot: Erstellt Screenshots von Desktop oder Anwendungsfenstern, als Vollbild oder für einen Pixelbereich, wenn die werkzeugspezifische Aufnahme nicht verfügbar ist.
+  openai-speech: OpenAI-Skill für Sprachausgabe, Voiceovers und die Stapelerzeugung von Sprache über die OpenAI Audio API.
+  openai-transcribe: Transkribiert Audio und Video in Text, optional mit Sprechertrennung und Hinweisen auf bekannte Sprecher.
+  orchestra-research-ml-paper-writing: Schreibt veröffentlichungsreife ML/KI-Paper für NeurIPS, ICML, ICLR, ACL und AAAI, mit Argumentationsstruktur und Zitatprüfung.
+  othmanadi-planning-with-files: Dauerhafte dateibasierte Planung für mehrstufige Agentenarbeit, mit task_plan.md, findings.md und progress.md auf der Platte und Wiederaufnahme nach Unterbrechungen.
+  phuryn-ab-test-analysis: 'Analysiert A/B-Test-Ergebnisse mit Signifikanz, Prüfung der Stichprobengröße und Konfidenzintervallen und endet mit einer Empfehlung: ausrollen, verlängern oder stoppen.'
+  phuryn-cohort-analysis: 'Führt Kohortenanalysen auf Engagement-Daten durch: Retention-Kurven, Trends bei der Feature-Nutzung und Abwanderungsmuster.'
+  posit-dev-ggsql: Schreibt ggsql-Abfragen, eine Grammar of Graphics für SQL, um Visualisierungen zu erstellen und zu ändern.
+  prisma-prisma-orm-setup: Richtet Prisma ORM ein, verbindet die Datenbank und behebt eine fehlende oder defekte DATABASE_URL in Prisma-6-, -7- oder -8-Apps.
+  remotion-dev-remotion-best-practices: 'Router-Skill für die offiziellen Remotion-Skills: Videoerstellung per Code in React, mit Verweisen auf Untertitel, Rendering und Studio.'
+  remotion-dev-remotion-captions: Transkribiert Sprache und zeigt Untertitel in Remotion-Videos an und animiert sie.
+  remotion-dev-remotion-create: Legt ein neues Remotion-Videoprojekt von Grund auf an.
+  rnjn-excalidraw: Erstellt und bearbeitet Excalidraw-Diagramme – Flussdiagramme, Architekturdiagramme und Wireframes – als .excalidraw-Dateien.
+  robonuggets-excalidraw: Zeichnet Architekturdiagramme und Flussdiagramme per MCP auf einer Live-Excalidraw-Leinwand, mit einem Ablauf aus Screenshot und Nachbessern.
+  sanjay3290-outline: Durchsucht, liest und verwaltet Dokumente in einem Outline-Wiki (selbst gehostet oder Cloud), einschließlich Export als Markdown.
+  stripe-stripe-best-practices: 'Begleitet Entscheidungen bei der Stripe-Integration: Checkout Sessions vs. PaymentIntents, Connect-Einrichtung, Billing und Abonnements sowie Testumgebungen.'
+  supabase-supabase: 'Offizieller Skill für jede Supabase-Aufgabe: Datenbank, Auth, Edge Functions, Realtime, Storage und Client-Bibliotheken wie supabase-js und @supabase/ssr.'
+  supabase-supabase-postgres-best-practices: Von Supabase gepflegte Postgres-Best-Practices für Schemadesign, Spaltentypen, Migrationen und Performance, auf jedem Postgres nutzbar.
+  tradermonty-backtest-expert: 'Anleitung für systematisches Backtesting von Handelsstrategien: Parameterrobustheit, Slippage-Modellierung und Vermeidung von Verzerrungen.'
+  tradermonty-canslim-screener: Filtert US-Aktien nach William O'Neils CANSLIM-Wachstumsmethode, um Titel mit starken Gewinnen und Kursdynamik zu finden.
+  tradermonty-crypto-regime-analyzer: Bewertet das Krypto-Marktregime von 0 bis 100 anhand von sechs Komponenten mit kostenlosen CoinGecko- und Binance-Funding-Daten ohne API-Schlüssel, mit Empfehlung zur Ausrichtung.
+  tradermonty-options-strategy-advisor: 'Analyse und Simulation von Optionsstrategien: Black-Scholes-Bewertung, Greeks, G/V-Simulation von Strategien und Risikohinweise für Covered Calls, Puts und Spreads.'
+  tradermonty-position-sizer: Berechnet risikobasierte Positionsgrößen für Long-Aktien-Trades, einschließlich Stop-Loss-Abstand, Kelly-Kriterium und ATR-basierter Bemessung.
+  tradermonty-technical-analyst: 'Analysiert Wochencharts von Aktien, Indizes, Krypto oder Forex anhand von Chartbildern: Trends, Unterstützung und Widerstand sowie Szenarioplanung.'
+  tradermonty-trader-memory-core: Verfolgt Investmentthesen von der Screening-Idee bis zur geschlossenen Position, mit Statuswechseln, Positionsgrößen, Prüfterminen und G/V-Nachbetrachtungen.
+  tradermonty-vcp-screener: Durchsucht den S&P 500 oder alle US-Aktien nach Minerivinis Volatility Contraction Pattern, mit einer breiteren Kandidatenstufe und einer Fokusliste.
+  trailofbits-audit-context-building: 'Baut tiefes Verständnis von unbekanntem Code auf, bevor die Fehlersuche beginnt: was jede Funktion voraussetzt, garantiert und wovon sie abhängt.'
+  trailofbits-codeql: Scannt eine Codebasis mit CodeQL per interprozeduraler Datenflussanalyse und Taint-Tracking nach Schwachstellen.
+  trailofbits-differential-review: Sicherheitsorientiertes Review von Codeänderungen mit Blast-Radius-Analyse, Git-Blame-Kontext und Prüfung der Testabdeckung.
+  trailofbits-gh-cli: Erzwingt authentifizierte gh-CLI-Abläufe statt unauthentifiziertem curl oder fetch für GitHub-URLs, API-Zugriff, PRs und Issues.
+  trailofbits-mutation-testing: Konfiguriert Mutation-Testing-Kampagnen, analysiert überlebende Mutanten und findet Bugs, die Testlücken offenlegen.
+  trailofbits-property-based-testing: Schreibt und debuggt Property-Based-Tests mit Hypothesis, fast-check, proptest und mehr, um ganze Eingabebereiche abzudecken.
+  trailofbits-semgrep-rule-creator: Erstellt eigene Semgrep-Regeln zum Erkennen von Sicherheitslücken und Fehlermustern.
+  trailofbits-sharp-edges: Findet fehleranfällige APIs, gefährliche Konfigurationen und Footgun-Designs, die zu Sicherheitsfehlern verleiten.
+  trailofbits-supply-chain-risk-auditor: 'Prüft Abhängigkeiten auf Lieferkettenrisiken: Advisories, verwaiste Upstreams, Konzentration auf wenige Publisher und Skripte bei der Installation.'
+  twostraws-swiftui-pro: Prüft SwiftUI-Code beim Schreiben oder Reviewen von SwiftUI-Projekten auf moderne APIs, Wartbarkeit und Performance.
+  vercel-labs-deploy-to-vercel: Deployt Anwendungen und Websites auf Vercel, einschließlich Vorschau-Deployments, wenn du etwas live schalten willst.
+  vercel-labs-find-skills: Hilft, Agent Skills zu finden und zu installieren, wenn du fragst, wie sich etwas machen lässt, das ein installierbarer Skill abdecken könnte.
+  vercel-labs-vercel-composition-patterns: 'Skalierbare React-Kompositionsmuster: Compound Components, Render Props und Context Provider statt wuchernder Boolean-Props.'
+  vercel-labs-vercel-react-best-practices: React- und Next.js-Performance-Richtlinien von Vercel Engineering zum Schreiben, Reviewen und Refactoring von Komponenten, Datenabruf und Bundles.
+  vercel-labs-vercel-react-native-skills: 'Best Practices für React Native und Expo für performante Mobil-Apps: Listenperformance, Animationen und native Module.'
+  vercel-labs-web-design-guidelines: 'Prüft UI-Code auf Einhaltung der Web Interface Guidelines von Vercel: Barrierefreiheit, UX und Best Practices.'
+  vercel-labs-writing-guidelines: Prüft Dokumentation und Prosa anhand der Writing Guidelines von Vercel auf Stimme, Ton und Stil.
+  wedsamuel1230-arduino-cli-skill: Arduino-CLI-Befehle für Board-Erkennung, Bibliotheksinstallation, Kompilieren, Hochladen und die Fehlersuche an der seriellen Schnittstelle.
+  wedsamuel1230-micropython-development: 'Entwickelt und debuggt MicroPython-Firmware mit mpremote und der REPL: Boot-Fehler, Heap-Grenzen und Dateitransfer auf das Gerät.'
+  wedsamuel1230-stm32-development: 'Baut und diagnostiziert STM32Cube-HAL/LL-Projekte: Takte, Startup- und Linker-Dateien, generierter Code und SWD-Einrichtung.'
+  wshobson-data-storytelling: Macht aus Daten Geschichten mit Visualisierung, Kontext und überzeugender Struktur für Stakeholder-Berichte und Management-Präsentationen.
+  wshobson-prompt-engineering-patterns: Wendet fortgeschrittene Prompting-Muster wie Chain-of-Thought, Few-Shot und strukturiertes Prompting auf produktive Prompt-Vorlagen an.
+  wshobson-team-composition-patterns: 'Entwirft die Zusammensetzung von Agententeams: wie viele Agenten zu starten sind, Review-, Feature- und Debug-Teams und die passenden Subagent-Typen.'
+  zarazhangrui-codebase-to-course: Verwandelt jede Codebasis in einen interaktiven einseitigen HTML-Kurs, der Nicht-Technikern erklärt, wie der Code funktioniert.
+  awesome-claude-skills-composio: Große kuratierte Liste von Claude Skills, Ressourcen und Tools.
+  awesome-claude-skills-travisvn: Kuratierte Liste von Claude Skills und Tools mit Schwerpunkt auf Claude-Code-Workflows.
+  awesome-claude-code: 'Handverlesene Claude-Code-Ressourcen: Skills, Agenten, Statuszeilen, Plugins und Tools.'
+  claude-plugins-official: Von Anthropic gepflegtes offizielles Verzeichnis von Claude-Code-Plugins, von denen viele Skills enthalten.
+  anthropics-skills: Anthropics öffentliches Agent-Skills-Repository mit Skills für Dokumente, Design und Entwicklung.
+  superpowers: Agentisches Skills-Framework und Methodik für die Softwareentwicklung mit TDD, Planung, Debugging und Subagenten.
+  posit-dev-skills: Skills für R, Shiny, Quarto, tidyverse und Posit-Tools vom Posit-Team.
+  dbt-labs-dbt-agent-skills: Offizielle Skills von dbt Labs für Analytics Engineering, Migrationen, Semantic Layer und Fehlersuche.
+  duckdb-duckdb-skills: Offizielle DuckDB-Skills zum Abfragen von Datenbanken und Dateien, Anhängen von DBs und Erkunden von S3-Daten.
+  phuryn-pm-skills: 'Skills für das Produktmanagement: Analytics, Discovery, Umsetzung und Go-to-Market.'
+  k-dense-ai-scientific-agent-skills: 'Große Sammlung wissenschaftlicher Skills: Bioinformatik, Chemie, Statistik, Literatur und Schreiben.'
+  orchestra-research-ai-research-skills: 'Skills für KI-Forschungsengineering: Fine-Tuning, Training, Inferenz, Evaluation, MLOps und das Schreiben von Papern.'
+  imbad0202-academic-research-skills: 'Pipeline für die akademische Forschung: Deep Research, Paper-Entwurf, Peer Review und Screening für systematische Reviews.'
+  huggingface-skills: Offizielle Hugging-Face-Skills für Datensätze, Spaces, Paper, Training und CLI.
+  obsidianmd-obsidian-skills: Offizielle Obsidian-Skills für Markdown, Bases, Canvas, CLI und Web Clipping.
+  makenotion-claude-code-notion-plugin: Offizielles Notion-Plugin mit Skills für Wikis, Planung, Meeting-Vorbereitung und Projekteinrichtung.
+  googleworkspace-cli: Skills für Gmail, Drive, Kalender, Docs, Sheets und Workflow-Rezepte über die gws CLI.
+  browserbase-skills: Skills für Browser-Automatisierung, Web-Abruf und Suche von Browserbase.
+  muratcankoylan-agent-skills-for-context-engineering: Skills für Context Engineering, Gedächtnis, Multi-Agent-Systeme und Evaluation für Agenten-Entwickler.
+  wshobson-agents: Großer Plugin-Marktplatz mit Skills für Agenten, LLMs, Data Engineering und DevOps.
+  jeffallan-claude-skills: Viele rollenbasierte Entwickler-Skills zu Sprachen, Frameworks, Daten und MCP.
+  getsentry-skills: Skills des Sentry-Engineering-Teams, darunter Skill-Erstellung und Sicherheitsscans.
+  vercel-labs-skills: Die Skills-CLI zum Installieren von Agent Skills, mit einem find-skills-Skill zur Entdeckung.
+  yusufkaraaslan-skill-seekers: Tool, das Dokumentationsseiten, Repos und PDFs in Claude Skills umwandelt.
+  vercel-labs-agent-skills: Offizielle Vercel-Skills für React, Next.js, React Native, Deployment und Webdesign-Richtlinien.
+  cloudflare-skills: Offizielle Cloudflare-Skills zu Workers, Durable Objects, Wrangler, Web-Performance und dem Agents SDK.
+  supabase-agent-skills: Offizielle Supabase-Skills für die Plattform und Postgres-Best-Practices.
+  stripe-ai: Offizielles Stripe-Plugin samt Skills für Zahlungen, Billing, Connect und Stripe-Apps in verschiedenen Coding-Agenten.
+  expo-skills: Offizielle Expo-Skills für Expo Router, EAS-Builds und -Updates, native UI, Upgrades und Module.
+  flutter-skills: Offizielle Flutter- und Dart-Skills für Architektur, Tests, Layouts, Routing, Lokalisierung und statische Analyse.
+  android-skills: Offizielle Android-Skills von Google für Jetpack Compose, Navigation, Performance, Tests, Sicherheit und Play.
+  dimillian-skills: 'Sammlung von Swift- und SwiftUI-Skills: Performance-Audits, Liquid Glass, View-Refactoring, Concurrency und macOS-Packaging.'
+  hashicorp-agent-skills: Offizielle HashiCorp-Skills für Terraform (Stil, Tests, Module, Provider) und Packer-Image-Builds.
+  awslabs-agent-plugins: Offizielle Plugins und Skills von AWS Labs für Deployment auf AWS, Serverless, Datenbanken, Amplify und SageMaker.
+  microsoft-skills: Große Microsoft-Sammlung von Skills für Azure, AKS, Kostenmanagement, Observability und Azure-SDKs.
+  firebase-agent-skills: Offizielle Firebase-Skills für Auth, Firestore, Hosting, App Hosting, Crashlytics und Sicherheitsregeln.
+  trailofbits-skills: 'Skills für Sicherheitsforschung und Audits von Trail of Bits: statische Analyse, Fuzzing, Code-Review und Lieferkettenprüfungen.'
+  addyosmani-agent-skills: 'Skills für den Engineering-Prozess: Spec-getriebene Entwicklung, TDD, CI/CD, Code-Review, Performance und Security-Härtung.'
+  mattpocock-skills: Beliebte Sammlung von Engineering-Skills für TDD, Bug-Diagnose, Code-Review, Planung und Architekturverbesserung.
+  el4cteo-godot-skills: Satz von godot-*-Skills für Godot 4.7 zu 2D, 3D, Animation, Audio, UI, Architektur und Export-CI.
+  nice-wolf-studio-unity-claude-skills: '20 Skills zur Unity-6.3-LTS-Dokumentation: 2D, Animation, Audio, ECS/DOTS, Editor-Tools und Architektur.'
+  milind220-ki-stack: 'Tiefgehende KiCad-Skills für Coding-Agenten: Schaltpläne, PCB-Layout, Footprints, Symbole, DRC und Verifikation.'
+  wedsamuel1230-embedded-engineering-skills: 'Skills für Firmware- und Hardware-Ingenieure: Arduino, STM32, Zephyr, Pico SDK, Stromversorgungsdesign und Board-Bring-up.'
+  day-trader-skill: Elf verkettete Daytrading-Skills vom Scanner bis zum Broker mit Risikoprüfungen, standardmäßig im Paper Trading.
+  claude-trading-skills: 'Große Bibliothek von Trading- und Investment-Skills: Screener, Marktanalyse, Positionsgrößen, Backtesting und Journaling.'
+  anthropics-financial-services: 'Anthropics Plugins für Finanzdienstleistungen: Finanzanalyse, Equity Research, Investmentbanking, Private Equity und Fondsverwaltung.'
+  knowledge-work-plugins: Anthropics rollenbasierte Plugins für Finanzen, Recht, Marketing, Vertrieb, Produktivität, Personal und kleine Unternehmen.
+  marketingskills: 'Marketing-Skills für Agenten: CRO, Copywriting, SEO, Analytics, Preisgestaltung, Launches und Wachstum.'
+  alirezarezvani-claude-skills: Hunderte Skills aus Engineering, Marketing, Finanzen, Geschäftswachstum und Produktivität.
+  anthropics-healthcare: 'Anthropics Healthcare-Plugin: FHIR, ICD-10-Kodierung, Vorabgenehmigung und Prüfpläne für klinische Studien.'
+  obsidian-skills: 'Skills für die Arbeit mit Obsidian-Vaults: Markdown, Bases, Canvas und die CLI.'
+  aklofas-kicad-happy: 'KiCad-Skill-Suite: Designanalyse, SPICE, EMV und BOM-/Bestellhilfen für DigiKey, Mouser, LCSC, JLCPCB und PCBWay.'
+  hdl-tools-digital-chip-design-agents: 'Skills für den gesamten digitalen Chip-Flow: RTL, Verifikation, Synthese, STA, DFT, physisches Design, FPGA-Emulation und Firmware.'
+  leokemp223-embed-ai-tool: 'Toolchain-Skills für Embedded: Build, Flash und Debug für Keil, IAR, CMake, ESP-IDF, PlatformIO, J-Link und OpenOCD sowie Tools für Seriell und Logikanalysatoren.'
+  esphome-esphome-skills: 'Offizielle ESPHome-Contributor-Skills: Komponenten-Codegenerierung, Konfigurationsvalidierung, Automatisierungen, Speichernutzung und Code-Review.'
+  jl-codes-platformio-mcp: PlatformIO-Agent-Plugin mit Skills für Build, Flash, serielle Diagnose, Hardware-in-the-Loop-Tests und Firmware-Bring-up.
+  lilithsemi-claude-for-hardware: Hardware-Skills für FPGA-Bring-up, Synthese und Fit, RTL-Fläche und -Timing, SoC-Integration und Tapeout-Vorprüfungen.
+  luyanfcp-dsh-kicad: 'KiCad-Agent-Skills: Design-Briefing, Schaltplanentwurf, PCB-Layout, ERC/DRC-Triage, Datenblattprüfung und Simulation.'
+  remotion-skills: 'Offizielle Remotion-Skills für programmatische Videos: Erstellen, Rendern, Untertitel, Karten, Studio und Upgrades.'
+  elevenlabs-skills: Offizielle ElevenLabs-Skills für Sprache, Musik, Soundeffekte, Synchronisation, Stimmwechsler und Echtzeit-Agenten.
+  heygen-skills: Offizielle HeyGen-Skills für Avatar-Videos, Videoübersetzung und lippensynchrone Synchronisation.
+  figma-mcp-server-guide: 'Offizielle Figma-Skills für den Figma MCP Server: Design zu Code, Code zu Design, Code Connect, Designsysteme und FigJam.'
+  openai-skills: OpenAIs Skills-Katalog mit Bilderzeugung, Sprache, Transkription, PDF, Screenshots und Figma-Skills.
+  baoyu-skills: 'Skills zur Inhaltserstellung: Bilderzeugung, Infografiken, Diagramme, Comics, Foliensätze, Übersetzung und Markdown-Tools.'
+  ui-ux-pro-max-skills: UI/UX-Design-Skills zu Designsystemen, Branding, Bannern, Folien und UI-Styling.
+  jezweb-claude-skills: 'Plugin-Sammlung mit Design-Assets: Bilderzeugung und -verarbeitung, Favicons, Icons und Farbpaletten.'
+  inference-sh-skills: 'Skills für KI-Medientools und Anleitungen: Bild-, Video- und Audioerzeugung, Avatare, Design und Schreiben.'
