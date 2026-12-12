@@ -1,0 +1,397 @@
+categories:
+  dev-workflow: 开发者工作流
+  web-dev: Web 开发
+  mobile: 移动应用
+  game-dev: 游戏开发
+  testing: 测试与质量
+  devops-cloud: DevOps 与云
+  databases: 数据库
+  linux: Linux 与系统管理
+  hardware: 硬件与嵌入式
+  security: 安全与隐私
+  ai-agents: AI 智能体与编排
+  data-analytics: 数据与分析
+  science: 科学与研究
+  trading-finance: 交易与金融
+  business: 商业与创业
+  marketing: 营销与 SEO
+  legal: 法务与合规
+  health: 健康与健身
+  video: 视频
+  audio: 音频与音乐
+  image: 图像与媒体
+  design: 设计与前端
+  writing: 写作
+  documents: 文档与办公
+  productivity: 效率
+  integrations: 应用与集成
+  learning: 学习与教育
+  meta: 关于技能的技能
+summaries:
+  arch-update: 安全更新 Arch Linux。先查看 Arch 新闻和待更新的软件包,给出更新命令,更新后处理 .pacnew 文件,并告诉你是否需要重启。
+  daily-plan: 用简单的 Markdown 文件管理每日计划和任务,支持截止日期和复盘。
+  folder-tidy: 在不删除任何文件的前提下,安全地盘点并整理文件。
+  linux-diagnose: 诊断 Wi-Fi、声音、蓝牙、显卡、磁盘、过热、USB 和崩溃等 Linux 问题。以只读方式收集日志,找出原因,并按影响从小到大给出修复建议。
+  repo-status: 汇总 Git 仓库的状态,包括本地改动和与远程的同步情况。
+  study-buddy: 辅助高中和大学学习,提供讲解、测验、笔记和有引导的练习。
+  system-cleanup: 按风险等级释放磁盘空间。先做只读分析,把清理项分为安全、需确认和需谨慎三类;用户文件不会被删除,而是移到 ~/TO-DELETE,最后生成报告。
+  worker-router: 把编码任务分派给外部 CLI 智能体或 Claude 子智能体,并验证结果。
+  arduino-dev: 使用 arduino-cli 进行无界面的 Arduino 开发:检测开发板,安装内核和库,用正确的 FQBN 编译和上传,带超时读取串口,并解释常见错误。也可改用 PlatformIO。
+  commit-craft: 把杂乱的工作区整理成干净的原子提交,风格与仓库的提交信息一致,不会提交密钥或构建产物。
+  dependency-audit: 运行各生态自带的过期依赖和漏洞检查工具,按风险排序,并给出不动主版本的最小安全升级方案。
+  esp32-dev: 使用 ESP-IDF、Arduino-ESP32、PlatformIO 或 MicroPython 开发 ESP32、S3、C3 和 C6。涵盖烧录与引导模式、分区、menuconfig、Wi-Fi 与 BLE 的常见坑、深度睡眠、panic 解码,以及避免把凭据提交到 git。
+  fpga-dev: 开源 FPGA 工作流:用 Verilator 对 Verilog 做 lint,用 Icarus 和 GTKWave 仿真自检测试平台,用 Yosys 综合,用 nextpnr 布局布线,用 openFPGALoader 烧录开发板。也可改用厂商工具的批处理模式。
+  privacy-scrub: 在发布文件、仓库或文档之前,检测其中的个人数据和敏感元数据。
+  readme-refresh: 对照真实代码和脚本检查 README,在安全的前提下测试快速上手命令,并以作者自己的口吻重写过时的内容。
+  release-notes: 根据上次打标签以来的提交,生成 Keep a Changelog 格式的条目和下一个语义化版本号,并给出打标签的命令,但不会推送。
+  secret-scan: 在发布或推送之前,扫描工作区和 Git 历史中泄露的凭据。
+  skill-auditor: 审计 Agent Skills 的结构是否有效、触发条件是否清晰、流程是否安全,以及脚本和可发布的元数据。
+  addyosmani-browser-testing-with-devtools: 通过 Chrome DevTools MCP 在真实浏览器中测试:检查 DOM、控制台错误、网络请求和性能。
+  addyosmani-ci-cd-and-automation: 搭建带有自动化质量门禁、测试运行器和部署策略的 CI/CD 流水线。
+  addyosmani-git-workflow-and-versioning: 规范 Git 工作流:分支管理、从杂乱的工作区拆出原子提交、解决冲突,以及创建和评审 PR。
+  addyosmani-spec-driven-development: 先写规格再编码:在新项目或需求模糊时,整理 PRD、目标和范围。
+  aklofas-emc: 对 KiCad PCB 做 EMC 预合规风险分析,涵盖地平面、去耦、时钟走线、差分对、回流路径、ESD 和屏蔽。
+  aklofas-jlcpcb: 指导在嘉立创(JLCPCB)制板和贴片:生成 BOM 和 CPL,区分基础库与扩展库元件,设计规则,以及 KiCad 板子的下单流程。
+  aklofas-kicad: 分析 KiCad 原理图和 PCB 布局:追踪网络,检查 DRC/ERC 和 DFM,审查稳压器与电源树,提取 BOM 数据,并为结论标注置信度。
+  aklofas-spice: 对 KiCad 原理图中的子电路自动运行 SPICE 仿真(ngspice、LTspice、Xyce),验证滤波器、分压器、运放增益和晶振负载。
+  alirezarezvani-contract-and-proposal-writer: 以结构化 Markdown 起草面向美国、欧盟、英国或 DACH 地区的自由职业合同、提案、SOW、NDA 和 MSA。不构成法律意见。
+  alirezarezvani-customer-success-manager: 用评分脚本评估客户账户的健康度、流失风险和扩展机会。
+  alirezarezvani-month-end-close: 执行并加速月末或季末结账:清单、银行与明细账对账,以及波动差异说明。
+  alirezarezvani-revenue-operations: 检查销售管道和预测的健康度:管道覆盖率、预测准确度、魔法数字和 CAC 回收期。
+  alirezarezvani-saas-metrics-coach: 根据收入和客户数据计算 ARR、MRR、流失率、LTV、CAC、NRR 等 SaaS 指标,以及速动比率和单位经济模型。
+  alirezarezvani-stock-analysis: 用经过核实的数据、比率、评分和估值,分析、研究并评估上市股票或公司(美国、全球、NSE 或 BSE)。
+  android-jetpack-compose-performance: 诊断并优化 Jetpack Compose 的 UI 代码,减少重组开销、掉帧和卡顿。
+  android-migrate-xml-views-to-jetpack-compose: 把 Android XML View 迁移到 Jetpack Compose 的结构化流程,从规划、主题到清理 XML。
+  android-navigation-3: 安装并迁移到 Jetpack Navigation 3,实现深层链接、多返回栈、场景和条件导航。
+  android-testing-setup: 为 Android 应用制定测试策略,并搭建单元测试、UI 测试、截图测试和端到端测试所需的库与测试框架。
+  anthropics-academy-guide: 当问题涉及如何使用 Claude 或 Claude 产品时,从 Claude Academy 推荐合适的课程、教程和使用场景。
+  anthropics-account-research: 调研目标公司和联系人:公司概况、近期新闻、可能的优先事项和 ICP 匹配度,并与 CRM 记录交叉核对。
+  anthropics-algorithmic-art: 用 p5.js 创作生成艺术,结合带种子的随机性和交互式参数探索,例如流场和粒子系统。
+  anthropics-analyze: 回答数据问题,从快速查询指标到面向相关方的完整分析,涵盖趋势、下滑和分群对比。
+  anthropics-brand-guidelines: 为需要匹配 Anthropic 外观风格的产物应用其官方品牌色和字体。
+  anthropics-brand-review: 对照品牌语气、风格指南和信息支柱审查内容,按严重程度标出偏差,并给出修改前后的对比。
+  anthropics-build-dashboard: 根据查询结果构建自包含的交互式 HTML 仪表盘,包含 KPI 卡片、图表、筛选器和表格。
+  anthropics-call-prep: 生成通话前简报:参会者、客户历史、此前沟通背景、在谈商机状态,以及建议的探索性问题。
+  anthropics-campaign-plan: 生成完整的营销活动简报,包含目标、受众、信息、渠道策略、内容日历和成功指标。
+  anthropics-canvas-design: 依据设计理念创作原创视觉艺术和海报,输出 .png 和 .pdf 文件。
+  anthropics-cash-flow-snapshot: 根据会计总账、支付平台或 CSV 生成未来 30/60/90 天的现金流预测,附置信区间和风险标记。
+  anthropics-claude-api: Claude API 和 Anthropic SDK 参考:模型 ID、定价、参数、流式输出、工具调用、MCP、智能体、缓存和模型迁移。
+  anthropics-clinical-trial-protocol-skill: 为医疗器械或药物生成临床试验方案,并调研同类试验以辅助试验设计。
+  anthropics-compliance-check: 对拟采取的行动或功能做合规检查,找出适用的法规、所需审批和风险领域。
+  anthropics-comps-analysis: 以电子表格形式构建可比公司分析,包含经营指标、估值倍数和统计基准。
+  anthropics-create-cowork-plugin: 指导在 Cowork 会话中从零创建新插件,并交付完成的 .plugin 文件。
+  anthropics-dcf-model: 根据 SEC 文件和分析师报告构建 DCF 股权估值模型,包含现金流预测、WACC 和敏感性分析。
+  anthropics-discernment-nudge: 在给出实质性回答或草稿后,提醒用户在依赖之前批判性地核对建议、计划、估算和事实性说法。
+  anthropics-doc-coauthoring: 引导结构化的协作写作流程,适用于文档、提案和技术规格:收集背景,迭代完善,最后验证成果。
+  anthropics-docx: 创建、读取和编辑 Word 文档(.docx)及模板(.dotx),包括格式、目录和修订追踪。
+  anthropics-earnings-analysis: 针对季度业绩撰写股票研究的财报更新报告,包含超预期/不及预期分析、关键指标、更新后的预测和修订后的投资逻辑。
+  anthropics-explore-data: 对新表或新文件做数据画像:结构、空值率、分布、重复项和可疑值,并建议分析方向。
+  anthropics-fhir-developer-skill: 构建 FHIR REST 端点的指南,例如 Patient、Observation、Encounter、Condition 和 MedicationRequest。
+  anthropics-frontend-design: 在构建或重塑 UI 时,打造有辨识度、有意图的视觉设计:审美方向、字体排印,避免套用模板化默认样式。
+  anthropics-icd10-cm-skill: 像专业编码员制作理赔单那样,从临床记录中提取可计费的 ICD-10-CM 诊断编码。
+  anthropics-internal-comms: 帮助撰写内部沟通材料,如状态报告、领导层更新、内部通讯、FAQ 和事件报告,采用常见的公司格式。
+  anthropics-launch-your-agent: 帮助创始人在 Claude Managed Agents 上构建、发布、评估并迭代智能体,包括定时部署。
+  anthropics-legal-risk-assessment: 用「严重程度 × 可能性」框架对法律风险分级,并给出向高级律师或外部律师升级的标准。
+  anthropics-mcp-builder: 构建高质量 MCP 服务器的指南,通过设计良好的工具让 LLM 使用外部服务,支持 Python(FastMCP)或 TypeScript。
+  anthropics-memory-management: 两层记忆系统:CLAUDE.md 作为工作记忆,记忆目录作为知识库,并能解读简称和内部用语。
+  anthropics-pdf: 读取、提取、合并、拆分、旋转、加水印、填写、加密和创建 PDF 文件,包括对扫描件做 OCR。
+  anthropics-pptx: 创建、读取、编辑 PowerPoint 演示文稿(.pptx 和 .potx)并提取文本,包括幻灯片和融资演示文稿。
+  anthropics-prior-auth-review-skill: 自动化支付方对事前授权申请的审核,评估医疗必要性并生成决定。
+  anthropics-proposal-builder: 把调研笔记、会议记录或 RFP 转化为基于你自有模板、带品牌样式并含报价的提案、估算或工作说明书。
+  anthropics-reconciliation: 对账:把总账余额与明细账、银行对账单或第三方数据比对,并对调节项分类。
+  anthropics-review-contract: 对照谈判手册审阅合同,标出偏离项,生成修订标记,并给出对业务的影响分析。
+  anthropics-scientific-problem-selection: 帮助科研人员选择研究问题、推介想法、评估项目风险,并在战略决策上走出僵局。
+  anthropics-skill-creator: 创建、改进和评估技能:运行评测、对性能做基准测试,并优化技能描述以提升触发效果。
+  anthropics-slack-gif-creator: 提供约束条件、验证工具和动画思路,用于制作针对 Slack 优化的动图 GIF。
+  anthropics-sql-queries: 在各类数据仓库方言(Snowflake、BigQuery、PostgreSQL)中编写正确且高性能的 SQL,包括 CTE 和窗口函数,并在方言之间转换。
+  anthropics-statistical-analysis: 应用描述统计、趋势分析、异常值检测和假设检验,并帮助解读结果。
+  anthropics-task-management: 基于共享 TASKS.md 文件的简易任务管理,用于添加、完成和跟踪待办事项。
+  anthropics-theme-factory: 用 10 套配色和字体预设主题之一为幻灯片、文档和 HTML 页面设置样式,或即时生成新主题。
+  anthropics-thesis-tracker: 维护持仓和关注列表标的的投资逻辑,持续跟踪数据点、催化剂和里程碑。
+  anthropics-triage-nda: 把收到的 NDA 分为绿、黄、红三级,筛查禁止招揽、竞业限制和缺失的例外条款。
+  anthropics-validate-data: 在分享前对分析做质量检查:方法、计算准确性、汇总逻辑,以及结论是否有数据支撑。
+  anthropics-variance-analysis: 把财务差异分解为驱动因素,附文字解读和瀑布图分析,适用于预算与实际对比及环比变化。
+  anthropics-web-artifacts-builder: 用 React、Tailwind CSS 和 shadcn/ui 构建复杂的多组件 HTML 产物,适用于需要状态、路由或共享组件的场景。
+  anthropics-webapp-testing: 用 Playwright 测试本地 Web 应用:验证前端行为,调试 UI,截图并读取浏览器日志。
+  anthropics-xlsx: 创建、读取、编辑和清洗表格文件(.xlsx、.csv、.tsv),包括公式、格式和图表。
+  avatarsd-kicad-schematic: 以编程方式生成和修改 KiCad 原理图与 PCB,带几何验证、无界面 ERC 和渲染后的目视检查。
+  avdlee-swift-concurrency: 诊断 Swift Concurrency 问题,把回调重构为 async/await,并指导迁移到 Swift 6(actor、Sendable、数据竞争)。
+  avdlee-swiftui-expert-skill: 帮助编写、评审和重构 iOS 与 macOS 的 SwiftUI:状态与 @Observable 数据流、布局、性能和 Liquid Glass。
+  awslabs-aws-lambda: 使用 AWS Lambda 及事件源设计、构建、部署、测试和调试无服务器应用。
+  awslabs-deploy: 分析代码库并部署到最合适的 AWS 服务,附架构建议和成本估算。
+  awslabs-dsql: 使用 Aurora DSQL 开发:表结构、查询、迁移、查询计划诊断,以及从 PostgreSQL 到 DSQL 的表结构转换。
+  ayghri-i-have-adhd: 为有 ADHD 的读者调整输出:先给出下一步行动,步骤编号,重申当前状态,抑制跑题,并给出时间估计。
+  blader-humanizer: 改写带有 AI 腔的文字,让它读起来像真人写的,同时不改变原意。
+  browserbase-browser: 通过 CLI 用自然语言自动化网页浏览,支持 Browserbase 远程会话、验证码破解和代理。
+  cloudflare-nextjs-on-cloudflare: 用 vinext 在 Cloudflare Workers 上构建、迁移和部署 Next.js 应用,并帮助在 vinext 与 OpenNext 之间做选择。
+  cloudflare-web-perf: 审计并优化网站的加载和交互性能、Core Web Vitals 和 Lighthouse 分数。
+  cloudflare-workers-best-practices: Cloudflare 官方的最佳实践,用于编写、评审和配置生产环境的 Workers。
+  cloudflare-wrangler: 运行 Wrangler CLI 命令并排查问题,涵盖本地开发、预览、部署和资源管理。
+  coreyhaines31-ai-seo: 让内容被 ChatGPT、Perplexity 和 AI Overviews 等 AI 回答引用和推荐:AEO、GEO 与 AI 可见度。
+  coreyhaines31-cold-email: 撰写并运行 B2B 冷启动外联:邮件、跟进、发信域名、送达率、LinkedIn 和触达节奏。
+  coreyhaines31-copy-editing: 编辑、精简和校对现有文案,不从头重写,并去除 AI 痕迹。
+  coreyhaines31-copywriting: 为首页、落地页和定价页撰写与改写文案,并建议主打哪个标题或信息。
+  coreyhaines31-launch: 规划产品或功能发布:Product Hunt、测试版与抢先体验、候补名单、上市策略、发布清单和更新日志。
+  coreyhaines31-pricing: 帮助制定定价与套餐:档位、价值指标、按席位与按用量计费、免费增值与试用、付费意愿和定价页。
+  coreyhaines31-seo-audit: 审计和诊断 SEO:技术问题、收录、页面优化与标题、Core Web Vitals,以及流量下滑或页面排不上去的原因。
+  dbt-labs-using-dbt-for-analytics-engineering: 用 ref() 和 source() 构建和修改 dbt 模型,编写测试,并用 dbt show 验证结果。
+  dimillian-swiftui-performance-audit: 从代码和架构层面审计 SwiftUI 的运行时性能:渲染缓慢、滚动卡顿、多余的视图更新。
+  dreambigou-eli5: 按所选受众的水平讲解任何主题、代码或报错,从五岁小孩到管理者都行。
+  duckdb-query: 对已挂载的 DuckDB 数据库或直接对数据文件运行 SQL 或自然语言问题,使用 DuckDB Friendly SQL。
+  duckdb-read-file: 读取并预览任意数据文件(CSV、JSON、Parquet、Excel、SQLite、远程 S3 或 HTTPS),并对数据集做画像。
+  el4cteo-godot-architecture: 组织可扩展的 Godot 4.7 项目:场景组合、自动加载、事件总线、自定义 Resource、状态机和存档/读档。
+  el4cteo-godot-core: Godot 4.7 任务(GDScript 或 C#)的入口:精确查询 API、无界面运行、安全编辑场景,并路由到专门的技能。
+  elevenlabs-dubbing: 用 ElevenLabs 把音频和视频配音成其他语言,同时保留原说话人的声音。
+  elevenlabs-music: 用 ElevenLabs Music API 生成器乐曲、带歌词的歌曲和广告短曲。
+  elevenlabs-sound-effects: 用 ElevenLabs 根据文字描述生成音效、环境音和 UI 音效。
+  elevenlabs-speech-to-text: 用 ElevenLabs Scribe v3 把音频和视频转写为文字,包括字幕和会议记录。
+  elevenlabs-text-to-speech: ElevenLabs 官方技能,用于文字转语音:支持 90 多种语言的配音和语音应用。
+  esphome-component-codegen: ESPHome 官方的组件 Python 端指南:__init__.py、平台文件、to_code、hub 子实体、引脚以及 uart/i2c/spi 辅助工具。
+  esphome-embedded-memory: ESPHome 官方指南:如何选择 C++ 容器和存储方式,以避免微控制器上的堆碎片(std::array、StaticVector、FixedVector、RAMAllocator)。
+  expo-eas-update: 配置 EAS Update 以进行 JavaScript 和资源的空中更新:分支、渠道、运行时版本,以及调试旧版本构建。
+  expo-expo-router: Expo Router 官方指南:基于文件的路由、动态路由、原生堆栈与标签页、模态框、表单面板和标题栏。
+  expo-expo-upgrade: 升级 Expo SDK 版本并修复随之而来的依赖问题的指南。
+  figma-figma-code-connect: 创建并维护 Figma Code Connect 文件,把 Figma 组件映射到代码片段。
+  figma-figma-design-to-code: Figma 官方技能,利用 Figma MCP 的设计上下文把 Figma 设计实现为代码。
+  figma-figma-generate-design: Figma 官方技能,根据代码或描述在 Figma 中构建应用页面和多段落布局。
+  figma-figma-generate-library: Figma 官方技能,根据代码库在 Figma 中构建或更新设计系统:变量、组件和主题。
+  figma-figma-use: 通过 use_figma MCP 工具写入 Figma 的官方前置技能,涵盖 Plugin API 规则和常见陷阱。
+  firebase-firebase-firestore: 搭建并查询 Cloud Firestore:数据建模、安全规则、索引,以及 Web、移动和管理端 SDK 集成。
+  firebase-firebase-security-rules-auditor: 审计 Firestore 和 Cloud Storage 的安全规则,查找权限提升、角色绕过和所有权校验缺口。
+  flutter-flutter-add-widget-test: 用 WidgetTester 编写组件级 Widget 测试,验证渲染、点击、滚动和文本输入。
+  flutter-flutter-apply-architecture-best-practices: 按推荐的分层方式(UI、逻辑、数据)组织 Flutter 应用,适用于新项目或可扩展的重构。
+  getsentry-commit: 每当提交或起草提交信息时,创建 Sentry 风格、带 issue 引用的约定式提交。
+  getsentry-find-bugs: 在本地分支改动中查找 bug、安全漏洞和代码质量问题。
+  getsentry-iterate-pr: 反复迭代 PR,直到需要处理的 CI 通过,并解决高、中优先级的评审意见。
+  getsentry-security-review: 系统化的安全代码审查,覆盖注入、XSS、认证、授权和加密问题,并给出置信度评级。
+  getsentry-skill-scanner: 在安装之前扫描智能体技能,查找提示词注入、恶意脚本、过度权限和密钥泄露。
+  getsentry-skill-writer: 按 Agent Skills 规范创建、整合和改进智能体技能,附来源记录和验证。
+  googleworkspace-gws-calendar: Google Workspace CLI 官方技能,用于管理 Google 日历及日程。
+  googleworkspace-gws-drive: Google Workspace CLI 官方技能,用于管理云端硬盘的文件、文件夹和共享云端硬盘。
+  googleworkspace-gws-gmail: Google Workspace CLI 官方技能,用于发送、阅读和管理 Gmail。
+  googleworkspace-gws-sheets: Google Workspace CLI 官方技能,用于读写 Google 表格。
+  hashicorp-refactor-module: 按 HashiCorp 的模块设计原则,把单体 Terraform 配置拆成可复用模块。
+  hashicorp-terraform-style-guide: 按 HashiCorp 官方的风格约定和最佳实践生成 Terraform HCL。
+  hashicorp-terraform-test: 编写和运行 Terraform 测试的指南:.tftest.hcl 文件、run 块、断言和 provider 模拟。
+  haxqer-godot: 构建和修复 Godot 4 游戏:无界面检查和编辑场景、资源与着色器,对 GDScript 做 lint,运行冒烟测试并导出。
+  hdl-tools-fpga-emulation: FPGA 原型验证:ASIC RTL 适配、多 FPGA 划分、综合与时序收敛、硬件上板调试,以及在原型上验证软件。
+  hdl-tools-functional-verification: 基于 UVM 的功能验证:测试平台架构、测试规划、约束随机激励、覆盖率收敛和回归签核。
+  hdl-tools-logic-synthesis: 从 RTL 到门级网表的逻辑综合:SDC 约束、面向时序/面积/功耗的编译策略、网表质量检查和 LEC。
+  hdl-tools-rtl-design: SystemVerilog RTL 设计:模块规划、编码规范、lint、CDC/RDC 分析,以及面向 ASIC 或 FPGA 的可综合性检查。
+  heygen-com-heygen-translate: 通过 HeyGen 的声音克隆和口型同步,把现有视频翻译并配音成其他语言。
+  heygen-com-heygen-video: HeyGen 官方技能,通过 v3 Video Agent 流水线生成由虚拟形象出镜的视频,负责提示词以及形象和声音的选择。
+  huggingface-huggingface-papers: 以 Markdown 形式读取 Hugging Face 论文页和 arXiv 论文,获取元数据、关联的模型、数据集和仓库,并总结研究内容。
+  imbad0202-deep-research: 面向学术工作的多智能体研究流水线:问题构建、研究方法、文献检索、事实核查和系统综述。
+  jakeschincariol-trader-alerts: 当价格、止损或开盘钟声触发时提醒你,并用免费的延迟行情把交易计划转成止损、目标和收盘前平仓提醒。
+  jakeschincariol-trader-analyst: 直接从 SEC EDGAR 读取财报数据,总结营收、利润率、净利润和 EPS 相比去年同期的变化。
+  jakeschincariol-trader-broker: 把已批准的订单发送给你的券商,默认模拟交易,没有你明确同意绝不下单。以清晰的订单票据展示每笔订单,并涵盖 Alpaca MCP 的设置。
+  jakeschincariol-trader-budget: 根据你的预算和单笔最大亏损确定每个仓位的大小,并生成一张包含入场、止损和止盈的括号订单。不会实际下单。
+  jakeschincariol-trader-entry: 逐根 K 线盯盘,在第一根收于开盘区间高点之上的完整 K 线上给出入场信号,使用免费的 Yahoo K 线。从不下单。
+  jakeschincariol-trader-exit: 在入场前设定止损和目标,默认取开盘区间中点和 2R 目标,并拒绝无效或过紧的止损。
+  jakeschincariol-trader-news: 通过 Yahoo Finance 头条和 SEC 8-K 文件追踪你关注的每只股票的突发新闻,只展示并标记自上次检查以来的新内容。
+  jakeschincariol-trader-pelosi: 监控向众议院书记员提交的 STOCK Act 交易披露,每有新申报只提醒一次,把每份 PDF 转为整洁的表格,并标出你持有股票的交易。
+  jakeschincariol-trader-risk: 对照你的限额(最大亏损、风险回报比、单日亏损、交易笔数、入场时段)检查每笔交易,并在到达券商之前输出 PASS 或 BLOCK。
+  jakeschincariol-trader-scanner: 用免费的 Yahoo 数据扫描美股的 20 日突破、牛旗、超卖反弹和开盘区间突破等形态,并生成关注列表。
+  jakeschincariol-trader-timemachine: 用该股票自身的 5 分钟 K 线和该形态过往每一次出现的情况,把交易计划回放一万次,给出触及目标、触及止损或两者都没有的概率。
+  jeffallan-atlassian-mcp: 通过 MCP 集成 Jira 和 Confluence:JQL 查询、工单更新、CQL 页面搜索、迭代和待办列表。
+  jeffallan-devops-engineer: 创建 Dockerfile、CI/CD 流水线、Kubernetes 清单和 Terraform/Pulumi 模板,以及 GitOps 和运维手册。
+  jeffallan-embedded-systems: 开发微控制器固件:STM32、FreeRTOS、裸机、外设、中断、DMA 和功耗优化。
+  jeffallan-game-developer: 为 Unity/Unreal 构建游戏系统:ECS、物理、多人联网、着色器和帧率优化。
+  jeffallan-kubernetes-specialist: 创建 Kubernetes 清单,配置 Pod 安全和网络隔离,调试 Pod 崩溃,并合理调整工作负载的资源规格。
+  jeffallan-mcp-developer: 用 TypeScript 或 Python SDK 构建、调试和扩展 MCP 服务器与客户端,涵盖工具处理器、传输方式和 schema 校验。
+  jeffallan-nextjs-developer: 构建 Next.js 15+ 应用:App Router、服务端组件与 Actions、路由处理器、中间件、流式 SSR 和元数据。
+  jeffallan-pandas-pro: 处理 pandas DataFrame:清洗、合并、透视、groupby 聚合、时间序列重采样和缺失值处理。
+  jeffallan-playwright-expert: 编写 Playwright 端到端测试、页面对象和 fixture,修复不稳定的测试,并添加 CI 集成和视觉回归。
+  jeffallan-postgres-pro: 优化 PostgreSQL:EXPLAIN 分析、JSONB、扩展、复制、VACUUM 调优和监控。
+  jeffallan-prompt-engineer: 编写、重构和评估 LLM 提示词:模板、结构化输出、评分标准和测试集。
+  jeffallan-react-expert: 构建 React 18+ 应用:组件、自定义 Hook、状态管理、Server Components、Suspense,以及迁移类组件。
+  jeffallan-secure-code-guardian: 安全地实现认证与授权,并防范 OWASP Top 10:哈希、参数化 SQL、CORS 和 CSP。
+  jeffallan-sql-pro: 优化慢 SQL 查询,编写复杂的连接和窗口函数,并设计或迁移数据库表结构。
+  jeffallan-test-master: 生成测试、Mock 策略和测试计划,涵盖单元、集成、端到端、性能和安全测试。
+  jeffallan-vue-expert: 用 Composition API、Pinia store、组合式函数、PWA 功能和优化后的 Vite 构建来开发 Vue 3 组件。
+  jeffli1993-seo-audit: 对单个页面做快速、轻量的 SEO 审计,适合新手,给出清晰的发现和修复建议。
+  jezweb-ai-image-generator: 用 Gemini 或 GPT 图像 API 生成 AI 图片,涵盖模型选择、提示词框架和多轮编辑。
+  jezweb-image-processing: 用 Pillow 缩放、裁剪、转换和优化网页图片,并生成缩略图和 OG 卡片。
+  jimliu-baoyu-diagram: 创建专业的技术图和概念图,通过 CSS 自定义属性提供可配置的深色和浅色主题。
+  jimliu-baoyu-image-gen: 对接多家服务商(OpenAI、Google、DashScope、Replicate 等)的 AI 图像生成,支持参考图、宽高比和批量模式。
+  jimliu-baoyu-infographic: 根据内容,用 21 种版式和 22 种视觉风格生成可直接发布的信息图。
+  jimliu-baoyu-markdown-to-html: 把 Markdown 转成带样式的 HTML,支持主题、代码高亮、数学公式、Mermaid、PlantUML 和脚注。
+  jimliu-baoyu-slide-deck: 根据内容生成幻灯片:先按风格要求做出大纲,再把每页幻灯片生成为图片。
+  jimliu-baoyu-translate: 翻译文章、文件和 URL,提供快速、常规和精修三种模式,并支持自定义术语表。
+  jimliu-baoyu-youtube-transcript: 通过 URL 下载 YouTube 字幕、转录文本和封面图,支持语言选择、翻译和章节。
+  jl-codes-pio-manager: 通过一个 CLI 运行 PlatformIO 的构建、上传、库管理、测试和串口日志,并修复 PORT_BUSY 和 ESP32 端口漂移错误。
+  jl-codes-platformio-debug: 诊断 PlatformIO 的构建、上传和配置故障:编译错误、缺失的库、platformio.ini 问题、内存溢出和崩溃回溯。
+  k-dense-ai-hypothesis-generation: 把观察结果转化为可检验的假设、竞争性解释、有区分力的预测和可用于预注册的分析计划。
+  k-dense-ai-literature-review: 在 PubMed、arXiv、bioRxiv 和 Semantic Scholar 上开展系统综述、范围综述和叙述性综述,并记录检索覆盖情况。
+  k-dense-ai-paper-lookup: 通过 18 个学术 API(PubMed、arXiv、OpenAlex、Crossref、Unpaywall 等)检索论文、引用和开放获取全文。
+  k-dense-ai-peer-review: 撰写建设性、以证据为界的同行评审草稿,包含论点与证据、统计、可复现性和引用检查。
+  k-dense-ai-scientific-writing: 起草、修订和审核科学论文稿件,涵盖证据溯源、报告规范覆盖度和一致性检查。
+  k-dense-ai-statistical-analysis: 指导研究数据的统计分析:检验方法选择、假设检查、效应量、功效分析和 APA 格式报告。
+  kepano-obsidian-cli: 使用 Obsidian CLI 读取、创建、搜索和管理笔记、任务与属性,并开发插件和主题。
+  kepano-obsidian-markdown: 创建和编辑 Obsidian Flavored Markdown,支持维基链接、嵌入、标注块和属性。
+  kukucaicndy-esp32-dev-idf: ESP32 的 ESP-IDF 开发流程:环境搭建、创建项目、编译、烧录、监视和 JTAG 调试,支持 Windows、Linux 和 macOS。
+  kulaxyz-self-learning: 把当前会话中来之不易的工作流沉淀为可复用的技能,让后续会话一开始就已掌握。
+  lackeyjb-playwright-skill: 用 Playwright 做浏览器自动化:自动检测开发服务器,编写测试脚本,截图,并检查响应式布局和登录流程。
+  langchain-ai-langchain-build-agent: LangChain 官方指南,使用 Deep Agents、LangGraph 和 LangChain 构建 LLM 应用和智能体。
+  leokemp223-build-idf: 通过自带脚本配置并用 idf.py build 构建 ESP-IDF 固件项目,并定位生成的固件产物。
+  leokemp223-debug-gdb-openocd: 通过自带脚本经由 OpenOCD 启动或附加 GDB 会话,用于固件下载、在线调试和崩溃现场检查。
+  lilithsemi-fpga-bringup: 把比特流加载到实体 FPGA 上,并通过 JTAG 或 GPIO 驱动和观察,包括树莓派上的位操作 JTAG 以及难以察觉的静默配置失败。
+  lilithsemi-fpga-synthesis-fit: 用 yosys 和 nextpnr 为 ECP5 等 FPGA 综合 RTL:解决面积和布线拥塞,测量 Fmax,并实例化块 RAM。
+  luyanfcp-kicad-drc-triage: 讲解如何阅读 KiCad DRC 结果(间距、courtyard、未连接项、线宽),以及修复每类违规的改板方法。
+  luyanfcp-kicad-mcu-check: 检查 KiCad 设计中的微控制器接线(strapping 引脚、保留的 flash 引脚、仅输入 GPIO、去耦),并在 ATtiny 和经典 ESP32 上仿真固件。
+  makenotion-notion-cli: 使用官方 Notion CLI(ntn)调用 Notion API、创建页面、查询数据库、上传文件和部署 worker。
+  makenotion-notion-knowledge-capture: 把对话和笔记整理成 Notion 的维基页面、操作指南、FAQ 和决策记录。
+  makenotion-notion-meeting-prep: 结合 Notion 上下文和调研,准备会议议程、预读材料和决策简报。
+  mattpocock-diagnosing-bugs: 针对疑难 bug 和性能退化的诊断循环,适用于出错、抛异常、失败或变慢的情形。
+  mattpocock-tdd: 测试驱动开发:用红-绿-重构和集成测试,先写测试再开发功能或修复 bug。
+  microsoft-aks-troubleshooting: 对线上 Azure Kubernetes Service 事故做只读、以证据为先的调试:CrashLoopBackOff、节点 NotReady、DNS 和入口故障。
+  microsoft-playwright-cli: Playwright CLI 官方技能,用于自动化浏览器交互、测试网页和处理 Playwright 测试。
+  milind220-ki-stack-orient: KiCad 的第一站:定位项目文件,检查 kicad-cli 和 Python IPC,并选择处理设计的合适方式。
+  milind220-ki-stack-pcb: 板级 KiCad 工作流:检查封装、走线和铜区,渲染 PCB,运行 DRC,并导出生产文件。
+  muratcankoylan-context-compression: 用保留决策、文件、风险和后续步骤的结构化摘要与交接,压缩过长的智能体会话。
+  muratcankoylan-context-fundamentals: 讲解上下文工程的基础:上下文窗口的构成、注意力机制,以及为什么上下文质量比数量更重要。
+  muratcankoylan-memory-systems: 为智能体设计持久记忆:跨会话保留、实体追踪、图或向量检索和记忆整合。
+  muratcankoylan-multi-agent-patterns: 指导多智能体系统设计:上下文隔离、监督者或蜂群式协调、交接,以及何时值得使用多个智能体。
+  muratcankoylan-tool-design: 设计智能体工具:便于路由的描述、schema、响应格式、错误信息和 MCP 服务器设计。
+  neondatabase-neon-postgres: Neon Postgres 指南:连接、连接池、迁移、分支工作流、自动扩缩容和只读副本。
+  nextlevelbuilder-design-system: 令牌架构与组件规范:三层设计令牌、CSS 变量,以及间距和字体比例。
+  nextlevelbuilder-ui-ux-pro-max: 面向 Web、移动和桌面的 UI/UX 设计智能:组件、无障碍、布局、字体、色彩和各技术栈的具体建议。
+  nice-wolf-studio-unity-foundations: Unity 6 核心概念:GameObject、Component、Scene、Prefab、ScriptableObject 和项目约定。
+  nice-wolf-studio-unity-game-architecture: Unity 架构的决策模式:Service Locator、Singleton 与 DI 的取舍,事件总线与 ScriptableObject 通道的取舍,以及组合。
+  obra-brainstorming: 在任何创造性工作之前(如新功能、组件或行为变更,无论是否与软件有关),先梳理意图和设计。
+  obra-diagnosing-superpowers: 诊断出了问题的 Superpowers 会话,例如重复劳动、忽略计划或技能没有触发,并帮助准备 bug 报告。
+  obra-dispatching-parallel-agents: 把两个或更多互不共享状态的独立任务拆分给并行的智能体。
+  obra-executing-plans: 在不使用子智能体时,于当前会话中直接执行实施计划。
+  obra-finishing-a-development-branch: 实现完成且测试通过后,决定如何整合成果:合并、提交拉取请求或清理。
+  obra-receiving-code-review: 以严谨的技术态度处理代码评审反馈:先验证建议再实施,而不是盲目附和。
+  obra-requesting-code-review: 在完成任务或重要功能后、合并之前请求代码评审,确认成果满足需求。
+  obra-subagent-driven-development: 在当前会话中执行含独立任务的实施计划,把每个任务委派给一个子智能体。
+  obra-systematic-debugging: 在提出修复方案之前,对任何 bug、测试失败或异常行为应用系统化的排查流程。
+  obra-test-driven-development: 通过先写测试再写实现代码,对任何功能或 bug 修复应用测试驱动开发。
+  obra-using-git-worktrees: 为功能开发确保一个隔离的工作区,优先使用原生工具,否则退而使用 git worktree。
+  obra-using-superpowers: 在对话开始时确立如何查找和使用技能,要求在任何回复之前先调用技能。
+  obra-verification-before-completion: 在宣称工作已完成、已修复或测试通过之前,要求先运行验证命令并确认输出。
+  obra-writing-plans: 在动手写代码之前,把多步骤任务的规格或需求转化为实施计划。
+  obra-writing-skills: 指导创建和编辑技能,并在部署前验证其可用。
+  obsidianmd-json-canvas: 创建和编辑带节点、连线和分组的 JSON Canvas(.canvas)文件,用于思维导图和流程图。
+  obsidianmd-obsidian-bases: 创建和编辑 Obsidian Bases(.base 文件),包含视图、筛选器、公式和汇总。
+  obsidianmd-obsidian-cli: 通过 Obsidian CLI 读取、创建、搜索和管理 Obsidian 库中的笔记和任务,并支持插件开发。
+  obsidianmd-obsidian-markdown: 创建和编辑 Obsidian Flavored Markdown:维基链接、嵌入、标注块和属性。
+  openai-imagegen: 生成或编辑位图,如照片、插画、纹理、精灵图和透明抠图。
+  openai-screenshot: 在没有专用截图工具可用时,截取桌面或应用窗口,支持全屏或按像素区域。
+  openai-speech: OpenAI 技能,通过 OpenAI Audio API 做文字转语音的旁白、配音和批量语音生成。
+  openai-transcribe: 把音频和视频转写为文字,可选说话人分离和已知说话人提示。
+  orchestra-research-ml-paper-writing: 撰写面向 NeurIPS、ICML、ICLR、ACL 和 AAAI 的可投稿 ML/AI 论文,包含论证结构和引用核实。
+  othmanadi-planning-with-files: 为多步骤智能体工作提供基于文件的持久规划,把 task_plan.md、findings.md 和 progress.md 保存在磁盘上,中断后可恢复。
+  phuryn-ab-test-analysis: 分析 A/B 测试结果,包含显著性、样本量检查和置信区间,最后给出上线、延长或停止的建议。
+  phuryn-cohort-analysis: 对参与度数据做同期群分析:留存曲线、功能采用趋势和流失模式。
+  posit-dev-ggsql: 编写 ggsql 查询(面向 SQL 的图形语法)来创建和修改可视化。
+  prisma-prisma-orm-setup: 搭建 Prisma ORM 并连接数据库,排查 Prisma 6、7 或 8 应用中缺失或损坏的 DATABASE_URL。
+  remotion-dev-remotion-best-practices: Remotion 官方技能的路由技能:用 React 以编程方式制作视频,并指向字幕、渲染和 Studio 等主题。
+  remotion-dev-remotion-captions: 转写语音,并在 Remotion 视频中显示字幕并添加动画。
+  remotion-dev-remotion-create: 从零创建新的 Remotion 视频项目。
+  rnjn-excalidraw: 以 .excalidraw 文件创建和编辑 Excalidraw 图表,包括流程图、架构图和线框图。
+  robonuggets-excalidraw: 通过 MCP 在实时 Excalidraw 画布上绘制架构图和流程图,采用截图后迭代的工作流。
+  sanjay3290-outline: 搜索、阅读和管理 Outline 维基(自托管或云端)中的文档,包括导出为 Markdown。
+  stripe-stripe-best-practices: 指导 Stripe 集成决策:Checkout Sessions 与 PaymentIntents、Connect 设置、计费与订阅,以及测试环境。
+  supabase-supabase: 处理任何 Supabase 任务的官方技能:Database、Auth、Edge Functions、Realtime、Storage,以及 supabase-js 和 @supabase/ssr 等客户端库。
+  supabase-supabase-postgres-best-practices: Supabase 维护的 Postgres 最佳实践,涵盖表结构设计、列类型、迁移和性能,适用于任何 Postgres。
+  tradermonty-backtest-expert: 交易策略系统化回测的指南:参数稳健性、滑点建模和偏差防范。
+  tradermonty-canslim-screener: 用威廉·欧奈尔的 CANSLIM 成长方法筛选美股,找出盈利强劲、价格动能强的标的。
+  tradermonty-crypto-regime-analyzer: 使用免费且无需密钥的 CoinGecko 和 Binance 资金费率数据,从六个维度为加密市场状态打 0 到 100 分,并给出仓位建议。
+  tradermonty-options-strategy-advisor: 期权策略分析与模拟:Black-Scholes 定价、希腊字母、策略盈亏模拟,以及备兑看涨、看跌和价差的风险指引。
+  tradermonty-position-sizer: 为股票多头交易计算基于风险的仓位大小,包括止损距离、凯利公式和基于 ATR 的仓位。
+  tradermonty-technical-analyst: 根据图表图片分析股票、指数、加密货币或外汇的周线图:趋势、支撑与阻力,以及情景规划。
+  tradermonty-trader-memory-core: 跟踪投资逻辑从筛选想法到平仓的全过程,包含状态流转、仓位、复盘日期和盈亏复盘。
+  tradermonty-vcp-screener: 在标普 500 或全部美股中筛选米勒维尼的波动收缩形态(VCP),附更宽松的候选层和重点关注名单。
+  trailofbits-audit-context-building: 在查找 bug 之前深入理解陌生代码:每个函数的前提、保证和依赖。
+  trailofbits-codeql: 用 CodeQL 通过过程间数据流和污点追踪扫描代码库,发现漏洞。
+  trailofbits-differential-review: 以安全为重点审查代码变更,包含影响范围分析、git blame 上下文和测试覆盖检查。
+  trailofbits-gh-cli: 对于 GitHub URL、API 访问、PR 和 issue,强制使用已认证的 gh CLI,而不是未认证的 curl 或 fetch。
+  trailofbits-mutation-testing: 配置变异测试,分析存活的变异体,并找出由测试缺口暴露的 bug。
+  trailofbits-property-based-testing: 用 Hypothesis、fast-check、proptest 等编写和调试基于属性的测试,覆盖整个输入域。
+  trailofbits-semgrep-rule-creator: 创建自定义 Semgrep 规则,检测安全漏洞和 bug 模式。
+  trailofbits-sharp-edges: 找出容易出错的 API、危险的配置和诱使人犯安全错误的陷阱式设计。
+  trailofbits-supply-chain-risk-auditor: 审计依赖的供应链风险:安全公告、被弃用的上游、发布者集中度和安装时脚本。
+  twostraws-swiftui-pro: 在编写或评审 SwiftUI 项目时,审查 SwiftUI 代码是否采用现代 API,以及可维护性和性能。
+  vercel-labs-deploy-to-vercel: 当你要求上线时,把应用和网站部署到 Vercel,包括预览部署。
+  vercel-labs-find-skills: 当你询问如何做某事、而某个可安装的技能可能覆盖它时,帮助发现并安装智能体技能。
+  vercel-labs-vercel-composition-patterns: 可扩展的 React 组合模式:用复合组件、render props 和 context provider 取代泛滥的布尔 props。
+  vercel-labs-vercel-react-best-practices: Vercel 工程团队的 React 和 Next.js 性能指南,用于编写、评审和重构组件、数据获取和打包。
+  vercel-labs-vercel-react-native-skills: 构建高性能移动应用的 React Native 和 Expo 最佳实践:列表性能、动画和原生模块。
+  vercel-labs-web-design-guidelines: 审查 UI 代码是否符合 Vercel 的 Web Interface Guidelines:无障碍、用户体验和最佳实践。
+  vercel-labs-writing-guidelines: 对照 Vercel 的 Writing Guidelines 审查文档和文章的语气、口吻和风格。
+  wedsamuel1230-arduino-cli-skill: Arduino CLI 命令:发现开发板、安装库、编译、上传和串口故障排查。
+  wedsamuel1230-micropython-development: 用 mpremote 和 REPL 开发与调试 MicroPython 固件:启动失败、堆内存限制和设备文件传输。
+  wedsamuel1230-stm32-development: 构建和诊断 STM32Cube HAL/LL 项目:时钟、启动文件和链接脚本、生成的代码和 SWD 设置。
+  wshobson-data-storytelling: 用可视化、背景和有说服力的结构把数据变成故事,适用于面向相关方的报告和高管演示。
+  wshobson-prompt-engineering-patterns: 把思维链、少样本和结构化提示等高级提示模式应用到生产环境的提示词模板中。
+  wshobson-team-composition-patterns: 设计智能体团队的构成:启动多少个智能体,评审、功能和调试团队的区别,以及合适的子智能体类型。
+  zarazhangrui-codebase-to-course: 把任何代码库变成交互式的单页 HTML 课程,向非技术人员讲解代码是如何运作的。
+  awesome-claude-skills-composio: 精心整理的大型 Claude Skills、资源和工具列表。
+  awesome-claude-skills-travisvn: 精心整理的 Claude Skills 和工具列表,侧重 Claude Code 工作流。
+  awesome-claude-code: 精选的 Claude Code 资源:技能、智能体、状态栏、插件和工具。
+  claude-plugins-official: Anthropic 官方维护的 Claude Code 插件目录,其中许多插件自带技能。
+  anthropics-skills: Anthropic 的公开 Agent Skills 仓库,包含文档、设计和开发者技能。
+  superpowers: 智能体技能框架和软件开发方法论,涵盖 TDD、规划、调试和子智能体。
+  posit-dev-skills: Posit 团队提供的 R、Shiny、Quarto、tidyverse 和 Posit 工具技能。
+  dbt-labs-dbt-agent-skills: dbt Labs 官方技能,涵盖分析工程、迁移、语义层和故障排查。
+  duckdb-duckdb-skills: DuckDB 官方技能,用于查询数据库和文件、挂载数据库以及探索 S3 数据。
+  phuryn-pm-skills: 产品管理技能:分析、需求探索、执行和上市。
+  k-dense-ai-scientific-agent-skills: 大型科学技能集合:生物信息学、化学、统计、文献和写作。
+  orchestra-research-ai-research-skills: AI 研究工程技能:微调、训练、推理、评估、MLOps 和论文写作。
+  imbad0202-academic-research-skills: 学术研究流水线:深度调研、论文起草、同行评审和系统综述筛选。
+  huggingface-skills: Hugging Face 官方技能,涵盖数据集、Spaces、论文、训练和 CLI。
+  obsidianmd-obsidian-skills: Obsidian 官方技能,涵盖 Markdown、Bases、Canvas、CLI 和网页剪藏。
+  makenotion-claude-code-notion-plugin: Notion 官方插件,含维基、规划、会议准备和项目搭建相关技能。
+  googleworkspace-cli: 通过 gws CLI 使用 Gmail、云端硬盘、日历、文档和表格的技能与工作流配方。
+  browserbase-skills: Browserbase 提供的浏览器自动化、网页抓取和搜索技能。
+  muratcankoylan-agent-skills-for-context-engineering: 面向智能体开发者的上下文工程、记忆、多智能体和评估技能。
+  wshobson-agents: 大型插件市场,包含智能体、LLM、数据工程和 DevOps 技能。
+  jeffallan-claude-skills: 大量按角色划分的开发者技能,涵盖语言、框架、数据和 MCP。
+  getsentry-skills: Sentry 工程团队的技能,包括技能编写和安全扫描。
+  vercel-labs-skills: 用于安装智能体技能的 skills CLI,附带 find-skills 发现技能。
+  yusufkaraaslan-skill-seekers: 把文档网站、仓库和 PDF 转换为 Claude 技能的工具。
+  vercel-labs-agent-skills: Vercel 官方技能,涵盖 React、Next.js、React Native、部署和 Web 设计规范。
+  cloudflare-skills: Cloudflare 官方技能,涵盖 Workers、Durable Objects、Wrangler、Web 性能和 Agents SDK。
+  supabase-agent-skills: Supabase 官方技能,涵盖平台使用和 Postgres 最佳实践。
+  stripe-ai: Stripe 官方插件和技能,覆盖支付、计费、Connect 和 Stripe 应用,适用于各类编码智能体。
+  expo-skills: Expo 官方技能,涵盖 Expo Router、EAS 构建与更新、原生 UI、升级和模块。
+  flutter-skills: Flutter 和 Dart 官方技能,涵盖架构、测试、布局、路由、本地化和静态分析。
+  android-skills: Google 官方的 Android 技能,涵盖 Jetpack Compose、导航、性能、测试、安全和 Play。
+  dimillian-skills: Swift 和 SwiftUI 技能集合:性能审计、Liquid Glass、视图重构、并发和 macOS 打包。
+  hashicorp-agent-skills: HashiCorp 官方技能,涵盖 Terraform(风格、测试、模块、provider)和 Packer 镜像构建。
+  awslabs-agent-plugins: AWS Labs 官方插件和技能,用于部署到 AWS、无服务器、数据库、Amplify 和 SageMaker。
+  microsoft-skills: Microsoft 的大型技能集合,涵盖 Azure、AKS、成本管理、可观测性和 Azure SDK。
+  firebase-agent-skills: Firebase 官方技能,涵盖 Auth、Firestore、Hosting、App Hosting、Crashlytics 和安全规则。
+  trailofbits-skills: Trail of Bits 的安全研究与审计技能:静态分析、模糊测试、代码审查和供应链检查。
+  addyosmani-agent-skills: 工程流程技能:规格驱动开发、TDD、CI/CD、代码评审、性能和安全加固。
+  mattpocock-skills: 广受欢迎的工程技能集合,涵盖 TDD、bug 诊断、代码评审、规划和架构改进。
+  el4cteo-godot-skills: 面向 Godot 4.7 的 godot-* 技能集,涵盖 2D、3D、动画、音频、UI、架构和导出 CI。
+  nice-wolf-studio-unity-claude-skills: 20 个技能,涵盖 Unity 6.3 LTS 文档:2D、动画、音频、ECS/DOTS、编辑器工具和架构。
+  milind220-ki-stack: 面向编码智能体的深度 KiCad 技能:原理图、PCB 布局、封装、符号、DRC 和验证。
+  wedsamuel1230-embedded-engineering-skills: 面向固件和硬件工程师的技能:Arduino、STM32、Zephyr、Pico SDK、电源设计和板子上板调试。
+  day-trader-skill: 十一个串联的日内交易技能,从扫描器到券商,带风险检查,默认模拟交易。
+  claude-trading-skills: 大型交易与投资技能库:筛选器、市场分析、仓位计算、回测和交易日志。
+  anthropics-financial-services: Anthropic 的金融服务插件:财务分析、股票研究、投资银行、私募股权和基金行政。
+  knowledge-work-plugins: Anthropic 面向各角色的插件,涵盖财务、法务、营销、销售、效率、人力资源和小微企业。
+  marketingskills: 面向智能体的营销技能:转化优化、文案、SEO、数据分析、定价、发布和增长。
+  alirezarezvani-claude-skills: 数百个技能,涵盖工程、营销、财务、业务增长和效率。
+  anthropics-healthcare: Anthropic 的医疗插件:FHIR、ICD-10 编码、事前授权和临床试验方案。
+  obsidian-skills: 用于处理 Obsidian 库的技能:Markdown、Bases、Canvas 和 CLI。
+  aklofas-kicad-happy: KiCad 技能套件:设计分析、SPICE、EMC,以及面向 DigiKey、Mouser、LCSC、JLCPCB 和 PCBWay 的 BOM 与下单辅助。
+  hdl-tools-digital-chip-design-agents: 覆盖数字芯片完整流程的技能:RTL、验证、综合、STA、DFT、物理设计、FPGA 仿真和固件。
+  leokemp223-embed-ai-tool: 嵌入式工具链技能:Keil、IAR、CMake、ESP-IDF、PlatformIO、J-Link 和 OpenOCD 的构建、烧录和调试,以及串口和逻辑分析仪工具。
+  esphome-esphome-skills: ESPHome 官方贡献者技能:组件代码生成、配置校验、自动化、内存使用和代码评审。
+  jl-codes-platformio-mcp: PlatformIO 智能体插件,含构建、烧录、串口诊断、硬件在环测试和固件上板调试技能。
+  lilithsemi-claude-for-hardware: 硬件技能:FPGA 上板调试、综合与布局布线、RTL 面积/时序、SoC 集成和流片前检查。
+  luyanfcp-dsh-kicad: KiCad 智能体技能:设计简报、原理图设计、PCB 布局、ERC/DRC 分诊、数据手册检查和仿真。
+  remotion-skills: Remotion 官方技能,用于程序化视频:创建、渲染、字幕、地图、Studio 和升级。
+  elevenlabs-skills: ElevenLabs 官方技能,涵盖语音、音乐、音效、配音、变声和实时智能体。
+  heygen-skills: HeyGen 官方技能,涵盖虚拟形象视频、视频翻译和口型同步配音。
+  figma-mcp-server-guide: 面向 Figma MCP 服务器的 Figma 官方技能:设计转代码、代码转设计、Code Connect、设计系统和 FigJam。
+  openai-skills: OpenAI 的技能目录,包括图像生成、语音、转写、PDF、截图和 Figma 技能。
+  baoyu-skills: 内容创作技能:图像生成、信息图、图表、漫画、幻灯片、翻译和 Markdown 工具。
+  ui-ux-pro-max-skills: UI/UX 设计技能,涵盖设计系统、品牌、横幅、幻灯片和 UI 样式。
+  jezweb-claude-skills: 插件集合,包含设计素材:图像生成与处理、favicon、图标和调色板。
+  inference-sh-skills: AI 媒体工具和指南技能:图像、视频和音频生成、虚拟形象、设计和写作。
