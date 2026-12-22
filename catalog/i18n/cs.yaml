@@ -395,3 +395,5 @@ summaries:
   ui-ux-pro-max-skills: Skilly pro UI/UX design pokrývající design systémy, branding, bannery, slajdy a stylování UI.
   jezweb-claude-skills: 'Kolekce pluginů včetně designových podkladů: generování a zpracování obrázků, favicony, ikony a barevné palety.'
   inference-sh-skills: 'Skilly pro AI mediální nástroje a návody: generování obrázků, videa a zvuku, avatary, design a psaní.'
+  krivanikm-ai-team-router: Součást projektu AI Team. Dělí práci mezi více CLI agentů, vybírá workera a úroveň podle zbývající kvóty a ověřuje výsledky.
+  krivanikm-tandem: Ovládá živou plochu Linuxu s i3/X11 přes Tandem. Plánovací model úkol rozdělí, vykonávací ho provede přes hlídanou bránu MCP a citlivé akce čekají na souhlas uživatele.

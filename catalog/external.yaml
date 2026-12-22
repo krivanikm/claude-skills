@@ -547,6 +547,38 @@ skills:
   summary:
     en: Guides creating and editing skills and verifying that they work before deployment.
     sk: Sprevádza tvorbou a úpravou skillov a overením, že fungujú, pred nasadením.
+- id: krivanikm-ai-team-router
+  name: router
+  author: krivanikm
+  license: MIT
+  repo: https://github.com/krivanikm/ai-team
+  path: claude-code/skills/router
+  branch: main
+  category: ai-agents
+  tags:
+  - orchestration
+  - delegation
+  - quota
+  lang: en
+  summary:
+    en: Part of AI Team, which turns one coding agent into a quota-aware team. Splits work among several CLI agents, picks a worker and level by remaining quota and verifies the results.
+    sk: Súčasť projektu AI Team, ktorý z jedného programovacieho agenta spraví tím sledujúci kvóty. Delí prácu medzi viacerých CLI agentov, vyberá workera a úroveň podľa zostávajúcej kvóty a overuje výsledky.
+- id: krivanikm-tandem
+  name: tandem
+  author: krivanikm
+  license: MIT
+  repo: https://github.com/krivanikm/tandem-desktop
+  path: integrations/skill
+  branch: main
+  category: ai-agents
+  tags:
+  - desktop-automation
+  - mcp
+  - i3
+  lang: sk
+  summary:
+    en: Controls a live Linux i3/X11 desktop through Tandem. A planner model splits the task, an executor model performs it through a guarded MCP gateway, and sensitive actions wait for the user's approval.
+    sk: Ovláda živú plochu Linuxu s i3/X11 cez Tandem. Plánovací model rozdelí úlohu, vykonávací model ju urobí cez stráženú MCP bránu a citlivé akcie čakajú na súhlas používateľa.
 collections:
 - id: awesome-claude-skills-composio
   name: awesome-claude-skills (ComposioHQ)

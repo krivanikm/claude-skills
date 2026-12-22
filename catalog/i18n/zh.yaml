@@ -395,3 +395,5 @@ summaries:
   ui-ux-pro-max-skills: UI/UX 设计技能,涵盖设计系统、品牌、横幅、幻灯片和 UI 样式。
   jezweb-claude-skills: 插件集合,包含设计素材:图像生成与处理、favicon、图标和调色板。
   inference-sh-skills: AI 媒体工具和指南技能:图像、视频和音频生成、虚拟形象、设计和写作。
+  krivanikm-ai-team-router: AI Team 的一部分。把工作拆分给多个 CLI 智能体,根据剩余配额选择执行者和级别,并验证结果。
+  krivanikm-tandem: 通过 Tandem 操控正在运行的 Linux i3/X11 桌面。规划模型拆分任务,执行模型经由受保护的 MCP 网关完成任务,敏感操作需等待用户批准。
