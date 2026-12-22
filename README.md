@@ -4,6 +4,10 @@ A curated encyclopedia of Claude Agent Skills: a set of our own skills you can i
 
 Website: https://krivanikm.github.io/claude-skills/
 
+## How it was made
+
+This encyclopedia is my idea, and I use it myself. I wanted one place to find useful skills and install them with a single command. I decided what it should do, and AI coding agents wrote our own skills, the website, the scripts and the translations. External skills belong to their original authors.
+
 ## Quick install
 
 Install one of our skills:
